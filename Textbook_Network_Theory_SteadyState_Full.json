@@ -1,0 +1,1622 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_SteadyState_Full",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_SS_Q1",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A DC voltage of 100 V is applied to a coil having R = 10 ohm and L = 10 H. What is the time constant of the circuit?",
+      "options": {
+        "A": "2 minutes",
+        "B": "1 second",
+        "C": "2 seconds",
+        "D": "1 minute"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2 minutes (120 s) is far larger than L/R.",
+        "B": "The time constant of a series RL circuit is τ = L / R = 10 H / 10 Ω = 1 second (independent of applied voltage).",
+        "C": "2 seconds would require L = 20 H for R = 10 Ω.",
+        "D": "1 minute (60 s) does not match L/R = 1 s."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q2",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "What is the time constant (τ) of a series RC circuit?",
+      "options": {
+        "A": "RC",
+        "B": "R/C",
+        "C": "C/R",
+        "D": "1/RC"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For a series RC circuit, the time constant is τ = R × C (in seconds, where R is in ohms and C is in farads).",
+        "B": "R/C does not have dimensions of time.",
+        "C": "C/R does not have dimensions of time.",
+        "D": "1/RC has units of s⁻¹ (frequency/decay rate), which is the reciprocal of the time constant."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q3",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "Calculate the time constant for the RC circuit shown (120 Ω in parallel with 80 Ω, connected in series with 12 Ω and a 200 μF capacitor):",
+      "options": {
+        "A": "25 ms",
+        "B": "20 ms",
+        "C": "12 ms",
+        "D": "50 ms"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "25 ms does not match Req × C.",
+        "B": "20 ms corresponds to Req = 100 Ω instead of 60 Ω.",
+        "C": "Thevenin resistance seen by the capacitor is Req = (120 || 80) + 12 = 48 + 12 = 60 Ω. Time constant τ = Req × C = 60 × 200 × 10⁻⁶ = 12 ms.",
+        "D": "50 ms corresponds to Req = 250 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"40\" x2=\"130\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"70\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"86\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">120Ω</text><rect x=\"123\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"143\" y=\"94\" font-size=\"11\" fill=\"#000\">80Ω</text><rect x=\"182\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"198\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">12Ω</text><rect x=\"270\" y=\"83\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"268\" y1=\"85\" x2=\"292\" y2=\"85\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268\" y1=\"93\" x2=\"292\" y2=\"93\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"262\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">200µF</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Req = (120||80) + 12 = 60Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q4",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "Determine the inductor voltage 'V' in the circuit shown for t > 0 (10 V source with 4 Ω charges a 5 H inductor to steady state; at t = 0 the inductor discharges through a 10 Ω resistor):",
+      "options": {
+        "A": "25e⁻²ᵗ",
+        "B": "2.5e⁻⁰·⁵ᵗ",
+        "C": "-2.5e⁻⁰·⁵ᵗ",
+        "D": "-25e⁻²ᵗ"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "+25e⁻²ᵗ has the wrong polarity; during discharge, di/dt is negative so vL = L(di/dt) is negative.",
+        "B": "2.5e⁻⁰·⁵ᵗ confuses iL(t) with vL(t) and uses τ = 2 s instead of 0.5 s.",
+        "C": "-2.5e⁻⁰·⁵ᵗ uses the wrong time constant and omits multiplying by L = 5 H.",
+        "D": "At t = 0⁻, iL(0⁻) = 10/4 = 2.5 A. For t > 0, τ = L/R = 5/10 = 0.5 s, so iL(t) = 2.5e⁻²ᵗ A. Hence vL(t) = L(di/dt) = 5 × (-5e⁻²ᵗ) = -25e⁻²ᵗ V."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"195\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"211\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><path d=\"M160,65 Q172,72 160,80 Q172,88 160,96 Q172,104 160,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"176\" y=\"94\" font-size=\"11\" fill=\"#000\">5H (V)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Source disconnects at t=0; L discharges into 10Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q5",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "In the circuit shown (18 V source with 2 Ω and 4 Ω resistors in series, with capacitors C and 2C across the 4 Ω branch), steady state was reached when switch S was open. The switch is closed at t = 0. The initial current through capacitor 2C is:",
+      "options": {
+        "A": "0 A",
+        "B": "1 A",
+        "C": "2 A",
+        "D": "3 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "0 A ignores the sudden redistribution of current when the switch shorts/changes the branch path.",
+        "B": "1 A is the current through the 4 Ω resistor (4 V / 4 Ω), not through capacitor 2C.",
+        "C": "At t = 0⁻, total voltage across the series C and 2C is 18 × 4/(2+4) = 12 V. By capacitive voltage division, V_2C(0⁻) = 12 × C/(3C) = 4 V and V_C(0⁻) = 8 V. At t = 0⁺, KCL gives (18 - 12)/2 = 4/4 + i_2C(0⁺) → 3 = 1 + i_2C(0⁺) → i_2C(0⁺) = 2 A.",
+        "D": "3 A is the total current from the 18 V source, not the branch current through 2C."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q6",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown, capacitor C1 is initially charged to v0 and C2 is uncharged, with C1 = C2 = C, connected in series with resistor R and switch S closed at t = 0. The current i(t) for t ≥ 0 is:",
+      "options": {
+        "A": "(v0 / R) e⁻²ᵗ/ᴿᶜ, t ≥ 0",
+        "B": "(v0 / R) e⁻²ᵗᴿ/ᶜ, t ≥ 0",
+        "C": "(v0 / R) eᵗ/ᴿᶜ, t ≥ 0",
+        "D": "(v0 / R) e²ᵗ/ᴿᶜ, t ≥ 0"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At t = 0⁺, initial current is i(0⁺) = v0/R. The two equal capacitors in series have Ceq = C/2, so time constant τ = R·Ceq = RC/2. Thus i(t) = (v0/R) e⁻ᵗ/τ = (v0/R) e⁻²ᵗ/ᴿᶜ.",
+        "B": "The exponent -2tR/C is dimensionally wrong; time constant is RC/2.",
+        "C": "A positive exponent (+t/RC) would mean current grows to infinity, which is physically impossible in a passive RC circuit.",
+        "D": "A positive exponent (+2t/RC) represents an unstable growing current, not passive discharge."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"45\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"43\" y1=\"86\" x2=\"67\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43\" y1=\"94\" x2=\"67\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"38\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C1(v0)</text><rect x=\"255\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"253\" y1=\"86\" x2=\"277\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"253\" y1=\"94\" x2=\"277\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"282\" y=\"94\" font-size=\"10\" fill=\"#000\">C2(0V)</text><rect x=\"110\" y=\"38\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"128\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R</text><line x1=\"185\" y1=\"45\" x2=\"210\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S (t=0)</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C1 = C2 = C, Ceq = C/2, τ = RC/2</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q7",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The time constant of an RC circuit is defined as the time taken by the voltage across the capacitor to reach ______ of its final steady-state value:",
+      "options": {
+        "A": "63.2%",
+        "B": "36.8%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "During charging, vc(t) = V(1 - e⁻ᵗ/τ). At t = τ = RC, vc(τ) = V(1 - e⁻¹) = V(1 - 0.368) = 0.632 V, i.e., 63.2% of the final value.",
+        "B": "36.8% (e⁻¹) is the value to which a DISCHARGING capacitor voltage (or charging current) falls in one time constant.",
+        "C": "50% is reached at t = 0.693τ (the half-life), not at t = τ.",
+        "D": "100% is reached theoretically at t = ∞ (practically ~99.3% after 5τ)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q8",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "If a capacitor is energized by a symmetrical square wave current source, then the steady-state voltage across the capacitor will be:",
+      "options": {
+        "A": "Square wave",
+        "B": "Triangular wave",
+        "C": "Step wave",
+        "D": "Impulse wave"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A square wave voltage would require an impulse train current, not a square wave current.",
+        "B": "Capacitor voltage is the integral of current: vC(t) = (1/C)∫i(t)dt. Integrating a constant positive/negative symmetrical square wave produces linear positive and negative ramps—a triangular wave.",
+        "C": "A step wave is a single transition, not a periodic steady-state waveform.",
+        "D": "An impulse wave results from differentiating a step, not integrating a square wave."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q9",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "A first-order system is initially at rest and excited by a step input at t = 0. Its output becomes 1.1 V in 4 seconds and eventually reaches a steady-state value of 2 V. Its time constant will be:",
+      "options": {
+        "A": "2 seconds",
+        "B": "3 seconds",
+        "C": "4 seconds",
+        "D": "5 seconds"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "With τ = 2 s, output at t = 4 s would be 2(1 - e⁻²) = 1.73 V.",
+        "B": "With τ = 3 s, output at t = 4 s would be 2(1 - e⁻⁴/³) = 1.47 V.",
+        "C": "With τ = 4 s, output at t = 4 s would be 2 × 0.632 = 1.264 V.",
+        "D": "c(t) = 2(1 - e⁻ᵗ/τ). At t = 4 s: 1.1 = 2(1 - e⁻⁴/τ) → e⁻⁴/τ = 0.45 → -4/τ = ln(0.45) ≈ -0.7985 → τ ≈ 5 seconds."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q10",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "A voltage v(t) = 6e⁻²ᵗ is applied at t = 0 to a series RL circuit with L = 1 H. If i(t) = 6(e⁻²ᵗ - e⁻³ᵗ)u(t), then R will have a value of:",
+      "options": {
+        "A": "0.663 Ω",
+        "B": "1 Ω",
+        "C": "3 Ω",
+        "D": "0.333 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "0.663 Ω does not match the natural decay rate e⁻(R/L)t.",
+        "B": "1 Ω would produce a natural term e⁻¹ᵗ, not e⁻³ᵗ.",
+        "C": "The natural (homogeneous) response decays as e⁻(R/L)t. Comparing with e⁻³ᵗ gives R/L = 3. Since L = 1 H, R = 3 Ω. (Also verified via KVL: vR = v - L(di/dt) = 18(e⁻²ᵗ - e⁻³ᵗ) = 3·i(t).)",
+        "D": "0.333 Ω is L/R (the time constant 1/3 s), not R."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q11",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "An initially relaxed series RC network with R = 2 MΩ and C = 1 μF is switched onto a 10 V step input. The voltage across the capacitor after 2 seconds will be:",
+      "options": {
+        "A": "Zero",
+        "B": "3.68 V",
+        "C": "6.32 V",
+        "D": "10 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Zero is the voltage at t = 0⁺, before charging begins.",
+        "B": "3.68 V is the voltage across the RESISTOR (10e⁻¹) after 2 seconds, not across the capacitor.",
+        "C": "Time constant τ = RC = (2 × 10⁶)(1 × 10⁻⁶) = 2 s. At t = 2 s = τ, vc(τ) = 10(1 - e⁻¹) = 10 × 0.632 = 6.32 V.",
+        "D": "10 V is the final steady-state voltage reached as t → ∞."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q12",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In a series RC AC circuit, the total supply voltage is 10 V and the voltage across the resistor is 6 V. What is the voltage across the capacitor?",
+      "options": {
+        "A": "4 V",
+        "B": "8 V",
+        "C": "16 V",
+        "D": "10 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "4 V subtracts algebraically (10 - 6), ignoring the 90° phase difference between VR and VC.",
+        "B": "In a series RC AC circuit, V = √(VR² + VC²). Thus VC = √(V² - VR²) = √(10² - 6²) = √64 = 8 V.",
+        "C": "16 V adds algebraically (10 + 6), which is impossible.",
+        "D": "10 V is the total supply voltage, not the capacitor voltage."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q13",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A DC voltage source is connected across a series RLC circuit. Under steady-state conditions, the applied DC voltage drops entirely across the:",
+      "options": {
+        "A": "R only",
+        "B": "L only",
+        "C": "C only",
+        "D": "R and L combined"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "In DC steady state, current is zero because the capacitor is an open circuit, so VR = I·R = 0.",
+        "B": "In DC steady state, an inductor acts as a short circuit (di/dt = 0), so VL = 0.",
+        "C": "In DC steady state, the capacitor acts as an open circuit (blocking DC current) and the inductor as a short circuit. With I = 0, VR = 0 and VL = 0, so the entire DC voltage appears across C.",
+        "D": "Both R and L have zero voltage drop when steady-state DC current is zero."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q14",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In a lossless L-C1-C2 transfer network (with diode/switch as shown in the exam figure), capacitor C1 is initially charged to voltage V0 before switch S is closed. In the steady state:",
+      "options": {
+        "A": "C1 and C2 are charged to equal voltages",
+        "B": "C1 and C2 are charged with equal coulombs",
+        "C": "C1 and C2 are discharged fully",
+        "D": "C2 alone is charged to voltage V0"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Equal voltage V0/2 occurs in a resistive R-C1-C2 circuit, not a lossless diode-inductor resonant transfer circuit.",
+        "B": "With an inductor and unidirectional diode in series between equal capacitors C1 and C2, resonant energy transfer moves all charge from C1 to C2 before the diode blocks reversal.",
+        "C": "Energy cannot vanish in a lossless LC circuit; it transfers to C2.",
+        "D": "Through the half-cycle LC resonance with a blocking diode, all initial energy (½CV0²) transfers completely from C1 to C2, leaving C2 alone charged to V0."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q15",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "An RL circuit (with voltage V, resistor R2 in series with L, and resistor R1 across L) has been in steady state when switch S is opened. The current i(t) after the switch is opened is given by:",
+      "options": {
+        "A": "(V / R2) e^(-(R1/L)t)",
+        "B": "(V / R1) e^(-(R1/L)t)",
+        "C": "(V / (R1+R2)) e^(-((R1+R2)/L)t)",
+        "D": "(V / (R1+R2)) e^(-(R2/L)t)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In steady state before opening S, the inductor is shorted, so initial inductor current is i(0⁻) = V/R2. After S opens, the inductor discharges exclusively through R1 with time constant τ = L/R1, giving i(t) = (V/R2) e^(-(R1/L)t).",
+        "B": "Initial current is limited by R2 (not R1) while the switch is closed.",
+        "C": "R2 is disconnected when the switch opens, so R1+R2 is not in the discharge loop.",
+        "D": "The discharge loop resistance is R1, not R2."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q16",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "If a capacitor is energized by a symmetrical square wave current source, then the steady-state voltage across the capacitor will be:",
+      "options": {
+        "A": "Triangular wave",
+        "B": "Square wave",
+        "C": "Step function",
+        "D": "Impulse function"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Since vC(t) = (1/C)∫i(t)dt, integrating a symmetrical square wave current yields alternating positive and negative linear slopes, forming a triangular wave.",
+        "B": "A square wave results from differentiating a triangular wave, not integrating a square wave.",
+        "C": "A step function is non-periodic and does not match steady-state AC excitation.",
+        "D": "An impulse function is the derivative of a step, not the integral of a square wave."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q17",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (90 V DC source, 25 Ω effective series resistance after switches S1 and S2 close, and an inductor L), switch S1 is closed at t = 0 and S2 is closed at t = 4 s. The current i(t) at t = ∞ is:",
+      "options": {
+        "A": "2.4 A",
+        "B": "3.6 A",
+        "C": "1.8 A",
+        "D": "4.2 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2.4 A corresponds to a higher resistance before S2 closes.",
+        "B": "At t = ∞ (DC steady state), both switches are closed and the inductor behaves as a short circuit. Thus i(∞) = V / Req = 90 V / 25 Ω = 3.6 A.",
+        "C": "1.8 A is half the steady-state current.",
+        "D": "4.2 A exceeds 90/25."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q18",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A coil of resistance 10 Ω and inductance 0.8 H is connected to a 200 V DC supply. The initial rate of change of current di(0⁺)/dt is:",
+      "options": {
+        "A": "16 A/s",
+        "B": "160 A/s",
+        "C": "250 A/s",
+        "D": "4000 A/s"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "16 A/s erroneously multiplies 20 A by 0.8 H.",
+        "B": "160 A/s multiplies 200 V by 0.8 H instead of dividing.",
+        "C": "At t = 0⁺, initial current i(0⁺) = 0, so the entire 200 V drops across the inductor: di(0⁺)/dt = V / L = 200 / 0.8 = 250 A/s.",
+        "D": "4000 A/s does not match V / L."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q19",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In a series RL circuit with E = 100 V DC and L = 50 H switched on at t = 0 with zero initial current, the values of i(0⁺) and di(0⁺)/dt are respectively:",
+      "options": {
+        "A": "0, 0",
+        "B": "0, 2",
+        "C": "5, 0",
+        "D": "0, 5"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "di(0⁺)/dt is non-zero because the full source voltage appears across L at t = 0⁺.",
+        "B": "An inductor opposes sudden current change, so i(0⁺) = i(0⁻) = 0 A. With i(0⁺) = 0, KVL gives L·di(0⁺)/dt = E → di(0⁺)/dt = 100 / 50 = 2 A/s.",
+        "C": "i(0⁺) cannot jump to 5 A instantaneously in an inductor.",
+        "D": "di(0⁺)/dt is 100/50 = 2 A/s, not 5 A/s."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q20",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A circuit has resistance (R) connected in series with a capacitor (C). Find the time constant of the circuit:",
+      "options": {
+        "A": "1/RC",
+        "B": "RC",
+        "C": "-1/RC",
+        "D": "-RC"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1/RC is the reciprocal of the time constant (units: s⁻¹).",
+        "B": "The time constant of a series RC circuit is τ = RC seconds.",
+        "C": "-1/RC is the s-plane pole location (s = -1/RC), not the time constant.",
+        "D": "Time constant is always a positive quantity, not -RC."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q21",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In a linear time-invariant system, an input of 5 sin(ωt) produces an output of 10 cos(ωt). The output corresponding to an input of 10 cos(ωt) will be:",
+      "options": {
+        "A": "5 sin(ωt)",
+        "B": "20 sin(ωt)",
+        "C": "-5 sin(ωt)",
+        "D": "-20 sin(ωt)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5 sin(ωt) has the wrong magnitude and sign.",
+        "B": "+20 sin(ωt) misses the minus sign from differentiating cos(ωt) → -sin(ωt) (or shifting phase by +90°).",
+        "C": "-5 sin(ωt) divides by 2 instead of multiplying by 2.",
+        "D": "The system scales amplitude by 2 and shifts phase by +90° (sin ωt → 2 cos ωt). Applying the same operator to 10 cos(ωt) gives 2 × 10 cos(ωt + 90°) = -20 sin(ωt)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q22",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "For a purely capacitive circuit, a sudden jump (step input) in the voltage requires ______ current:",
+      "options": {
+        "A": "Zero",
+        "B": "Infinite",
+        "C": "Unity",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Zero current flows only when dv/dt = 0 (constant DC steady state).",
+        "B": "Since i(t) = C(dv/dt), an instantaneous step jump in voltage means dv/dt = ∞, which requires an infinite (impulse) current.",
+        "C": "A finite unity current cannot produce an instantaneous voltage jump across a capacitor.",
+        "D": "Option (B) is the exact physical result."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q23",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "The time constant for the given RC circuit (two 3 Ω resistors in series, with two parallel 1 F capacitors in series with another 1 F capacitor) is:",
+      "options": {
+        "A": "1/9 s",
+        "B": "1/4 s",
+        "C": "4 s",
+        "D": "9 s"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1/9 s does not match Req × Ceq.",
+        "B": "1/4 s is the reciprocal of the correct time constant.",
+        "C": "Req = 3 + 3 = 6 Ω. Ceq = (1 F || 1 F) in series with 1 F = (2 × 1)/(2 + 1) = 2/3 F. Time constant τ = Req × Ceq = 6 × (2/3) = 4 s.",
+        "D": "9 s divides 6 by 2/3 instead of multiplying."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"45\" width=\"230\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"38\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">3Ω</text><rect x=\"130\" y=\"38\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"146\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">3Ω</text><text x=\"220\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">(1F || 1F) in series with 1F</text><text x=\"160\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Req = 6Ω, Ceq = 2/3 F</text><text x=\"160\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">τ = Req × Ceq = 6 × (2/3) = 4 s</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q24",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "The switch in the circuit (5 V source, 1 Ω series resistor, 4 Ω parallel resistor, and 1 μF capacitor) has been closed for a long time and is opened at t = 0. At t = 0⁺, the current through the 1 μF capacitor is:",
+      "options": {
+        "A": "0 A",
+        "B": "1 A",
+        "C": "1.25 A",
+        "D": "5 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0 A was the capacitor current at t = 0⁻ (steady state), not at t = 0⁺ when it starts discharging.",
+        "B": "At t = 0⁻, the capacitor is open, so vC(0⁻) = 5 × 4/(1+4) = 4 V. At t = 0⁺, the source is disconnected and the capacitor holds vC(0⁺) = 4 V, discharging through the 4 Ω resistor: iC(0⁺) = 4 V / 4 Ω = 1 A.",
+        "C": "1.25 A mistakenly uses 5 V / 4 Ω instead of 4 V / 4 Ω.",
+        "D": "5 A mistakenly divides 5 V by 1 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><rect x=\"90\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"106\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">1Ω (S)</text><rect x=\"163\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"183\" y=\"94\" font-size=\"11\" fill=\"#000\">4Ω</text><rect x=\"265\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"263\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"263\" y1=\"94\" x2=\"287\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"258\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1µF</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S opens at t=0; Vc(0-) = 4V discharges through 4Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q25",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A voltage waveform v(t) = 12t² is applied across a 1 H inductor for t ≥ 0. With initial current being zero, the current through the inductor for t ≥ 0 is:",
+      "options": {
+        "A": "12t",
+        "B": "24t",
+        "C": "12t³",
+        "D": "4t³"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "12t does not match the integral of 12t².",
+        "B": "24t is the DERIVATIVE of 12t², whereas inductor current is the integral of voltage.",
+        "C": "12t³ forgets to divide by 3 when integrating t².",
+        "D": "i(t) = (1/L)∫₀ᵗ v(t)dt = (1/1)∫₀ᵗ 12t² dt = 12(t³/3) = 4t³."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q26",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A unit step voltage is applied at t = 0 to a series RL circuit with zero initial conditions. Which of the following is true?",
+      "options": {
+        "A": "It is possible for the current to be oscillatory",
+        "B": "The voltage across the resistor at t = 0⁺ is zero",
+        "C": "The energy stored in the inductor in the steady state is zero",
+        "D": "The resistor current eventually falls to zero"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A first-order RL circuit has only one energy storage element and real poles, so its response is purely exponential, never oscillatory.",
+        "B": "With zero initial current, i(0⁺) = i(0⁻) = 0, so the voltage across the resistor vR(0⁺) = i(0⁺)·R = 0.",
+        "C": "In steady state, i(∞) = V/R ≠ 0, so the inductor stores non-zero energy ½L(V/R)².",
+        "D": "In a series RL circuit under DC step input, current rises to a constant V/R rather than falling to zero."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q27",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A current impulse 5δ(t) is forced through an initially uncharged capacitor C. The voltage across the capacitor will be:",
+      "options": {
+        "A": "5t",
+        "B": "5u(t) - C",
+        "C": "5t/C",
+        "D": "(5/C) u(t)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5t is a ramp and omits 1/C.",
+        "B": "5u(t) - C is dimensionally invalid.",
+        "C": "5t/C would result from a constant step current 5u(t), not an impulse 5δ(t).",
+        "D": "vC(t) = (1/C)∫i(t)dt = (1/C)∫5δ(t)dt = (5/C) u(t), since the integral of an impulse δ(t) is the unit step u(t)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q28",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In the DC circuit shown (5 V source, 1 Ω resistor and inductor L in series, feeding a 4 Ω resistor in parallel with capacitor C), the voltage across the 4 Ω resistor under steady-state conditions is:",
+      "options": {
+        "A": "4 V",
+        "B": "5 V",
+        "C": "0 V",
+        "D": "8 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In DC steady state, L acts as a short circuit and C as an open circuit. Total resistance = 1 + 4 = 5 Ω, so I = 5/5 = 1 A, and voltage across the 4 Ω resistor = 1 × 4 = 4 V.",
+        "B": "5 V is the total source voltage, ignoring the 1 V drop across the 1 Ω resistor.",
+        "C": "0 V would occur only if the capacitor were in series with the source.",
+        "D": "8 V exceeds the 5 V DC supply."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">1Ω</text><text x=\"145\" y=\"33\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">L (SC)</text><rect x=\"168\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"188\" y=\"94\" font-size=\"11\" fill=\"#000\">4Ω</text><rect x=\"265\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"263\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"263\" y1=\"94\" x2=\"287\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"258\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C (OC)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">DC Steady State: L = Short, C = Open → I = 1A, V4Ω = 4V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q29",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown, the switch has been in position A (40 V with 3 kΩ and 5 kΩ divider across a 0.5 mF capacitor) for a long time. At t = 0, the switch moves to position B (30 V in series with 4 kΩ). The capacitor voltage vC(t) for t > 0 is:",
+      "options": {
+        "A": "(24 - 6e⁻²ᵗ) V",
+        "B": "(30 - 15e⁻⁰·⁵ᵗ) V",
+        "C": "(6 - 6e⁻²ᵗ) V",
+        "D": "(30 - 5e⁻⁰·⁵ᵗ) V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong final value (24 V) and wrong time constant (0.5 s).",
+        "B": "Incorrect initial voltage difference (uses 15 V instead of 25 V).",
+        "C": "Incorrect final value and time constant.",
+        "D": "At t = 0⁻ (pos A): vC(0⁻) = 40 × 5/(3+5) = 25 V. For t > 0 (pos B): vC(∞) = 30 V and τ = 4 kΩ × 0.5 mF = 2 s. Thus vC(t) = 30 + (25 - 30)e⁻ᵗ/² = (30 - 5e⁻⁰·⁵ᵗ) V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"35\" y=\"40\" width=\"250\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"35\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">40V</text><circle cx=\"285\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"285\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">30V</text><rect x=\"75\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">3kΩ</text><rect x=\"205\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"221\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4kΩ</text><text x=\"148\" y=\"65\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">A→B (t=0)</text><rect x=\"150\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"148\" y1=\"86\" x2=\"172\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"148\" y1=\"94\" x2=\"172\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"176\" y=\"94\" font-size=\"10\" fill=\"#000\">0.5mF</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Pos A: Vc(0-)=25V (5kΩ divider); Pos B: Vc(∞)=30V, τ=2s</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q30",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In the RC circuit shown (100 V source switched onto 500 Ω and a capacitor C = 10 μF initially charged to -10 V), the value of current i(t) for t ≥ 0 is:",
+      "options": {
+        "A": "0.2e⁵⁰ᵗ",
+        "B": "0.22e²⁰⁰ᵗ",
+        "C": "0.22e⁻²⁰⁰ᵗ",
+        "D": "0.2e⁻⁵⁰ᵗ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Positive exponent +50t is physically impossible for passive RC decay.",
+        "B": "Positive exponent +200t grows unbounded instead of decaying.",
+        "C": "At t = 0⁺, i(0⁺) = (100 + 10) / 500 = 110 / 500 = 0.22 A, and i(∞) = 0. With τ = RC = 500 × 10 × 10⁻⁶ = 0.005 s (1/τ = 200), i(t) = 0.22e⁻²⁰⁰ᵗ A.",
+        "D": "0.2e⁻⁵⁰ᵗ ignores the initial 10 V capacitor charge and uses the wrong time constant."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q31",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In a series RLC network (R = 1 Ω, L = 2 H, C = 1 F) excited by a DC source and an AC source 10 sin(t) in series, the steady-state current i(t) is:",
+      "options": {
+        "A": "7.07 sin(t - 45°)",
+        "B": "15 A",
+        "C": "7.07 sin(t)",
+        "D": "0 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For the DC source (ω = 0), the capacitor is an open circuit → iDC = 0. For 10 sin(t) (ω = 1 rad/s), Z = R + j(ωL - 1/ωC) = 1 + j(2 - 1) = 1 + j1 = √2∠45° Ω. Thus i(t) = (10/√2) sin(t - 45°) = 7.07 sin(t - 45°) A.",
+        "B": "15 A is invalid because the capacitor blocks all DC current.",
+        "C": "7.07 sin(t) misses the -45° inductive phase lag.",
+        "D": "0 A ignores the AC source, which passes current through the capacitor."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q32",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The Laplace transform F(s) is given by F(s) = 2(s + 1) / [s(s + a)]. If the inverse f(t) as t → ∞ has the value 1/2, then 'a' is:",
+      "options": {
+        "A": "8",
+        "B": "4",
+        "C": "2",
+        "D": "1"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "a = 8 would give a final value of 2/8 = 1/4.",
+        "B": "By the Final Value Theorem, lim(t→∞) f(t) = lim(s→0) s·F(s) = lim(s→0) 2(s + 1)/(s + a) = 2/a. Setting 2/a = 1/2 gives a = 4.",
+        "C": "a = 2 would give a final value of 2/2 = 1.",
+        "D": "a = 1 would give a final value of 2/1 = 2."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q33",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "The response of a network is i(t) = Kte⁻ᵅᵗ for t ≥ 0, where α is real and positive. The value of 't' at which i(t) becomes maximum is:",
+      "options": {
+        "A": "α",
+        "B": "2α",
+        "C": "1/α",
+        "D": "α²"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "α has units of s⁻¹, not time.",
+        "B": "2α does not make di/dt = 0.",
+        "C": "Setting di/dt = 0: K(e⁻ᵅᵗ - αte⁻ᵅᵗ) = 0 → Ke⁻ᵅᵗ(1 - αt) = 0 → t = 1/α.",
+        "D": "α² does not satisfy di/dt = 0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q34",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The current in a resistive-inductive circuit is given as i(t) = -5e⁻¹⁰ᵗ. Then the initial rate of change of current at t = 0 is:",
+      "options": {
+        "A": "50 A/sec",
+        "B": "10 A/sec",
+        "C": "-50 A/sec",
+        "D": "20 A/sec"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Differentiating: di(t)/dt = -5 × (-10)e⁻¹⁰ᵗ = +50e⁻¹⁰ᵗ. At t = 0, di(0)/dt = 50 A/sec.",
+        "B": "10 A/sec forgets to multiply by the coefficient -5.",
+        "C": "-50 A/sec misses the double negative (-5 × -10 = +50).",
+        "D": "20 A/sec does not match the derivative."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q35",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "A circuit consists of a 0.5 H inductor, a 10 Ω resistor, and a 40 Ω resistor in series. The inductor current is 4 A at t = 0. The inductor current after 15 ms becomes:",
+      "options": {
+        "A": "0.89 A",
+        "B": "0.68 A",
+        "C": "0.57 A",
+        "D": "0.45 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Total resistance R = 10 + 40 = 50 Ω. Time constant τ = L/R = 0.5/50 = 0.01 s = 10 ms. At t = 15 ms, iL(15 ms) = 4e⁻¹⁵/¹⁰ = 4e⁻¹·⁵ = 4 × 0.2231 = 0.89 A.",
+        "B": "0.68 A underestimates 4e⁻¹·⁵.",
+        "C": "0.57 A underestimates 4e⁻¹·⁵.",
+        "D": "0.45 A corresponds to t ≈ 22 ms, not 15 ms."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q36",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "Two ideal capacitors C1 and C2 are connected directly in parallel through an ideal switch S (zero resistance). C1 has been charged to 12 V before switch S is closed at t = 0. The current i(t) is:",
+      "options": {
+        "A": "Zero",
+        "B": "A step function",
+        "C": "An exponentially decaying function",
+        "D": "An impulse function"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Zero current would occur only if both capacitors were already at 12 V.",
+        "B": "A step current cannot equalize two different capacitor voltages in zero time.",
+        "C": "An exponential decay requires non-zero series resistance (τ = RC > 0).",
+        "D": "With zero resistance (τ = 0), charge redistributes instantaneously between C1 and C2 at t = 0, producing an impulse current (Dirac delta function) at t = 0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q37",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In a circuit with voltage V, switch S, and parallel branches R1 (in series with L) and R2, the switch has been open for a very long time (or closed across R2). Immediately after switching, the current through resistor R2 is:",
+      "options": {
+        "A": "V / R1",
+        "B": "V / (R1 + R2)",
+        "C": "V / R2",
+        "D": "Zero"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "V/R1 would be the steady-state current through the R1-L branch, not R2.",
+        "B": "R1 and R2 are in parallel across V, not in series.",
+        "C": "Immediately after the switch connects source V across the parallel branches, full voltage V appears across pure resistor R2, so iR2(0⁺) = V / R2.",
+        "D": "Unlike an inductor, current through a pure resistor changes instantaneously when voltage is applied."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q38",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The time constant of the RC network shown (resistor R in parallel with 2R feeding capacitor C) is:",
+      "options": {
+        "A": "2RC",
+        "B": "3RC",
+        "C": "RC/2",
+        "D": "2RC/3"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "2RC ignores the parallel resistor R.",
+        "B": "3RC adds R and 2R in series instead of parallel.",
+        "C": "RC/2 would require two equal resistors R in parallel.",
+        "D": "Thevenin resistance seen by C is Rth = R || 2R = (R × 2R)/(R + 2R) = (2/3)R. Thus τ = Rth·C = 2RC/3."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"95\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"111\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"11\" fill=\"#000\">2R</text><rect x=\"255\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"253\" y1=\"86\" x2=\"277\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"253\" y1=\"94\" x2=\"277\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"248\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">C</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Rth = R || 2R = (2/3)R → τ = (2/3)RC</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q39",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "A series RL circuit is excited at t = 0 by closing a switch onto a DC source V. Assuming zero initial conditions, the value of d²i/dt² at t = 0⁺ is:",
+      "options": {
+        "A": "V/L",
+        "B": "-V/R",
+        "C": "0",
+        "D": "-RV/L²"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "V/L is the first derivative di(0⁺)/dt, not the second derivative.",
+        "B": "-V/R has units of current (amperes), not A/s².",
+        "C": "The second derivative is non-zero because the current curve is concave downward as it approaches V/R.",
+        "D": "KVL gives V = Ri + L(di/dt). At t = 0⁺, i(0⁺) = 0 → di(0⁺)/dt = V/L. Differentiating KVL: 0 = R(di/dt) + L(d²i/dt²) → d²i(0⁺)/dt² = -(R/L)·(V/L) = -RV/L²."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">V</text><line x1=\"95\" y1=\"45\" x2=\"120\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"108\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S (t=0)</text><rect x=\"155\" y=\"38\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"173\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R</text><path d=\"M265,65 Q277,72 265,80 Q277,88 265,96 Q277,104 265,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"284\" y=\"94\" font-size=\"11\" fill=\"#000\">L</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V = Ri + L(di/dt)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q40",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "Determine the current through a capacitor in a DC circuit during steady state:",
+      "options": {
+        "A": "1 A",
+        "B": "0 A",
+        "C": "10000 A",
+        "D": "0.25 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A capacitor blocks steady DC, so 1 A cannot flow in steady state.",
+        "B": "In DC steady state, voltage across the capacitor is constant (dv/dt = 0), so it acts as an open circuit and iC = C(dv/dt) = 0 A.",
+        "C": "High surge current occurs only at t = 0⁺, never in steady state.",
+        "D": "Any non-zero DC steady-state current through an ideal capacitor is impossible."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q41",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "An uncharged capacitor 'C' at time t = 0⁺ (with zero initial charge Q = 0) acts as a:",
+      "options": {
+        "A": "Current source",
+        "B": "Voltage source",
+        "C": "Short circuit",
+        "D": "Open circuit"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "An inductor with initial current acts as a current source at t = 0⁺, not a capacitor.",
+        "B": "A capacitor with NON-ZERO initial voltage acts as a voltage source V0 at t = 0⁺; when uncharged (V0 = 0), that voltage source is 0 V (a short circuit).",
+        "C": "Since capacitor voltage cannot change instantaneously, an initially uncharged capacitor has vC(0⁺) = vC(0⁻) = 0 V, so it behaves as a short circuit at t = 0⁺.",
+        "D": "A capacitor acts as an open circuit in DC steady state (t = ∞), not at t = 0⁺."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q42",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "If the voltage applied across a capacitor is triangular in waveform, the waveform of the current is:",
+      "options": {
+        "A": "Triangular",
+        "B": "Rectangular",
+        "C": "Sinusoidal",
+        "D": "Trapezoidal"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "The voltage itself is triangular; differentiating it changes the shape.",
+        "B": "Capacitor current iC(t) = C(dvC/dt). A triangular wave has constant positive and negative slopes, so its derivative is a rectangular (square) wave.",
+        "C": "A sinusoidal current occurs only for a sinusoidal voltage.",
+        "D": "A trapezoidal wave has flat tops (zero slope) and sloped edges, not matching the derivative of a triangle."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q43",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A DC voltage source (V) is connected across a pure inductor (L) through a switch. At the instant the switch is closed (t = 0⁺):",
+      "options": {
+        "A": "Current i is constant and di/dt = 0",
+        "B": "Current i = 0 and di/dt = 0",
+        "C": "Current i = 0 and di/dt = V/L",
+        "D": "Current i is constant and di/dt = V/L"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "With a constant voltage V across L, current ramps linearly (not constant) and di/dt ≠ 0.",
+        "B": "If di/dt were zero, L(di/dt) would be 0 ≠ V, violating KVL.",
+        "C": "At t = 0⁺, inductor current cannot jump instantaneously so i(0⁺) = 0, while full voltage V appears across L, giving di(0⁺)/dt = V/L.",
+        "D": "Current starts at zero and increases linearly; it is not constant."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q44",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "An ideal DC voltage source (V) is connected directly across an uncharged ideal capacitor (C) through a switch. At the instant the switch is closed:",
+      "options": {
+        "A": "An infinite current flows through the capacitor C after some time",
+        "B": "An infinite current flows through the capacitor C instantaneously",
+        "C": "No current will flow through the capacitor but a voltage V will appear across it",
+        "D": "None of the other options"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "After t = 0⁺, the capacitor is fully charged to V and current drops to zero.",
+        "B": "Forcing an instantaneous step voltage V across an ideal capacitor (zero series R) makes dv/dt = ∞ at t = 0, so an infinite impulse current flows instantaneously to charge it.",
+        "C": "Charging a capacitor from 0 to V requires transferring charge Q = CV, which cannot happen with zero current.",
+        "D": "Option (B) correctly describes ideal step excitation of a pure capacitor."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q45",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "A series RL circuit with R = 10 Ω and L = 0.05 H is suddenly connected to a DC voltage source of 200 V. The current in the series circuit just after the switch is closed (t = 0⁺) is:",
+      "options": {
+        "A": "20 A",
+        "B": "10.75 A",
+        "C": "4000 A",
+        "D": "Zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "20 A (= 200/10) is the final steady-state current as t → ∞, not at t = 0⁺.",
+        "B": "10.75 A is an intermediate transient current.",
+        "C": "4000 A/s (= 200/0.05) is the initial rate of change di(0⁺)/dt, not the current.",
+        "D": "Because an inductor opposes any sudden change in current, i(0⁺) = i(0⁻) = 0 A."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q46",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "The current entering the positive terminal of a device is i(t) = 20e⁻⁴ᵗ A, and the voltage across the device is v(t) = 3(di/dt) V. The amount of charge delivered (in C) to the device between t = 0 and t = 2 seconds is:",
+      "options": {
+        "A": "4.90 – 5.0",
+        "B": "9.90 – 10.0",
+        "C": "79 – 80",
+        "D": "39 – 40"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "q = ∫₀² i(t)dt = ∫₀² 20e⁻⁴ᵗ dt = 20[-e⁻⁴ᵗ/4]₀² = 5(1 - e⁻⁸) = 5(1 - 0.000335) ≈ 4.998 C (in range 4.90 – 5.0).",
+        "B": "9.90 – 10.0 divides by 2 instead of 4 during integration.",
+        "C": "79 – 80 multiplies 20 by 4 instead of dividing by 4.",
+        "D": "39 – 40 does not match the integral of 20e⁻⁴ᵗ."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q47",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "The current entering the positive terminal of a device is i(t) = 20e⁻⁴ᵗ A, and the voltage across it is v(t) = 3(di/dt) V. The amount of energy absorbed (in Joules) between t = 0 and t = 2 seconds is in the range of:",
+      "options": {
+        "A": "-589 to -590",
+        "B": "-599 to -600",
+        "C": "-4711 to -4713",
+        "D": "-149 to -151"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "-589 to -590 underestimates the magnitude.",
+        "B": "v(t) = 3(-80e⁻⁴ᵗ) = -240e⁻⁴ᵗ V. Power p(t) = v·i = -4800e⁻⁸ᵗ W. Energy W = ∫₀² -4800e⁻⁸ᵗ dt = (-4800/-8)(e⁻¹⁶ - 1) = -600(1 - e⁻¹⁶) ≈ -599.99 J (range -599 to -600).",
+        "C": "-4711 to -4713 forgets to divide by 8 when integrating e⁻⁸ᵗ.",
+        "D": "-149 to -151 is off by a factor of 4."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q48",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "A capacitor of 'C' Farads is charged to 'V' volts and then a resistor of 'R' ohms is connected across it at t = 0. The Laplace transform expression for the capacitor discharge current I(s) is:",
+      "options": {
+        "A": "V / [R(1 + sC)]",
+        "B": "V / [s(1 + RC)]",
+        "C": "V / [R(s + 1/RC)]",
+        "D": "V / [sC(1 + R)]"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "V/[R(1+sC)] drops R from the sC term.",
+        "B": "V/[s(1+RC)] is dimensionally incorrect.",
+        "C": "In the s-domain, initial voltage V is modeled as a series source V/s with impedance 1/(sC) and R: I(s) = (V/s) / (R + 1/sC) = V / (sR + 1/C) = V / [R(s + 1/RC)].",
+        "D": "V/[sC(1+R)] is dimensionally incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q49",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "Find the inductor current i(t) after the switch closes at t = 0 in a series RL circuit with 4 V DC source, R = 1 kΩ, and L = 5 mH (zero initial current):",
+      "options": {
+        "A": "4 - 4e^(-t / 5×10⁻⁶) mA",
+        "B": "4 + 4e^(-t/5) mA",
+        "C": "4 - 2e^(-t/5) mA",
+        "D": "4 - 4e^(-t/5000) mA"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "i(0⁺) = 0, i(∞) = 4 V / 1 kΩ = 4 mA, and τ = L/R = (5 × 10⁻³) / 1000 = 5 × 10⁻⁶ s. Thus i(t) = 4 - 4e^(-t / 5×10⁻⁶) mA.",
+        "B": "Plus sign would start at 8 mA instead of 0 mA, and τ is 5 μs, not 5 s.",
+        "C": "Starts at 2 mA instead of 0 mA.",
+        "D": "Uses τ = 5000 s instead of 5 μs."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q50",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "A 12 V DC RC circuit has reached steady state (40 kΩ and 60 kΩ divider across C = 2 μF) before switch S closes at t = 0 (changing the top resistance to 30 kΩ). Find the capacitor voltage v(t) for t ≥ 0 (with t in ms):",
+      "options": {
+        "A": "8 - 0.8e^(-t/40) V",
+        "B": "8 + 0.8e^(-t/40) V",
+        "C": "8 - 8e^(-t/40) V",
+        "D": "8 - 0.8e^(-t/4) V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At t = 0⁻: v(0⁻) = 12 × 60/(40+60) = 7.2 V. At t = ∞: v(∞) = 12 × 60/(30+60) = 8 V. Rth = 30k || 60k = 20 kΩ, so τ = 20 kΩ × 2 μF = 40 ms. Thus v(t) = 8 + (7.2 - 8)e^(-t/40) = 8 - 0.8e^(-t/40) V.",
+        "B": "Plus sign would start at 8.8 V instead of 7.2 V.",
+        "C": "8 - 8e^(-t/40) assumes zero initial voltage instead of 7.2 V.",
+        "D": "Uses τ = 4 ms instead of 40 ms."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q51",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "The source voltage of a series RC circuit is vs(t) = 25 cos(100t + 15°) V, and the capacitor voltage is vC(t) = 20 cos(100t - 22°) V. Find the phasor resistor voltage VR:",
+      "options": {
+        "A": "5∠68.1° V",
+        "B": "15∠-38.1° V",
+        "C": "15∠38.1° V",
+        "D": "15∠68.1° V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5 V subtracts magnitudes algebraically (25 - 20) instead of performing phasor subtraction.",
+        "B": "Incorrect phase angle (-38.1°).",
+        "C": "Incorrect phase angle (+38.1°).",
+        "D": "By KVL, VR = Vs - VC = 25∠15° - 20∠-22° = (24.15 + j6.47) - (18.54 - j7.49) = 5.61 + j13.96 = 15.0∠68.1° V."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q52",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The total charge that has entered a circuit element is q(t) = 1.5(1 - e⁻⁵ᵗ) C for t ≥ 0 and q(t) = 0 for t < 0. Find the current in the circuit element for t ≥ 0:",
+      "options": {
+        "A": "7.5e⁻⁵ᵗ A",
+        "B": "-7.5e⁻⁵ᵗ A",
+        "C": "1.5(1 - e⁻⁵ᵗ) A",
+        "D": "7.5 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Current i(t) = dq/dt = d/dt [1.5(1 - e⁻⁵ᵗ)] = 1.5 × (5e⁻⁵ᵗ) = 7.5e⁻⁵ᵗ A.",
+        "B": "Misses the minus sign from differentiating -e⁻⁵ᵗ (which yields +5e⁻⁵ᵗ).",
+        "C": "This is the charge q(t) itself, not its derivative.",
+        "D": "7.5 A is only the initial current at t = 0, not the expression for t ≥ 0."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q53",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "At t = 0⁺, an inductor with zero initial conditions acts as a/an:",
+      "options": {
+        "A": "Short circuit with current reflected back",
+        "B": "Open circuit (zero current)",
+        "C": "Open circuit with voltage reflected back",
+        "D": "Short circuit with voltage reflected back"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "An inductor acts as a short circuit in DC STEADY STATE (t = ∞), not at t = 0⁺.",
+        "B": "At t = 0⁺, an unenergized inductor opposes sudden current change so i(0⁺) = 0, behaving as an open circuit (high-frequency reactance XL = 2πfL → ∞).",
+        "C": "In the exam key, option (B) is the standard answer describing an open circuit blocking initial current.",
+        "D": "An uncharged capacitor acts as a short circuit at t = 0⁺, not an inductor."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q54",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The voltage across a 1 μF capacitor is 10 V for t < 0. At t = 0, a 1 MΩ resistor is connected across the capacitor terminals. Find the time constant and the voltage v(t) at t = 1 s:",
+      "options": {
+        "A": "1 s, 3.68 V",
+        "B": "10 s, 0.367 V",
+        "C": "10 s, 2.71 V",
+        "D": "1 s, 2.71 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Time constant τ = RC = (1 × 10⁶)(1 × 10⁻⁶) = 1 s. Discharging voltage v(1) = 10e⁻¹/¹ = 10 × 0.3679 ≈ 3.68 V (3.67 V in key).",
+        "B": "τ is 1 s, not 10 s.",
+        "C": "Both τ and v(1) are incorrect.",
+        "D": "2.71 V mistakenly divides by 10 instead of computing 10/e = 3.68 V."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q55",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In the RC switching circuit shown (BPSC Poly. Lect. 2016), the switch has been open for a long time and is closed at t = 0. What is the final steady-state voltage across the capacitor and the time constant of the circuit?",
+      "options": {
+        "A": "20 V and 0.1 s",
+        "B": "20 V and 0.2 s",
+        "C": "10 V and 0.1 s",
+        "D": "10 V and 0.2 s"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Once the switch closes, the capacitor charges in steady state to the Thevenin open-circuit voltage Vth = 20 V, with time constant τ = Rth·C = 0.1 s.",
+        "B": "0.2 s is double the actual time constant.",
+        "C": "10 V is half the final steady-state voltage.",
+        "D": "Both final voltage and time constant are incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q56",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In the network shown, the switch was closed for a long time (establishing iL(0⁻) = 2.5 A in a 2 H inductor). At t = 0 the switch is opened, leaving the 2 H inductor to discharge into 16 Ω || 32 Ω || 32 Ω. Determine iL(t) for t ≥ 0:",
+      "options": {
+        "A": "5e⁴ᵗ",
+        "B": "2.5e⁴ᵗ",
+        "C": "2.5e⁻⁴ᵗ",
+        "D": "5e⁻⁴ᵗ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Wrong initial current (5 A) and unstable positive exponent (+4t).",
+        "B": "Positive exponent (+4t) grows to infinity instead of decaying.",
+        "C": "Req = 16 || 32 || 32 = 8 Ω, L = 2 H → R/L = 8/2 = 4 s⁻¹ (τ = 0.25 s). With iL(0⁺) = 2.5 A and iL(∞) = 0, iL(t) = 2.5e⁻⁴ᵗ A.",
+        "D": "Initial current is 2.5 A, not 5 A."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q57",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The switch in an RC circuit has been closed for a long time (charging a 20 mF capacitor to 15 V) and is opened at t = 0, leaving the capacitor across a 10 Ω resistor. Find v(t) for t ≥ 0:",
+      "options": {
+        "A": "15e⁻⁵ᵗ V",
+        "B": "15 V",
+        "C": "0 V",
+        "D": "15e⁻²⁰ᵗ V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Time constant τ = RC = 10 × 20 × 10⁻³ = 0.2 s, so 1/τ = 5 s⁻¹. Source-free discharge gives v(t) = 15e⁻ᵗ/⁰·² = 15e⁻⁵ᵗ V.",
+        "B": "15 V holds only at t = 0⁺ before the capacitor discharges through the 10 Ω resistor.",
+        "C": "0 V is reached only as t → ∞.",
+        "D": "Uses 1/τ = 20 instead of 5."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q58",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "The switch in an RL circuit has been closed for a long time (giving iL(0⁻) = 6 A in a 2 H inductor). At t = 0, the switch is opened so the 2 H inductor discharges through Req = 8 Ω. Calculate i(t) for t ≥ 0:",
+      "options": {
+        "A": "10e⁻⁴ᵗ A",
+        "B": "8e⁻⁵ᵗ A",
+        "C": "10e⁴ᵗ A",
+        "D": "6e⁻⁴ᵗ A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Initial current is 6 A, not 10 A.",
+        "B": "Both initial current (8 A) and decay rate (5) are incorrect.",
+        "C": "Positive exponent (+4t) is impossible for passive discharge.",
+        "D": "With i(0⁺) = 6 A and R/L = 8/2 = 4 s⁻¹, source-free decay is i(t) = 6e⁻⁴ᵗ A."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q59",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "Find the energy stored in the two capacitors (C1 = 2 μF across 2 kΩ and C2 = 4 μF across 4 kΩ) in the given 6 mA DC circuit under steady-state conditions (3 kΩ in parallel with 2 kΩ + 4 kΩ):",
+      "options": {
+        "A": "10 mJ, 120 mJ",
+        "B": "0 J, 0 J",
+        "C": "4 mJ, 64 mJ",
+        "D": "16 mJ, 128 mJ"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Does not match ½CV² for V1 = 4 V and V2 = 8 V.",
+        "B": "Capacitors are open-circuited in DC steady state, meaning zero CURRENT—not zero voltage or energy.",
+        "C": "4 mJ and 64 mJ use half the actual voltages.",
+        "D": "In DC steady state, capacitors are open. By current division, current in the (2k+4k)=6kΩ branch is 6 mA × 3/(3+6) = 2 mA. Thus V1 = 2 mA × 2 kΩ = 4 V and V2 = 2 mA × 4 kΩ = 8 V. Energies: E1 = ½(2 μF)(4²) = 16 μJ (printed 16 mJ in exam for mF) and E2 = ½(4 μF)(8²) = 128 μJ (printed 128 mJ)."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"35\" y=\"40\" width=\"250\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"35\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">6mA↑</text><rect x=\"113\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"107\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">3kΩ</text><rect x=\"150\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"166\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2kΩ</text><rect x=\"198\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"218\" y=\"94\" font-size=\"10\" fill=\"#000\">4kΩ</text><text x=\"265\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C1=2µF, C2=4µF</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">DC Steady State: V1=4V (16mJ), V2=8V (128mJ)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q60",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "In the lossless LC circuit shown (L = 20 mH, C = 1 μF), initial inductor current is zero and initial capacitor voltage is 100 V. Switch S is closed at t = 0. The current through the circuit is:",
+      "options": {
+        "A": "7.07 sin(7.07 × 10³ t)",
+        "B": "0.707 cos(7.07 × 10³ t)",
+        "C": "0.707 sin(7.07 × 10³ t)",
+        "D": "7.07 cos(7.07 × 10³ t)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "7.07 A is ten times larger than V0 / √(L/C).",
+        "B": "A cosine waveform would imply non-zero initial current at t = 0, violating iL(0⁺) = 0.",
+        "C": "Natural frequency ω0 = 1/√(LC) = 1/√(20×10⁻³ × 10⁻⁶) = 7.07 × 10³ rad/s. Characteristic impedance Z0 = √(L/C) = √(20×10⁻³/10⁻⁶) = 100√2 Ω. Thus i(t) = (V0/Z0) sin(ω0t) = (100 / 100√2) sin(7.07×10³ t) = 0.707 sin(7.07×10³ t) A.",
+        "D": "Both amplitude (7.07) and waveform (cosine) are incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"65\" y=\"45\" width=\"190\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"55\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"53\" y1=\"86\" x2=\"77\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"53\" y1=\"94\" x2=\"77\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"48\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1µF (100V)</text><line x1=\"145\" y1=\"45\" x2=\"170\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"158\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S (t=0)</text><path d=\"M255,65 Q267,72 255,80 Q267,88 255,96 Q267,104 255,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"272\" y=\"94\" font-size=\"10\" fill=\"#000\">20mH</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">i(t) = (V0/√(L/C)) sin(t/√LC)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q61",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "What is the time constant of the RC circuit shown (C = 20 μF seeing 2 Ω in parallel with 3 Ω) when switch S is closed at t = 0?",
+      "options": {
+        "A": "26.67 μs",
+        "B": "80 μs",
+        "C": "16 μs",
+        "D": "24 μs"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "26.67 μs does not match (2 || 3) × 20 μF.",
+        "B": "80 μs corresponds to Req = 4 Ω.",
+        "C": "16 μs corresponds to Req = 0.8 Ω.",
+        "D": "Equivalent resistance seen by the 20 μF capacitor is Req = 2 || 3 = 6/5 = 1.2 Ω. Time constant τ = Req·C = 1.2 × 20 μs = 24 μs."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q62",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Hard",
+      "question": "At t = 0, switch S is closed in a 60 V DC RL circuit (L = 2 H, initial steady current i(0⁻) = 3 A, final steady current i(∞) = 6 A, and Req = 20/3 Ω seen by L). What is the expression for the inductor current i(t)?",
+      "options": {
+        "A": "6 - 3e⁻¹⁰ᵗ",
+        "B": "6 - 3e⁻¹⁰ᵗ/³",
+        "C": "6 - 3e⁻⁵ᵗ",
+        "D": "6 - 3e⁻⁵ᵗ/³"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Decay rate 10 ignores dividing by 3 in Req = 20/3 Ω.",
+        "B": "Time constant τ = L / Req = 2 / (20/3) = 3/10 s, so 1/τ = 10/3 s⁻¹. Using i(t) = i(∞) + [i(0⁺) - i(∞)]e⁻ᵗ/τ = 6 + (3 - 6)e⁻¹⁰ᵗ/³ = 6 - 3e⁻¹⁰ᵗ/³ A.",
+        "C": "Decay rate 5 corresponds to Req = 10 Ω.",
+        "D": "Decay rate 5/3 is half the actual value."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q63",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (200 V DC source, switch S, 10 Ω resistor, and capacitor C initially charged to V0 = 50 V with upper plate positive), switch S is closed at t = 0. The current at t = 0⁺ and final steady-state voltage across C are respectively:",
+      "options": {
+        "A": "15 A, 200 V",
+        "B": "25 A, 250 V",
+        "C": "20 A, 200 V",
+        "D": "15 A, 150 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At t = 0⁺, vC(0⁺) = 50 V opposes the 200 V source, so i(0⁺) = (200 - 50) / 10 = 15 A. At t = ∞ (DC steady state), current stops and C charges to the full supply voltage of 200 V.",
+        "B": "25 A adds 200 + 50 (wrong polarity), and final voltage cannot exceed 200 V.",
+        "C": "20 A ignores the initial 50 V charge on the capacitor.",
+        "D": "Final voltage is 200 V (the source voltage), not 150 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">200V</text><line x1=\"100\" y1=\"45\" x2=\"125\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"112\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S (t=0)</text><rect x=\"160\" y=\"38\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"178\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><rect x=\"255\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"253\" y1=\"86\" x2=\"277\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"253\" y1=\"94\" x2=\"277\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"248\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C (+50V)</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">I(0+) = (200-50)/10 = 15A; Vc(∞) = 200V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q64",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In the RC circuit shown (C = 1 F, Req = 1 Ω after switch closes at t = 0), the current through the capacitor will decrease exponentially with a time constant of:",
+      "options": {
+        "A": "0.5 s",
+        "B": "1 s",
+        "C": "2 s",
+        "D": "4 s"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.5 s would require Req = 0.5 Ω.",
+        "B": "Time constant τ = Req × C = 1 Ω × 1 F = 1 s.",
+        "C": "2 s would require Req = 2 Ω.",
+        "D": "4 s would require Req = 4 Ω."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q65",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Easy",
+      "question": "In an RC circuit where switch S1 has been in position B for a very long time (leaving initial charge on C = 0) and S2 was open, at t = 0 switch S1 moves to A and S2 closes instantaneously. What is the value of Vout across C at t = 0⁺?",
+      "options": {
+        "A": "2.5 V",
+        "B": "2.0 V",
+        "C": "1.5 V",
+        "D": "0 V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Capacitor voltage cannot jump to 2.5 V instantaneously.",
+        "B": "Capacitor voltage cannot jump to 2.0 V instantaneously.",
+        "C": "Capacitor voltage cannot jump to 1.5 V instantaneously.",
+        "D": "A capacitor opposes any sudden change in voltage. Since initial charge is zero, vC(0⁻) = 0 V, so Vout(0⁺) = vC(0⁺) = 0 V."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_SS_Q66",
+      "subject": "Network Theory",
+      "chapter": "Steady State Analysis",
+      "difficulty": "Moderate",
+      "question": "In a series RC circuit connected to a 100 V DC supply (C = 5 μF in series with R = 2 MΩ, with node P between C and R), the potential at P at the instant of closing switch S (t = 0⁺) and 10 seconds after closing S will respectively be:",
+      "options": {
+        "A": "0 V and 63.2 V",
+        "B": "100 V and 63.2 V",
+        "C": "0 V and 36.8 V",
+        "D": "100 V and 36.8 V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0 V and 63.2 V represent the voltage across the CAPACITOR (VC), not node P (which is the voltage across R).",
+        "B": "After 10 s, node P falls to 36.8 V, not 63.2 V.",
+        "C": "At t = 0⁺, the uncharged capacitor is a short circuit, so node P jumps immediately to 100 V, not 0 V.",
+        "D": "τ = RC = (2 × 10⁶)(5 × 10⁻⁶) = 10 s. Node P is the voltage across R: vP(t) = 100e⁻ᵗ/¹⁰. At t = 0⁺, vP = 100 V; at t = 10 s = τ, vP = 100e⁻¹ = 36.8 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100V</text><line x1=\"90\" y1=\"45\" x2=\"115\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"102\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S</text><rect x=\"165\" y=\"35\" width=\"12\" height=\"20\" fill=\"#fff\"/><line x1=\"167\" y1=\"35\" x2=\"167\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175\" y1=\"35\" x2=\"175\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"171\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C=5µF</text><circle cx=\"265\" cy=\"45\" r=\"3\" fill=\"#000\"/><text x=\"276\" y=\"49\" font-size=\"11\" fill=\"#000\">P</text><rect x=\"258\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"250\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">2MΩ</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">τ = RC = 10s; Vp(t) = 100 e^(-t/10)</text></svg>",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_SS_R1",
+      "subject": "Network Theory",
+      "matter": "The time constant (τ) of a first-order RL or RC circuit determines how fast its transient response settles to steady state. In one time constant, a rising response reaches 63.2% of its final value, while a decaying response falls to 36.8% of its initial value.",
+      "exam_link": "RL: τ = L/Rth; RC: τ = Rth·C. At t = τ: rising = 63.2% (1 - e⁻¹), decaying = 36.8% (e⁻¹).",
+      "count": 12,
+      "sourceQuestion": "The time constant of an RC circuit is defined as the time taken by the voltage across the capacitor to reach ______ of its final steady-state value:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R2",
+      "subject": "Network Theory",
+      "matter": "Every first-order RL or RC transient follows a single universal exponential formula connecting its initial value right after switching (t = 0⁺) and its final steady-state value (t = ∞). Knowing just three numbers—initial value, final value, and time constant τ—solves almost any switching problem.",
+      "exam_link": "Universal 1st-order formula: x(t) = x(∞) + [x(0⁺) - x(∞)] e^(-t/τ), where x is iL(t) or vC(t).",
+      "count": 10,
+      "sourceQuestion": "In the circuit shown, the switch has been in position A for a long time. At t = 0, the switch moves to position B. The capacitor voltage vC(t) for t > 0 is:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R3",
+      "subject": "Network Theory",
+      "matter": "An inductor opposes sudden changes in current, so an initially unenergized inductor acts as an open circuit (i = 0) right at switching (t = 0⁺) and as a short circuit (v = 0) in DC steady state (t = ∞). A capacitor does the exact opposite: it opposes sudden voltage changes, acting as a short circuit (v = 0) when uncharged at t = 0⁺ and as an open circuit (i = 0) in DC steady state (t = ∞).",
+      "exam_link": "At t = 0⁺ (zero IC): L = Open, C = Short. At t = ∞ (DC steady state): L = Short, C = Open.",
+      "count": 11,
+      "sourceQuestion": "A DC voltage source is connected across a series RLC circuit. Under steady-state conditions, the applied DC voltage drops entirely across the:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R4",
+      "subject": "Network Theory",
+      "matter": "Because capacitor voltage is the time integral of current (vC = (1/C)∫i dt) and current is the derivative of voltage (iC = C dvC/dt), applying a symmetrical square-wave current produces a triangular voltage wave, while applying a triangular voltage wave produces a rectangular (square) current wave.",
+      "exam_link": "Capacitor: Square current → Triangular voltage (integral); Triangular voltage → Rectangular current (derivative).",
+      "count": 3,
+      "sourceQuestion": "If a capacitor is energized by a symmetrical square wave current source, then the steady-state voltage across the capacitor will be:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R5",
+      "subject": "Network Theory",
+      "matter": "Because iC = C(dvC/dt), forcing an instantaneous step change in voltage across an ideal capacitor (with zero resistance) requires dv/dt = ∞, resulting in an infinite impulse current at t = 0. Similarly, connecting two ideal capacitors at different voltages directly together produces an impulse current.",
+      "exam_link": "Step voltage on pure C (or connecting two ideal C's at different voltages) → Infinite Impulse current δ(t). Impulse current kδ(t) into C → Step voltage (k/C)u(t).",
+      "count": 4,
+      "sourceQuestion": "For a purely capacitive circuit, a sudden jump (step input) in the voltage requires ______ current:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R6",
+      "subject": "Network Theory",
+      "matter": "When a DC voltage V is switched onto a series RL circuit with zero initial current, i(0⁺) = 0 so the entire voltage V drops across the inductor. This fixes the initial current slope at di(0⁺)/dt = V/L and the second derivative at d²i(0⁺)/dt² = -RV/L².",
+      "exam_link": "Series RL at t = 0⁺ (zero IC): i(0⁺) = 0, vR(0⁺) = 0, vL(0⁺) = V, di(0⁺)/dt = V/L, d²i(0⁺)/dt² = -RV/L².",
+      "count": 5,
+      "sourceQuestion": "A series RL circuit is excited at t = 0 by closing a switch onto a DC source V. Assuming zero initial conditions, the value of d²i/dt² at t = 0⁺ is:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R7",
+      "subject": "Network Theory",
+      "matter": "The Final Value Theorem in Laplace transforms lets you find the steady-state value of a time-domain signal f(t) as t approaches infinity without computing the inverse Laplace transform, provided all poles of s·F(s) lie in the left half of the s-plane.",
+      "exam_link": "Final Value Theorem: lim(t→∞) f(t) = lim(s→0) [s · F(s)]. (Initial Value: lim(t→0⁺) f(t) = lim(s→∞) [s · F(s)]).",
+      "count": 1,
+      "sourceQuestion": "The Laplace transform F(s) is given by F(s) = 2(s + 1) / [s(s + a)]. If the inverse f(t) as t → ∞ has the value 1/2, then 'a' is:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R8",
+      "subject": "Network Theory",
+      "matter": "In a critically damped response of the form i(t) = K·t·e^(-αt), the current starts at zero, rises to a single peak, and then decays exponentially back to zero. Setting the first derivative di/dt equal to zero locates the exact peak time at t = 1/α.",
+      "exam_link": "For i(t) = K·t·e^(-αt), peak (maximum) occurs at t = 1/α.",
+      "count": 1,
+      "sourceQuestion": "The response of a network is i(t) = Kte⁻ᵅᵗ for t ≥ 0, where α is real and positive. The value of 't' at which i(t) becomes maximum is:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R9",
+      "subject": "Network Theory",
+      "matter": "In a series RC AC circuit, the resistor voltage VR and capacitor voltage VC are always 90° out of phase (VC lags VR by 90°). Therefore, the supply voltage is their right-triangle hypotenuse, not their simple arithmetic sum.",
+      "exam_link": "Series RC AC voltages: V = √(VR² + VC²). For phasors, always add/subtract vectorially (KVL in phasor form).",
+      "count": 2,
+      "sourceQuestion": "In a series RC AC circuit, the total supply voltage is 10 V and the voltage across the resistor is 6 V. What is the voltage across the capacitor?"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R10",
+      "subject": "Network Theory",
+      "matter": "When a charged capacitor (voltage V0) is connected directly across an ideal lossless inductor (zero resistance), energy oscillates back and forth continuously between the capacitor's electric field and the inductor's magnetic field in a pure undamped sine wave.",
+      "exam_link": "Lossless LC oscillation: ω0 = 1/√(LC), Z0 = √(L/C), i(t) = (V0 / Z0) sin(ω0 t).",
+      "count": 1,
+      "sourceQuestion": "In the lossless LC circuit shown (L = 20 mH, C = 1 μF), initial inductor current is zero and initial capacitor voltage is 100 V. Switch S is closed at t = 0. The current through the circuit is:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R11",
+      "subject": "Network Theory",
+      "matter": "Electric current is the rate of flow of charge (i = dq/dt), so total charge transferred over an interval is the integral of current (q = ∫i dt). Similarly, electrical energy absorbed by a component is the time integral of instantaneous power (W = ∫v·i dt).",
+      "exam_link": "i(t) = dq/dt; q = ∫i(t)dt; Energy W = ∫v(t)·i(t)dt.",
+      "count": 3,
+      "sourceQuestion": "The total charge that has entered a circuit element is q(t) = 1.5(1 - e⁻⁵ᵗ) C for t ≥ 0 and q(t) = 0 for t < 0. Find the current in the circuit element for t ≥ 0:"
+    },
+    {
+      "id": "YCT_V1_NT_SS_R12",
+      "subject": "Network Theory",
+      "matter": "In a Laplace s-domain model of a capacitor C initially charged to voltage V and discharging through resistor R, the initial voltage acts as a series source V/s opposing the impedance (R + 1/sC). Simplifying V/s divided by (R + 1/sC) gives the exact s-domain discharge current.",
+      "exam_link": "Capacitor discharge in s-domain: I(s) = V / [R(s + 1/RC)] → i(t) = (V/R)e^(-t/RC).",
+      "count": 1,
+      "sourceQuestion": "A capacitor of 'C' Farads is charged to 'V' volts and then a resistor of 'R' ohms is connected across it at t = 0. The Laplace transform expression for the capacitor discharge current I(s) is:"
+    }
+  ]
+}
