@@ -1,0 +1,1242 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Microwave_and_Communication_System",
+  "questions": [
+    {
+      "id": "YCT_V1_MCS_Q1",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Diffraction in electromagnetic waves takes place due to:",
+      "options": {
+        "A": "Spherical waveforms",
+        "B": "Edge of a sharp obstacle",
+        "C": "Wave passing through a large slot",
+        "D": "Reflections from the ground"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Spherical wavefronts describe radiation from a point source in free space, not the bending mechanism of diffraction.",
+        "B": "Diffraction occurs when electromagnetic waves encounter the edge of a sharp obstacle, corner, or narrow aperture comparable to their wavelength, causing the waves to bend around it.",
+        "C": "When a slot is much larger than the wavelength, the wave passes straight through with negligible diffraction.",
+        "D": "Reflections from the ground cause multipath propagation and fading, not diffraction."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q2",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "In a parabolic reflector, the Cassegrain feed is used for which of the following purposes?",
+      "options": {
+        "A": "In order to make high gain of the system",
+        "B": "In order to make higher bandwidth of the system",
+        "C": "In order to decrease size of the main reflector",
+        "D": "In order to place the feed at a convenient point"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Gain primarily depends on the aperture area of the main parabolic dish and operating frequency, not specifically the Cassegrain sub-reflector.",
+        "B": "Bandwidth is governed by the feed horn design and matching network rather than the Cassegrain arrangement.",
+        "C": "A Cassegrain feed reduces axial length and transmission line loss, not the diameter of the main parabolic reflector.",
+        "D": "Using a hyperbolic sub-reflector, the Cassegrain system places the feed horn and heavy receiver electronics near the vertex of the main dish, making maintenance convenient and shortening waveguide runs."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q3",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "When Nm is the maximum electron density per cubic meter, then the critical frequency fc is given as:",
+      "options": {
+        "A": "2√Nm",
+        "B": "3/√Nm",
+        "C": "9√Nm",
+        "D": "10 Nm"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "The constant 2 is incorrect; deriving from plasma frequency gives approximately 8.98 ≈ 9.",
+        "B": "Critical frequency is directly proportional to the square root of maximum electron density, not inversely proportional.",
+        "C": "The critical frequency of an ionospheric layer is fc = 9√Nm Hz, where Nm is the maximum electron density in electrons per cubic meter.",
+        "D": "Critical frequency varies with the square root of Nm, not linearly with Nm."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q4",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "For a rectangular waveguide of dimensions 3 cm × 2 cm, the dominant cut-off wavelength is:",
+      "options": {
+        "A": "4 cm",
+        "B": "6 cm",
+        "C": "3 cm",
+        "D": "1.5 cm"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "4 cm equals 2b (corresponding to the TE01 mode), which has a shorter cut-off wavelength than the dominant mode.",
+        "B": "For the dominant TE10 mode (m=1, n=0) with broad wall a = 3 cm, the cut-off wavelength is λc = 2a = 2 × 3 = 6 cm.",
+        "C": "3 cm is simply the broad wall dimension 'a', whereas λc = 2a.",
+        "D": "1.5 cm is a/2, which does not satisfy the rectangular waveguide cut-off wavelength formula."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"40\" width=\"180\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"70\" y1=\"25\" x2=\"250\" y2=\"25\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"250\" y1=\"20\" x2=\"250\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"160\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\">a = 3 cm</text><line x1=\"265\" y1=\"40\" x2=\"265\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"260\" y1=\"40\" x2=\"270\" y2=\"40\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"260\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"292\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\">b = 2 cm</text><text x=\"160\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\">TE10 Mode</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q5",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "The dominant TE mode in a rectangular waveguide is:",
+      "options": {
+        "A": "TE22",
+        "B": "TE11",
+        "C": "TE10",
+        "D": "TE01"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "TE22 is a higher-order mode with a much higher cut-off frequency than TE10.",
+        "B": "TE11 has a higher cut-off frequency than both TE10 and TE01 in a rectangular waveguide (though TE11 is dominant in a circular waveguide).",
+        "C": "TE10 has the lowest cut-off frequency (and longest cut-off wavelength λc = 2a) in a rectangular waveguide where a > b, making it the dominant mode.",
+        "D": "TE01 has cut-off wavelength λc = 2b, which is smaller than 2a when a > b, so its cut-off frequency is higher than TE10."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q6",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "Which modes of propagation are supported by a rectangular coaxial line?",
+      "options": {
+        "A": "TEM",
+        "B": "TE",
+        "C": "TM",
+        "D": "TEM, TE or TM"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "While TEM is the dominant mode of a two-conductor coaxial line, it is not the only mode supported at higher frequencies.",
+        "B": "TE modes can propagate above their cut-off frequencies, but coaxial lines also support TEM and TM modes.",
+        "C": "TM modes can propagate at sufficiently high frequencies, alongside TEM and TE modes.",
+        "D": "Because a coaxial line has two separate conductors (inner and outer), it supports TEM as its dominant mode and can also support higher-order TE and TM modes above their cut-off frequencies."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q7",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "Twice the bandwidth of an ideal channel is its:",
+      "options": {
+        "A": "Bit transfer rate",
+        "B": "Baud rate",
+        "C": "Double the signalling rate",
+        "D": "Half the baud rate"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Bit transfer rate equals baud rate multiplied by the number of bits per symbol (log2 M), so it equals 2B only for binary signaling.",
+        "B": "By Nyquist's criterion for an ideal noiseless low-pass channel of bandwidth B, the maximum symbol (signalling) rate without ISI is 2B symbols/sec, which is the baud rate.",
+        "C": "Signalling rate itself is equal to 2B (the baud rate), not half of 2B.",
+        "D": "Half the baud rate equals the bandwidth B, not twice the bandwidth."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q8",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "In a waveguide, the wavelength of a wave is:",
+      "options": {
+        "A": "Directly proportional to the group velocity",
+        "B": "Greater than its value in free space",
+        "C": "Dependent only on the waveguide material",
+        "D": "Inversely proportional to the phase velocity"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Guide wavelength is directly proportional to phase velocity (λg = vp/f), not group velocity.",
+        "B": "Guide wavelength λg = λ0 / √(1 - (λ0/λc)²). Since the denominator is less than 1, λg is always greater than the free-space wavelength λ0.",
+        "C": "Guide wavelength depends on both operating frequency and waveguide cross-sectional dimensions (via λc), not just material.",
+        "D": "Since λg = vp / f, guide wavelength is directly proportional to phase velocity, not inversely proportional."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q9",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "The sum of the interior angles of a closed traverse is (where N = number of sides of the closed traverse):",
+      "options": {
+        "A": "(N - 4) × 90°",
+        "B": "(2N - 4) × 90°",
+        "C": "(2N - 1) × 90°",
+        "D": "(3N - 4) × 90°"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "(N - 4) × 90° gives negative or wrong values for triangles (N = 3) and squares (N = 4).",
+        "B": "For any closed polygon/traverse of N sides, the sum of interior angles is (N - 2) × 180° = (2N - 4) × 90°.",
+        "C": "(2N - 1) × 90° overestimates the interior angle sum by 270°.",
+        "D": "(3N - 4) × 90° does not match basic geometry (for N = 3 it yields 450° instead of 180°)."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q10",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "A waveguide can be treated as a:",
+      "options": {
+        "A": "Low pass filter",
+        "B": "High pass filter",
+        "C": "Band pass filter",
+        "D": "Band stop filter"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A low pass filter passes frequencies below a cut-off, whereas a waveguide attenuates all frequencies below its cut-off frequency fc.",
+        "B": "A hollow metallic waveguide only propagates frequencies above its cut-off frequency fc (and attenuates frequencies below fc), so it behaves as a high pass filter.",
+        "C": "A standard waveguide has no upper cut-off frequency in theory, so it is not inherently a band pass filter.",
+        "D": "A band stop filter rejects a specific middle frequency band, which does not describe waveguide propagation."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q11",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Optical instruments used for the comparison of candle powers of different sources are known as:",
+      "options": {
+        "A": "Candle meter",
+        "B": "Radiometer",
+        "C": "Bunsen meter",
+        "D": "Photometer"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Candle meter is not the standard optical instrument term for comparing luminous intensities of two sources.",
+        "B": "A radiometer measures total radiant flux (electromagnetic radiation power) across a spectrum, not visual candle power comparison.",
+        "C": "Bunsen's grease-spot photometer is one specific type of photometer, not the general class name.",
+        "D": "A photometer is an optical instrument specifically designed to compare the luminous intensities (candle powers) of light sources."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q12",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "Which one of the following waveguide tuning components is not easily adjustable?",
+      "options": {
+        "A": "Screw",
+        "B": "Iris",
+        "C": "Stub",
+        "D": "Plunger"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Tuning screws can be easily threaded in or out of the waveguide wall to vary susceptance.",
+        "B": "An iris (waveguide diaphragm) is a fixed metal plate inserted across the waveguide cross-section to introduce fixed inductive or capacitive susceptance, so it is not easily adjustable.",
+        "C": "A waveguide stub with a movable shorting element can be tuned smoothly.",
+        "D": "A sliding shorting plunger is specifically designed to move along the waveguide for easy impedance adjustment."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q13",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "The cavity magnetron uses strapping to:",
+      "options": {
+        "A": "Ensure bunching",
+        "B": "Improve the phase focusing effect",
+        "C": "Prevent cathode back heating",
+        "D": "Prevent mode jumping"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Electron bunching in a magnetron is achieved by crossed electric and magnetic fields, not strapping.",
+        "B": "Phase focusing is inherent to the interaction of electrons with the RF field in the interaction space.",
+        "C": "Cathode back-heating is caused by out-of-phase electrons returning to the cathode and is managed by cathode design, not strapping.",
+        "D": "Strapping connects alternate anode resonator segments with conducting rings to increase frequency separation between the desired π-mode and adjacent modes, thereby preventing mode jumping."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q14",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "An efficient method to reduce the steepness of a travelling wave front is:",
+      "options": {
+        "A": "By connecting an inductor between line and earth wire",
+        "B": "By connecting a capacitor between line and earth wire",
+        "C": "By connecting an inductor in series with the line",
+        "D": "Either (B) or (C)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "An inductor connected in shunt to earth passes low frequencies to ground and acts as high impedance to steep high-frequency surges, so it does not flatten the wavefront.",
+        "B": "A shunt capacitor between line and earth absorbs high-frequency surge energy and slows the rate of voltage rise, reducing wavefront steepness.",
+        "C": "A series inductor opposes sudden changes in surge current (V = L di/dt), acting as a low-pass filter that flattens the steep wavefront.",
+        "D": "Both a shunt capacitor (line to earth) and a series inductor (in the line) act as surge modifiers that effectively reduce the steepness of a travelling wave front."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q15",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Which of the following devices uses a helix?",
+      "options": {
+        "A": "Klystron Amplifier",
+        "B": "Klystron Oscillator",
+        "C": "TWT",
+        "D": "Both (A) and (B)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "A two-cavity or multi-cavity klystron amplifier uses resonant cavities, not a helix.",
+        "B": "A reflex klystron oscillator uses a single resonant cavity and a repeller electrode, not a helix.",
+        "C": "A Travelling Wave Tube (TWT) uses a helical slow-wave structure to slow down the axial velocity of the RF wave so it matches the electron beam velocity for continuous wideband amplification.",
+        "D": "Neither klystron amplifiers nor klystron oscillators use a helical slow-wave structure."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q16",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Which TM mode in a rectangular waveguide has the lowest cut-off frequency?",
+      "options": {
+        "A": "TM11",
+        "B": "TM01",
+        "C": "TM10",
+        "D": "TM21"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In TMmn modes, neither m nor n can be zero (otherwise all field components vanish). Hence m = 1, n = 1 (TM11) is the lowest-order TM mode with the lowest cut-off frequency.",
+        "B": "TM01 cannot exist in a rectangular waveguide because setting m = 0 forces the longitudinal electric field Ez to zero everywhere.",
+        "C": "TM10 cannot exist in a rectangular waveguide because setting n = 0 forces Ez = 0 everywhere.",
+        "D": "TM21 exists, but its cut-off frequency is higher than that of TM11."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q17",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Moderate",
+      "question": "The most powerful solid-state microwave device is:",
+      "options": {
+        "A": "GUNN diode",
+        "B": "IMPATT diode",
+        "C": "MESFET",
+        "D": "Varactor"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Gunn diodes are low-noise transferred-electron oscillators with lower CW output power than IMPATT diodes.",
+        "B": "The IMPATT (Impact Ionization Avalanche Transit-Time) diode exhibits negative resistance at microwave frequencies and delivers the highest CW/pulsed microwave output power among common solid-state diodes.",
+        "C": "MESFETs are widely used for low-noise microwave amplification and moderate power, not the highest diode power generation.",
+        "D": "A varactor diode is a voltage-variable capacitance diode used for frequency multiplication and tuning, not high-power generation."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q18",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Full duplex operation:",
+      "options": {
+        "A": "Requires two pairs of cable (or separate transmit/receive paths)",
+        "B": "Can transfer data in both directions at once",
+        "C": "Requires modems at both ends of the circuit",
+        "D": "All of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Traditional full-duplex wired links use two pairs of conductors (four-wire circuit) to provide simultaneous independent transmit and receive paths.",
+        "B": "The defining characteristic of full-duplex communication is simultaneous bidirectional data transmission.",
+        "C": "For analog line data communication, both ends require a modem (modulator-demodulator) capable of simultaneous transmission and reception.",
+        "D": "All three statements describe classical full-duplex data communication circuits."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q19",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "The working of an optical fiber is based on which of the following properties of electromagnetic waves?",
+      "options": {
+        "A": "Dispersion",
+        "B": "Refraction",
+        "C": "Scattering",
+        "D": "Total internal reflection"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Dispersion is an undesirable pulse-spreading effect that limits fiber bandwidth, not its guiding principle.",
+        "B": "Simple refraction bends light out of the core into the cladding, causing light loss.",
+        "C": "Rayleigh scattering causes signal attenuation in optical fibers rather than guiding light.",
+        "D": "Light is guided through the higher-index core of an optical fiber by repeated Total Internal Reflection (TIR) at the core-cladding boundary when the angle of incidence exceeds the critical angle."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"30\" width=\"260\" height=\"120\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"60\" width=\"260\" height=\"60\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"5,3\"/><polyline points=\"40,90 100,60 160,120 220,60 280,90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Cladding (n2 &lt; n1)</text><text x=\"160\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Core (n1)</text><text x=\"160\" y=\"142\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Total Internal Reflection</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q20",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "The cladding which surrounds the optical fiber core is used:",
+      "options": {
+        "A": "Only to mechanically protect the fiber",
+        "B": "To reduce optical interference",
+        "C": "Because it helps to guide light in the core",
+        "D": "To ensure that refractive index remains constant"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Mechanical protection is mainly provided by the outer buffer coating and jacket, not the cladding alone.",
+        "B": "While cladding isolates the core optically, its primary functional role is creating the refractive index boundary needed for TIR.",
+        "C": "Cladding has a lower refractive index than the core (n2 < n1), creating the abrupt index step required for Total Internal Reflection to confine and guide light within the core.",
+        "D": "Cladding deliberately creates a refractive index difference (not constancy) relative to the core."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q21",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Easy",
+      "question": "Cut-off frequency of the TEM mode is:",
+      "options": {
+        "A": "0.5",
+        "B": "∞",
+        "C": "1",
+        "D": "0"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.5 has no physical basis for TEM cut-off frequency.",
+        "B": "Infinite cut-off frequency would mean no frequency could ever propagate, which is false for TEM lines.",
+        "C": "1 Hz is not the cut-off frequency; TEM lines propagate down to DC.",
+        "D": "In TEM waves (on two-conductor lines like coaxial or parallel-wire lines), both E and H fields are purely transverse, so they can propagate from DC (0 Hz) upward—meaning fc = 0."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q22",
+      "subject": "Microwave and Communication System",
+      "chapter": "Electromagnetic Wave in Guided Media",
+      "difficulty": "Hard",
+      "question": "For a rectangular waveguide with dimensions a = 2.28 cm and b = 1.016 cm, the cut-off frequency of the TM21 mode will be:",
+      "options": {
+        "A": "14.7644 GHz",
+        "B": "16.1564 GHz",
+        "C": "19.753 GHz",
+        "D": "30.248 GHz"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "14.7644 GHz corresponds to the TE01 mode cut-off (c / 2b), not TM21.",
+        "B": "16.1564 GHz corresponds to the TE11/TM11 mode cut-off, not TM21.",
+        "C": "Using fc = (c/2)√[(m/a)² + (n/b)²] with m = 2, n = 1, a = 2.28 cm, b = 1.016 cm, and c = 3×10¹⁰ cm/s: fc = 1.5×10¹⁰ × √[(2/2.28)² + (1/1.016)²] = 1.5×10¹⁰ × 1.3169 = 19.753 GHz.",
+        "D": "30.248 GHz is too high and does not match the TM21 mode indices."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q23",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Easy",
+      "question": "For an optical fiber, the refractive index of the core and cladding can be respectively:",
+      "options": {
+        "A": "1.5, 1.5",
+        "B": "1.5, 1.47",
+        "C": "1.47, 1.5",
+        "D": "1, 1"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "If core and cladding have equal refractive indices (1.5, 1.5), total internal reflection cannot occur.",
+        "B": "For total internal reflection, the core refractive index n1 must be slightly greater than the cladding refractive index n2 (e.g., n1 = 1.5 and n2 = 1.47).",
+        "C": "If core index (1.47) is less than cladding index (1.5), light bends away from the core and escapes.",
+        "D": "A refractive index of 1 corresponds to vacuum/air and provides no optical confinement."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q24",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Easy",
+      "question": "What is the wavelength of an electromagnetic wave in a waveguide?",
+      "options": {
+        "A": "Directly proportional to the group velocity",
+        "B": "Greater than in free space",
+        "C": "Less than in free space",
+        "D": "Inversely proportional to the phase velocity"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Guide wavelength is proportional to phase velocity (vp), not group velocity (vg).",
+        "B": "Because λg = λ0 / √(1 - (fc/f)²), the guide wavelength inside a waveguide is always greater than the free-space wavelength λ0.",
+        "C": "The guide wavelength is never less than the free-space wavelength for propagating modes in an air-filled waveguide.",
+        "D": "λg = vp / f, so guide wavelength is directly proportional to phase velocity."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q25",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Moderate",
+      "question": "Which statement is NOT true regarding losses in optical fibers?",
+      "options": {
+        "A": "Losses in optical fibers can be caused by impurities",
+        "B": "Losses in optical fibers can be caused by micro-bending",
+        "C": "Losses in optical fibers can be caused by attenuation in the glass",
+        "D": "Losses in optical fibers can be caused by stepped index operation"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "True statement: OH⁻ ions and transition metal impurities cause extrinsic absorption loss.",
+        "B": "True statement: Micro-bending causes light rays to strike the core-cladding interface below the critical angle and radiate out.",
+        "C": "True statement: Intrinsic absorption and Rayleigh scattering in silica glass cause attenuation.",
+        "D": "False statement: Step-index operation is a refractive index profile (which causes modal dispersion in multimode fibers), not an inherent loss mechanism."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q26",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Moderate",
+      "question": "The main disadvantage of the two-hole directional coupler is:",
+      "options": {
+        "A": "Low directional coupling",
+        "B": "Poor directivity",
+        "C": "High SWR",
+        "D": "Narrow bandwidth"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Coupling level can be designed as needed by choosing hole size.",
+        "B": "At its design frequency, the two-hole coupler achieves good directivity because backward waves cancel out.",
+        "C": "SWR is kept low by proper aperture design and matched terminations.",
+        "D": "Because the two holes are spaced exactly λg/4 apart to cancel the backward wave, this cancellation holds accurately only near a single frequency—resulting in narrow bandwidth."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q27",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Easy",
+      "question": "Which of the following modes does NOT exist in hollow metallic waveguides?",
+      "options": {
+        "A": "TE10 mode",
+        "B": "TE11 mode",
+        "C": "TEM mode",
+        "D": "TM01 mode"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "TE10 is the dominant propagating mode in a rectangular waveguide.",
+        "B": "TE11 exists in both rectangular and circular waveguides (and is dominant in circular waveguides).",
+        "C": "TEM waves require at least two separate conductors to support a potential difference and axial conduction current; a single hollow metallic waveguide cannot support TEM mode.",
+        "D": "TM01 exists in circular waveguides (though not in rectangular waveguides); however, TEM never exists in any single-conductor hollow waveguide."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q28",
+      "subject": "Microwave and Communication System",
+      "chapter": "Wave Guide Component",
+      "difficulty": "Easy",
+      "question": "The dominant TE mode in a rectangular waveguide is:",
+      "options": {
+        "A": "TE01",
+        "B": "TE10",
+        "C": "TE11",
+        "D": "TE22"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "TE01 has a higher cut-off frequency than TE10 when broad wall a > narrow wall b.",
+        "B": "TE10 has the lowest cut-off frequency (fc = c / 2a) and widest single-mode operating band in a rectangular waveguide, making it the dominant mode.",
+        "C": "TE11 is a higher-order mode in rectangular waveguides.",
+        "D": "TE22 is a much higher-order mode with a high cut-off frequency."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q29",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "The main advantages of optical fiber cable over coaxial cable are:",
+      "options": {
+        "A": "Narrow bandwidth and high external interference",
+        "B": "Narrow bandwidth and low external interference",
+        "C": "Wide bandwidth and high external interference",
+        "D": "Wide bandwidth and low external interference"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Optical fibers have neither narrow bandwidth nor high external interference.",
+        "B": "Optical fibers offer extremely wide bandwidth, not narrow bandwidth.",
+        "C": "Because optical fibers are dielectric (glass/plastic) and carry light instead of electrical currents, they are immune to electromagnetic interference.",
+        "D": "Optical fibers support huge information bandwidth (terahertz range) and are virtually immune to external electromagnetic interference (EMI) and crosstalk."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q30",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "The resonance frequency of a cavity resonator depends on:",
+      "options": {
+        "A": "Length of the cavity only",
+        "B": "Width of the cavity only",
+        "C": "Cross-section of the cavity only",
+        "D": "Volume of the cavity"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Length alone does not determine the 3D standing-wave boundary conditions inside a cavity.",
+        "B": "Width alone is insufficient; all three physical dimensions (a, b, d) enter the resonant frequency equation.",
+        "C": "Cross-section determines waveguide cut-off, whereas cavity resonance also depends on axial length.",
+        "D": "A cavity resonator is a closed 3D metallic enclosure whose resonant frequency depends on all three dimensions—i.e., the volume and geometry of the cavity."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q31",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "A communication circuit resonates at a frequency of 1 kHz and has a quality factor Q = 10. What will be the bandwidth corresponding to half-power points?",
+      "options": {
+        "A": "100 Hz",
+        "B": "10 Hz",
+        "C": "1000 Hz",
+        "D": "1 Hz"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Bandwidth BW = fr / Q = 1000 Hz / 10 = 100 Hz.",
+        "B": "10 Hz would require Q = 100 at fr = 1 kHz.",
+        "C": "1000 Hz is the resonant frequency itself (which would mean Q = 1).",
+        "D": "1 Hz would require Q = 1000."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q32",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "The cross slope provided to raise the middle of a road surface in the transverse direction, with the sole purpose of draining rainwater from the road surface towards the edges, is termed as:",
+      "options": {
+        "A": "Tilt",
+        "B": "Camber",
+        "C": "Super elevation",
+        "D": "Drift"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Tilt is a general inclination term, not the highway engineering term for transverse drainage slope.",
+        "B": "Camber (or crossfall) is the transverse slope provided to a road surface to drain rainwater away from the carriageway toward the edges.",
+        "C": "Super elevation (banking) raises the outer edge of a curved road to counteract centrifugal force, not solely for drainage.",
+        "D": "Drift refers to lateral deviation or gradual shift, not a road cross-slope."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q33",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Moderate",
+      "question": "Which distortion is least significant for audio amplifiers?",
+      "options": {
+        "A": "Frequency distortion",
+        "B": "Phase distortion",
+        "C": "Intermodulation distortion",
+        "D": "Harmonic distortion"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Frequency distortion alters the relative loudness of bass, mid, and treble tones, which is easily noticed by the human ear.",
+        "B": "The human ear is relatively insensitive to small phase shifts between frequency components, making phase distortion the least significant in audio amplifiers (unlike video amplifiers).",
+        "C": "Intermodulation distortion generates unpleasant sum and difference frequencies that are very audible.",
+        "D": "Harmonic distortion creates unwanted multiples of the input frequency, degrading sound quality noticeably."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q34",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "The core in an optical fiber has:",
+      "options": {
+        "A": "Less refractive index than air",
+        "B": "Less refractive index than the cladding",
+        "C": "More refractive index than the cladding",
+        "D": "Same refractive index as the cladding"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Air has a refractive index of ~1.0, whereas glass/plastic fiber cores have refractive indices around 1.45–1.55.",
+        "B": "If the core had a lower index than the cladding, light would refract out into the cladding instead of undergoing total internal reflection.",
+        "C": "The core must have a higher refractive index than the surrounding cladding (n1 > n2) so that light undergoes Total Internal Reflection at the core-cladding interface.",
+        "D": "Equal refractive indices provide no optical boundary to reflect light back into the core."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q35",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Moderate",
+      "question": "A certain optical fiber has refractive indices n1 = 1.40 and n2 = 1.05 (printed in exam as clad n1 = 1.40 and core n2 = 1.05). Its numerical aperture will be:",
+      "options": {
+        "A": "0.8575",
+        "B": "0.9260",
+        "C": "0.3500",
+        "D": "0.1585"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.8575 is n1² - n2² = 1.96 - 1.1025 before taking the square root.",
+        "B": "Numerical Aperture NA = √(n1² - n2²) = √(1.40² - 1.05²) = √(1.96 - 1.1025) = √0.8575 = 0.9260. (Note: physically core index n1 must exceed cladding index n2.)",
+        "C": "0.3500 is simply the linear difference (1.40 - 1.05), not √(n1² - n2²).",
+        "D": "0.1585 does not match the numerical aperture formula."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q36",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Moderate",
+      "question": "Dispersion in an optical fiber used in a communication link is primarily of which type (as keyed in exam)?",
+      "options": {
+        "A": "Angular dispersion",
+        "B": "Modal dispersion",
+        "C": "Chromatic dispersion",
+        "D": "All of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Angular dispersion is associated with prisms and diffraction gratings rather than standard fiber pulse broadening.",
+        "B": "Modal (intermodal) dispersion occurs in multimode fibers because different light modes travel different path lengths and arrive at different times, dominating pulse spreading in multimode links.",
+        "C": "Chromatic dispersion (material + waveguide dispersion) also occurs in fibers, especially single-mode fibers, though the exam key selects Modal dispersion.",
+        "D": "Angular dispersion is not a standard optical fiber link dispersion category, ruling out 'All of these'."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q37",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "PM optical fiber means ______ optical fiber.",
+      "options": {
+        "A": "Phase maintaining",
+        "B": "Polarization maintaining",
+        "C": "Pulse modulation",
+        "D": "Plastic material"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "PM does not stand for phase maintaining.",
+        "B": "PM stands for Polarization-Maintaining optical fiber, which preserves the linear polarization state of launched light using high birefringence.",
+        "C": "Pulse modulation is a signaling technique, not an optical fiber type.",
+        "D": "Plastic optical fiber is abbreviated POF, not PM."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q38",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "Numerical aperture of an optical fiber represents:",
+      "options": {
+        "A": "Cross-sectional area of optical fiber cable",
+        "B": "Cross-sectional area of core of optical fiber cable",
+        "C": "Cross-sectional area of core and cladding of optical fiber cable",
+        "D": "Light collecting capacity of optical fiber cable"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Numerical aperture is a dimensionless quantity, not a physical cable area.",
+        "B": "Core cross-sectional area is measured in µm², whereas NA = sin(θa) is dimensionless.",
+        "C": "Combined core and cladding area is a geometric size, not numerical aperture.",
+        "D": "Numerical aperture (NA = sin θa = √(n1² - n2²)) measures the light-gathering (collecting) ability of an optical fiber."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q39",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Moderate",
+      "question": "Resonant mode power supplies in comparison to square-wave (hard-switched) mode ones:",
+      "options": {
+        "A": "Are slower in control action",
+        "B": "Have negligible switching power loss",
+        "C": "Do not cause over-voltages",
+        "D": "Have smaller component count"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Resonant converters operate at high frequencies and are not chosen for being slower.",
+        "B": "Resonant mode power supplies use Zero-Voltage Switching (ZVS) or Zero-Current Switching (ZCS), drastically reducing switching losses to near-negligible levels.",
+        "C": "Resonant tank circuits can actually experience high peak voltage or current stresses on components.",
+        "D": "Resonant power supplies require additional resonant L-C tank components, increasing component count rather than reducing it."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q40",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "Which of the following transmission lines is non-radiating?",
+      "options": {
+        "A": "Open two-wire line",
+        "B": "Co-axial line",
+        "C": "Both of the above",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "An open two-wire line has unshielded fields that radiate electromagnetic energy significantly at high frequencies.",
+        "B": "In a coaxial cable, the electric and magnetic fields are completely confined within the dielectric between the inner conductor and the grounded outer metallic shield, making it non-radiating.",
+        "C": "Open two-wire lines radiate at high frequencies, so both cannot be non-radiating.",
+        "D": "Coaxial cable is a classic non-radiating shielded transmission line."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q41",
+      "subject": "Microwave and Communication System",
+      "chapter": "Resonators, Microwave Tubes",
+      "difficulty": "Easy",
+      "question": "The best method for measurement of temperatures of hot bodies radiating energy in the visible spectrum is:",
+      "options": {
+        "A": "Bolometer",
+        "B": "Optical pyrometer",
+        "C": "Thermocouple",
+        "D": "Thermopile"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A bolometer measures incident radiant power (mostly infrared/microwave) via resistance change, not visible-spectrum brightness matching.",
+        "B": "An optical pyrometer is a non-contact thermometer that matches the brightness of a calibrated filament against a hot body's visible radiation, ideal for 700°C to 4000°C.",
+        "C": "Thermocouples require direct physical contact and have lower upper temperature limits than optical pyrometers.",
+        "D": "A thermopile is a series array of thermocouples used in total-radiation pyrometers rather than visible-spectrum optical brightness comparison."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q42",
+      "subject": "Microwave and Communication System",
+      "chapter": "Microwave Generator and Amplifier",
+      "difficulty": "Moderate",
+      "question": "Determine the Nyquist rate of the signal x(t) = cos(200πt) sin(300πt) according to the sampling theorem (where 't' indicates continuous time domain):",
+      "options": {
+        "A": "150 Hz",
+        "B": "100 Hz",
+        "C": "500 Hz",
+        "D": "250 Hz"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "150 Hz is only the frequency of the sin(300πt) term alone, ignoring the product-to-sum frequency addition.",
+        "B": "100 Hz is only the frequency of the cos(200πt) term alone.",
+        "C": "Using product-to-sum identity: x(t) = 0.5[sin(500πt) + sin(100πt)]. The maximum frequency is fmax = 500π / 2π = 250 Hz, so Nyquist rate fs = 2 × fmax = 500 Hz.",
+        "D": "250 Hz is the maximum signal frequency fmax, not the Nyquist rate (2 × fmax)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q43",
+      "subject": "Microwave and Communication System",
+      "chapter": "Microwave Generator and Amplifier",
+      "difficulty": "Hard",
+      "question": "Which of the following AC bridge detector pairs is NOT correctly matched?",
+      "options": {
+        "A": "Vibration galvanometer : 5 Hz to 1 kHz",
+        "B": "Headphones : 250 Hz to 4 kHz",
+        "C": "Tuned amplifier detector : 1 Hz to 500 Hz",
+        "D": "D'Arsonval galvanometer : 0 Hz"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Correctly matched: Vibration galvanometers are standard AC null detectors for power and low audio frequencies (5 Hz to 1 kHz).",
+        "B": "Correctly matched: Headphones are sensitive acoustic null detectors in the audio band (250 Hz to 4 kHz).",
+        "C": "Incorrectly matched: Tuned amplifier detectors operate over a very wide frequency range (typically 10 Hz to 100 kHz), not restricted to 1 Hz–500 Hz.",
+        "D": "Correctly matched: D'Arsonval (PMMC) galvanometers respond only to DC (0 Hz)."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q44",
+      "subject": "Microwave and Communication System",
+      "chapter": "Microwave Generator and Amplifier",
+      "difficulty": "Moderate",
+      "question": "One of the reasons why conventional vacuum tubes eventually fail at microwave frequencies is that their:",
+      "options": {
+        "A": "Noise figure increases",
+        "B": "Transit time becomes too short",
+        "C": "Shunt capacitive reactances become too large",
+        "D": "Series inductive reactances become too small"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At microwave frequencies, induced grid noise and transit-time effects cause the noise figure of conventional vacuum tubes to rise sharply, degrading performance until they fail.",
+        "B": "At microwave frequencies, electron transit time becomes too LONG compared to the RF signal period, not too short.",
+        "C": "Shunt capacitive reactance Xc = 1/(2πfC) becomes too SMALL (causing shorting), not too large.",
+        "D": "Series lead inductive reactance XL = 2πfL becomes too LARGE, not too small."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q45",
+      "subject": "Microwave and Communication System",
+      "chapter": "Microwave Generator and Amplifier",
+      "difficulty": "Moderate",
+      "question": "In microwave telemetry, repeater stations are typically required at every:",
+      "options": {
+        "A": "2 km",
+        "B": "5 km",
+        "C": "40 km",
+        "D": "100 km"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 km is unnecessarily short for line-of-sight microwave relay towers.",
+        "B": "5 km is far shorter than the radio horizon of standard microwave relay towers.",
+        "C": "Because microwaves propagate via line-of-sight and Earth's curvature blocks direct paths over long distances, terrestrial microwave repeater stations are typically spaced about 40–50 km apart.",
+        "D": "100 km exceeds typical terrestrial line-of-sight range unless towers are mounted on very high mountains."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_MCS_Q46",
+      "subject": "Microwave and Communication System",
+      "chapter": "Microwave Generator and Amplifier",
+      "difficulty": "Easy",
+      "question": "A PIN diode is:",
+      "options": {
+        "A": "A metal-semiconductor point contact diode",
+        "B": "A microwave mixer diode",
+        "C": "Often used as a microwave detector",
+        "D": "Suitable for use as a microwave switch"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "A metal-semiconductor junction describes a Schottky barrier diode, not a PIN diode.",
+        "B": "Schottky diodes are preferred as microwave mixers due to their fast switching and low noise.",
+        "C": "Point-contact and Schottky diodes are used as microwave detectors, not PIN diodes.",
+        "D": "A PIN diode has a wide intrinsic (I) layer between P and N regions, giving very low resistance when forward-biased and very low capacitance when reverse-biased—making it ideal as a microwave RF switch and attenuator."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_MCS_R1",
+      "subject": "Microwave and Communication System",
+      "matter": "Diffraction is the bending and spreading of electromagnetic waves when they encounter the sharp edge of an obstacle, a corner, or a narrow opening comparable in size to their wavelength. This allows radio signals to reach areas behind hills or buildings that have no direct line of sight.",
+      "exam_link": "Diffraction happens at the edge of a sharp obstacle or narrow aperture (comparable to λ).",
+      "count": 1,
+      "sourceQuestion": "Diffraction in electromagnetic waves takes place due to:"
+    },
+    {
+      "id": "YCT_V1_MCS_R2",
+      "subject": "Microwave and Communication System",
+      "matter": "A Cassegrain feed system in a parabolic dish antenna uses a small hyperbolic sub-reflector placed near the focus of the main reflector. It bounces incoming signals back to a feed horn mounted at the center vertex of the main dish, shortening waveguide runs and placing heavy equipment at a convenient location.",
+      "exam_link": "Cassegrain feed purpose = place the feed at a convenient point behind/at the main reflector vertex.",
+      "count": 1,
+      "sourceQuestion": "In a parabolic reflector, the Cassegrain feed is used for which of the following purposes?"
+    },
+    {
+      "id": "YCT_V1_MCS_R3",
+      "subject": "Microwave and Communication System",
+      "matter": "The critical frequency of an ionospheric layer is the highest radio frequency that can be reflected back to Earth when transmitted vertically upward. It depends directly on the square root of the maximum free electron density in that ionospheric layer.",
+      "exam_link": "Critical frequency formula: fc = 9√Nm (Hz), where Nm is max electron density in m⁻³.",
+      "count": 1,
+      "sourceQuestion": "When Nm is the maximum electron density per cubic meter, then the critical frequency fc is given as:"
+    },
+    {
+      "id": "YCT_V1_MCS_R4",
+      "subject": "Microwave and Communication System",
+      "matter": "In a rectangular waveguide with broad wall 'a' and narrow wall 'b' (a > b), the dominant mode is TE10 because it has the lowest cut-off frequency and longest cut-off wavelength. For any TEmn or TMmn mode, the cut-off frequency determines the minimum frequency that can propagate without attenuation.",
+      "exam_link": "Dominant mode = TE10 (λc = 2a, fc = c/2a). General formula: fc = (c/2)√[(m/a)² + (n/b)²].",
+      "count": 4,
+      "sourceQuestion": "The dominant TE mode in a rectangular waveguide is:"
+    },
+    {
+      "id": "YCT_V1_MCS_R5",
+      "subject": "Microwave and Communication System",
+      "matter": "A Transverse Electromagnetic (TEM) wave has both electric and magnetic fields completely perpendicular to the direction of travel and has a cut-off frequency of 0 Hz (it can carry DC). TEM waves require at least two separate conductors—so coaxial lines support TEM, TE, and TM modes, whereas single hollow metallic waveguides cannot support TEM mode.",
+      "exam_link": "TEM mode: fc = 0 Hz; exists in coaxial lines (supports TEM, TE, TM) but NEVER in hollow waveguides.",
+      "count": 3,
+      "sourceQuestion": "Which of the following modes does NOT exist in hollow metallic waveguides?"
+    },
+    {
+      "id": "YCT_V1_MCS_R6",
+      "subject": "Microwave and Communication System",
+      "matter": "According to Nyquist's signaling theorem for an ideal noiseless channel of bandwidth B Hz, the maximum rate at which independent symbols can be transmitted without inter-symbol interference is 2B symbols per second. This maximum symbol rate is known as the baud rate.",
+      "exam_link": "Max baud rate (signalling rate) of an ideal channel = 2 × Bandwidth (2B).",
+      "count": 1,
+      "sourceQuestion": "Twice the bandwidth of an ideal channel is its:"
+    },
+    {
+      "id": "YCT_V1_MCS_R7",
+      "subject": "Microwave and Communication System",
+      "matter": "Inside a hollow metallic waveguide, electromagnetic waves travel by bouncing off the conducting walls, which stretches the distance between successive wavefronts along the guide axis. Consequently, the guide wavelength is always longer than the free-space wavelength of the same signal.",
+      "exam_link": "Guide wavelength λg = λ0 / √(1 - (fc/f)²) is ALWAYS greater than free-space wavelength λ0.",
+      "count": 2,
+      "sourceQuestion": "In a waveguide, the wavelength of a wave is:"
+    },
+    {
+      "id": "YCT_V1_MCS_R8",
+      "subject": "Microwave and Communication System",
+      "matter": "A hollow metallic waveguide only allows electromagnetic waves whose frequency exceeds its cut-off frequency to propagate freely, while rapidly attenuating all lower frequencies. Because it blocks low frequencies and passes high frequencies, a waveguide inherently behaves like a high-pass filter.",
+      "exam_link": "Waveguide acts as a High-Pass Filter (passes f > fc, attenuates f < fc).",
+      "count": 1,
+      "sourceQuestion": "A waveguide can be treated as a:"
+    },
+    {
+      "id": "YCT_V1_MCS_R9",
+      "subject": "Microwave and Communication System",
+      "matter": "A waveguide iris (diaphragm) is a thin metallic plate with an opening placed across the inside of a waveguide to introduce fixed inductive or capacitive reactance for impedance matching. Unlike tuning screws, stubs, or sliding plungers, an iris has a fixed physical opening and cannot be easily adjusted after installation.",
+      "exam_link": "Waveguide tuning: Screws, stubs, plungers = adjustable; Iris = NOT easily adjustable.",
+      "count": 1,
+      "sourceQuestion": "Which one of the following waveguide tuning components is not easily adjustable?"
+    },
+    {
+      "id": "YCT_V1_MCS_R10",
+      "subject": "Microwave and Communication System",
+      "matter": "In a multi-cavity magnetron, multiple resonant modes can occur at closely spaced frequencies, causing unstable frequency shifts called mode jumping. Strapping connects alternate anode segments of identical polarity with conducting rings to push unwanted modes further away from the operating π-mode.",
+      "exam_link": "Magnetron strapping is used to prevent mode jumping (stabilizes π-mode).",
+      "count": 1,
+      "sourceQuestion": "The cavity magnetron uses strapping to:"
+    },
+    {
+      "id": "YCT_V1_MCS_R11",
+      "subject": "Microwave and Communication System",
+      "matter": "A Travelling Wave Tube (TWT) is a wideband microwave amplifier that uses a wire helix as a slow-wave structure. The helix slows down the forward axial speed of the microwave signal so it travels in sync with an electron beam, allowing continuous energy transfer and high-gain amplification.",
+      "exam_link": "Helix slow-wave structure is used in a Travelling Wave Tube (TWT) for wideband amplification.",
+      "count": 1,
+      "sourceQuestion": "Which of the following devices uses a helix?"
+    },
+    {
+      "id": "YCT_V1_MCS_R12",
+      "subject": "Microwave and Communication System",
+      "matter": "In a rectangular waveguide, Transverse Magnetic (TM) modes require both mode indices m and n to be non-zero, otherwise the longitudinal electric field vanishes completely. Therefore, TM01 and TM10 cannot exist, making TM11 the lowest-order TM mode.",
+      "exam_link": "Lowest TM mode in a rectangular waveguide = TM11 (neither m nor n can be 0).",
+      "count": 1,
+      "sourceQuestion": "Which TM mode in a rectangular waveguide has the lowest cut-off frequency?"
+    },
+    {
+      "id": "YCT_V1_MCS_R13",
+      "subject": "Microwave and Communication System",
+      "matter": "The IMPATT (Impact Ionization Avalanche Transit-Time) diode is a semiconductor microwave device that combines avalanche breakdown with carrier transit-time delay to produce negative resistance. Among standard solid-state microwave diodes, it generates the highest continuous-wave and pulsed RF output power.",
+      "exam_link": "Most powerful solid-state microwave diode = IMPATT diode (operates via negative resistance).",
+      "count": 1,
+      "sourceQuestion": "The most powerful solid-state microwave device is:"
+    },
+    {
+      "id": "YCT_V1_MCS_R14",
+      "subject": "Microwave and Communication System",
+      "matter": "Optical fibers guide light pulses over long distances using Total Internal Reflection (TIR). The central glass or plastic core is surrounded by a cladding layer with a slightly lower refractive index (n1 > n2), ensuring light rays hitting the boundary above the critical angle reflect completely back into the core with wide bandwidth and immunity to electromagnetic interference.",
+      "exam_link": "Optical fiber principle = Total Internal Reflection (TIR); requires n_core (n1) > n_cladding (n2), e.g., 1.5 vs 1.47.",
+      "count": 5,
+      "sourceQuestion": "The working of an optical fiber is based on which of the following properties of electromagnetic waves?"
+    },
+    {
+      "id": "YCT_V1_MCS_R15",
+      "subject": "Microwave and Communication System",
+      "matter": "Numerical Aperture (NA) quantifies the light-gathering capacity of an optical fiber by defining the maximum acceptance cone angle at which incoming light can enter the core and still undergo total internal reflection. A larger refractive index difference between core and cladding yields a higher numerical aperture.",
+      "exam_link": "Numerical Aperture = light collecting capacity; formula: NA = sin(θa) = √(n1² - n2²).",
+      "count": 2,
+      "sourceQuestion": "Numerical aperture of an optical fiber represents:"
+    },
+    {
+      "id": "YCT_V1_MCS_R16",
+      "subject": "Microwave and Communication System",
+      "matter": "A two-hole directional coupler couples microwave power between a main and auxiliary waveguide through two small holes spaced a quarter guide wavelength (λg/4) apart so backward waves cancel. Because exact quarter-wave cancellation occurs only around one design frequency, its main drawback is narrow bandwidth.",
+      "exam_link": "Two-hole directional coupler: holes spaced λg/4 apart → main disadvantage is narrow bandwidth.",
+      "count": 1,
+      "sourceQuestion": "The main disadvantage of the two-hole directional coupler is:"
+    },
+    {
+      "id": "YCT_V1_MCS_R17",
+      "subject": "Microwave and Communication System",
+      "matter": "The half-power (3 dB) bandwidth of a resonant communication circuit measures how wide a band of frequencies it passes around its resonant frequency. It is inversely proportional to the circuit's Quality factor (Q): a higher Q gives a sharper, narrower bandwidth.",
+      "exam_link": "Bandwidth formula: BW = fr / Q (where fr = resonant frequency, Q = quality factor).",
+      "count": 1,
+      "sourceQuestion": "A communication circuit resonates at a frequency of 1 kHz and has a quality factor Q = 10. What will be the bandwidth corresponding to half-power points?"
+    },
+    {
+      "id": "YCT_V1_MCS_R18",
+      "subject": "Microwave and Communication System",
+      "matter": "A coaxial cable consists of an inner conductor surrounded by a dielectric and a grounded cylindrical outer metallic shield. Because the electric and magnetic fields are completely trapped between the two conductors, coaxial cables are non-radiating and resist external interference, unlike open two-wire lines.",
+      "exam_link": "Coaxial line = non-radiating (shielded); Open two-wire line = radiating at high frequencies.",
+      "count": 1,
+      "sourceQuestion": "Which of the following transmission lines is non-radiating?"
+    },
+    {
+      "id": "YCT_V1_MCS_R19",
+      "subject": "Microwave and Communication System",
+      "matter": "According to the Nyquist-Shannon sampling theorem, a continuous-time bandlimited signal must be sampled at a rate at least twice its highest frequency component (fmax) to allow exact reconstruction without aliasing. For a product of sinusoids, first convert the product into sum and difference frequencies to identify fmax.",
+      "exam_link": "Nyquist rate fs = 2 × fmax. For cos(A)sin(B), max frequency is (A + B) / 2π.",
+      "count": 1,
+      "sourceQuestion": "Determine the Nyquist rate of the signal x(t) = cos(200πt) sin(300πt) according to the sampling theorem:"
+    },
+    {
+      "id": "YCT_V1_MCS_R20",
+      "subject": "Microwave and Communication System",
+      "matter": "A PIN diode contains a wide, lightly doped intrinsic (I) semiconductor layer sandwiched between heavily doped P and N regions. Under forward bias it acts like a very low resistance, and under reverse bias it exhibits very low junction capacitance, making it ideal as a high-speed microwave RF switch and attenuator.",
+      "exam_link": "PIN diode (P–Intrinsic–N) = ideal microwave switch and variable attenuator.",
+      "count": 1,
+      "sourceQuestion": "A PIN diode is:"
+    },
+    {
+      "id": "YCT_V1_MCS_R21",
+      "subject": "Microwave and Communication System",
+      "matter": "Conventional vacuum tubes fail at microwave frequencies because electron transit time becomes comparable to the RF signal period, inter-electrode capacitance creates low-impedance shunts, lead inductance adds high series impedance, and the tube's noise figure rises sharply.",
+      "exam_link": "Vacuum tubes fail at microwave frequencies due to high noise figure, long transit time, low shunt Xc, and high series XL.",
+      "count": 1,
+      "sourceQuestion": "One of the reasons why conventional vacuum tubes eventually fail at microwave frequencies is that their:"
+    },
+    {
+      "id": "YCT_V1_MCS_R22",
+      "subject": "Microwave and Communication System",
+      "matter": "Microwave signals travel strictly in line-of-sight paths and do not bend around the Earth's curvature via the ionosphere. Therefore, terrestrial microwave telemetry links require relay repeater stations spaced roughly every 40 km to receive, amplify, and retransmit the signal.",
+      "exam_link": "Microwave telemetry repeater spacing ≈ 40 km (due to line-of-sight propagation).",
+      "count": 1,
+      "sourceQuestion": "In microwave telemetry, repeater stations are typically required at every:"
+    }
+  ]
+}
