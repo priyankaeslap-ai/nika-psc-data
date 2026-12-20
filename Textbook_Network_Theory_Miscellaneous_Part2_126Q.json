@@ -1,0 +1,2970 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_Miscellaneous_Part2_126Q",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_MS_Q126",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RLC circuit at resonance, the magnitude of the voltage developed across the capacitor:",
+      "options": {
+        "A": "Is always zero",
+        "B": "Can never be greater than the input voltage",
+        "C": "Can be greater than the input voltage, and is 90° out of phase with it",
+        "D": "Can be greater than the input voltage, and is in phase with it"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "VC = Q·V is non-zero (often very large).",
+        "B": "When Q > 1, VC = Q·V exceeds the input voltage.",
+        "C": "At resonance VR = V (in phase with I), while VC = Q·V lags I (and V) by 90°.",
+        "D": "Capacitor voltage lags the supply voltage by 90° at resonance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q127",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A series resonant circuit has bandwidth 20 kHz, resonant frequency 1.5 MHz, and capacitance C = 120 pF. What is the resistance R?",
+      "options": {
+        "A": "11.2 Ω",
+        "B": "12 Ω",
+        "C": "14 Ω",
+        "D": "11.7 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "11.2 Ω underestimates R.",
+        "B": "12 Ω slightly overestimates R.",
+        "C": "14 Ω is too high.",
+        "D": "Q = f0/BW = 1.5×10⁶ / 20×10³ = 75. R = 1/(2π·f0·Q·C) = 1/(2π × 1.5×10⁶ × 75 × 120×10⁻¹²) = 11.79 Ω (closest option 11.7 Ω)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q128",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Three resistors each of R ohms are connected in star. When transformed into an equivalent delta connection, the resistance of each arm is:",
+      "options": {
+        "A": "2R Ω",
+        "B": "3R Ω",
+        "C": "4R Ω",
+        "D": "R/2 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2R is incorrect.",
+        "B": "For balanced resistors, R_Δ = 3 R_Y = 3R Ω.",
+        "C": "4R is incorrect.",
+        "D": "R/2 is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q129",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit resonates at frequency f0. If L and C (and R) are all doubled, the new resonant frequency is:",
+      "options": {
+        "A": "2 f0",
+        "B": "Same (f0)",
+        "C": "f0 / 2",
+        "D": "f0 / 4"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "f0 changes when L and C change.",
+        "C": "f0' = 1 / [2π√((2L)(2C))] = 1 / [2 × 2π√(LC)] = f0 / 2.",
+        "D": "Quartering occurs if L and C are quadrupled."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q130",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In the parallel LC circuit shown (L = 2 H in parallel with unknown element Z), what value of Z produces parallel resonance at 500 Hz?",
+      "options": {
+        "A": "125 mH",
+        "B": "304.2 μF",
+        "C": "2.0 μF",
+        "D": "0.05 μF"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "An inductor cannot resonate with another inductor.",
+        "B": "Too large by ~6000×.",
+        "C": "40× too large.",
+        "D": "At resonance ωL = 1/(ωC) ⇒ C = 1 / (4π² × 500² × 2) = 0.0507 μF ≈ 0.05 μF."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"45\" x2=\"275\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"125\" x2=\"275\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"115\" y1=\"45\" x2=\"115\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M115,58 Q128,66 115,74 Q128,82 115,90 Q128,98 115,106 Q128,114 115,120\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"102\" y=\"90\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">L = 2 H</text><rect x=\"195\" y=\"72\" width=\"20\" height=\"28\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"205\" y=\"90\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z</text><text x=\"225\" y=\"90\" font-size=\"10\" fill=\"#000\">(C = ?)</text><text x=\"160\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Parallel Resonance at f0 = 500 Hz</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C = 1 / (4π²f0²L) = 1 / (4π²·500²·2) ≈ 0.05 µF</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q131",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If each branch of a balanced delta network has impedance √3 Z, then each branch of the equivalent star (wye) circuit has impedance:",
+      "options": {
+        "A": "Z / √3",
+        "B": "3Z",
+        "C": "3√3 Z",
+        "D": "Z / 3"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z_Y = Z_Δ / 3 = (√3 Z) / 3 = Z / √3.",
+        "B": "Multiplies instead of dividing.",
+        "C": "Incorrect.",
+        "D": "Omits the √3 factor in the numerator."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q132",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The Q-factor of a resonant coil/circuit is fundamentally defined as (2π times):",
+      "options": {
+        "A": "Its power factor cos φ",
+        "B": "Ratio of maximum energy stored to energy dissipated per cycle",
+        "C": "Reciprocal of voltage magnification",
+        "D": "Ratio R / Z"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Q ≈ tan φ ≈ 1/cos φ (reciprocal of power factor), not cos φ.",
+        "B": "Q = 2π × (Maximum energy stored / Energy dissipated per cycle).",
+        "C": "Voltage magnification equals Q, not 1/Q.",
+        "D": "R/Z is power factor cos φ."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q133",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The typical operating power factor of a saw mill (heavy fluctuating induction-motor load) is about:",
+      "options": {
+        "A": "0.5",
+        "B": "0.8",
+        "C": "0.1",
+        "D": "0.9"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Lightly loaded induction motors driving intermittent saws yield a low lagging power factor around 0.5.",
+        "B": "0.8 applies to steadily loaded industrial plants.",
+        "C": "0.1 is near no-load.",
+        "D": "0.9 requires PF correction capacitors."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q134",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "\"The illumination is directly proportional to the cosine of the angle made by the normal to the illuminated surface with the direction of incident flux.\" This is:",
+      "options": {
+        "A": "Planck's law",
+        "B": "Macbeth's law",
+        "C": "Bunsen's law",
+        "D": "Lambert's cosine law"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Planck's law describes blackbody radiation.",
+        "B": "Not the cosine law.",
+        "C": "Grease-spot photometer principle.",
+        "D": "Lambert's cosine law states E = (I cos θ) / d²."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q135",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A resistor has 50.0 V across its terminals and 120.0 C of charge passes a fixed point every minute. At what rate is electric energy converted to heat?",
+      "options": {
+        "A": "6000 J/s",
+        "B": "120 J/s",
+        "C": "100 J/s",
+        "D": "2.4 J/s"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "6000 J/s forgets to divide 120 C by 60 s.",
+        "B": "120 J/s is incorrect.",
+        "C": "I = q/t = 120/60 = 2 A. Power P = V·I = 50 × 2 = 100 J/s (100 W).",
+        "D": "2.4 J/s is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q136",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "The voltage across a 5 H inductor is vL(t) = 10(e⁻ᵗ - e⁻²ᵗ) V for t ≥ 0. If iL(0) = 80 mA, the final steady-state inductor current iL(∞) is:",
+      "options": {
+        "A": "0.08 A",
+        "B": "1.08 A",
+        "C": "0.47 A",
+        "D": "0 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.08 A is the initial current alone.",
+        "B": "iL(∞) = iL(0) + (1/L)∫₀^∞ 10(e⁻ᵗ - e⁻²ᵗ) dt = 0.08 + 2(1 - 0.5) = 0.08 + 1.00 = 1.08 A.",
+        "C": "0.47 A is incorrect.",
+        "D": "Zero is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q137",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A 4 A current source, a 20 Ω resistor, and a 5 μF capacitor are all in parallel. If the current source drops to zero at t = 0, at what time does the capacitor voltage fall to HALF its initial value?",
+      "options": {
+        "A": "34.66 μs",
+        "B": "69.31 μs",
+        "C": "0.69 μs",
+        "D": "507.5 μs"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "34.66 μs is half of the correct value.",
+        "B": "τ = RC = 20 × 5 μF = 100 μs. Solving e^(-t/τ) = 0.5 gives t = τ·ln(2) = 100 × 0.6931 = 69.31 μs.",
+        "C": "0.69 μs forgets to multiply by τ = 100 μs.",
+        "D": "507.5 μs is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q138",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A balanced delta-connected load has impedance 9∠30° Ω per phase. What is the impedance per phase of its equivalent star?",
+      "options": {
+        "A": "27∠30° Ω",
+        "B": "9∠90° Ω",
+        "C": "3∠30° Ω",
+        "D": "3∠20° Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Multiplies by 3 instead of dividing.",
+        "B": "Incorrect.",
+        "C": "Z_Y = Z_Δ / 3 = (9∠30°)/3 = 3∠30° Ω (impedance angle stays unchanged).",
+        "D": "Angle does not change."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q139",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Candela (cd) is the SI unit of:",
+      "options": {
+        "A": "Luminous flux",
+        "B": "Luminous intensity",
+        "C": "Illumination",
+        "D": "Luminance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Luminous flux is lumen (lm).",
+        "B": "Candela (cd = lm/sr) is the SI base unit of luminous intensity.",
+        "C": "Illumination is lux (lm/m²).",
+        "D": "Luminance is cd/m²."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q140",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which lamp(s) do NOT use a standard separate inductive choke like a tube-light choke? (CGPSC AE 2017):\n1. Sodium vapour lamp   2. Fluorescent lamp   3. Mercury vapour lamp",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Traditional PSC textbooks (CGPSC AE 2017 key) distinguish sodium vapour lamps (which use a leak transformer/autotransformer ballast) from fluorescent and mercury vapour lamps that use a separate series choke.",
+        "B": "Fluorescent lamps require a separate choke.",
+        "C": "Both 1 and 2? No, fluorescent uses a choke.",
+        "D": "Both fluorescent and mercury vapour lamps use separate chokes."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q141",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A balanced star-connected load of (8 + j6) Ω/phase is connected to a 3-phase, 230 V supply. Total active power consumed is:",
+      "options": {
+        "A": "1410.67 W",
+        "B": "1269.6 W",
+        "C": "4232 W",
+        "D": "2443.35 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1410.67 W is power of ONE phase only.",
+        "B": "1269.6 W is incorrect.",
+        "C": "Vph = 230/√3 = 132.79 V; |Z| = 10 Ω; Iph = 13.28 A; PF = 8/10 = 0.8. Total P = 3 × 132.79 × 13.28 × 0.8 = 4232 W (or VL²·R/|Z|² = 230² × 8/100 = 4232 W).",
+        "D": "2443.35 W divides by √3 instead of multiplying properly."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q142",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "In a series RL circuit with R = 20 Ω, L = 0.1 H, and f = 50 Hz, what value of R would DOUBLE the total impedance magnitude |Z|?",
+      "options": {
+        "A": "40 Ω",
+        "B": "52.6 Ω",
+        "C": "67.5 Ω",
+        "D": "72.5 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "40 Ω ignores XL.",
+        "B": "52.6 Ω is incorrect.",
+        "C": "XL = 2π(50)(0.1) = 31.42 Ω; Z1 = √(20² + 31.42²) = 37.24 Ω. Doubling Z gives Z2 = 74.48 Ω ⇒ R2 = √(74.48² - 31.42²) = √4560 = 67.53 Ω ≈ 67.5 Ω.",
+        "D": "72.5 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q143",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit is in resonance at 100 Hz. If capacitance C is made four times as large, the new resonant frequency becomes:",
+      "options": {
+        "A": "50 Hz",
+        "B": "100 Hz",
+        "C": "200 Hz",
+        "D": "400 Hz"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Since fr ∝ 1/√C, quadrupling C multiplies the denominator by √4 = 2, halving fr to 100/2 = 50 Hz.",
+        "B": "Resonant frequency changes when C changes.",
+        "C": "Decreases, not doubles.",
+        "D": "Decreases, not quadruples."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q144",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In an underdamped parallel RLC network, the time constant τ associated with the decaying sinusoidal envelope e^(-t/τ) is:",
+      "options": {
+        "A": "1 / (2RC)",
+        "B": "2RC",
+        "C": "1 / (LC)",
+        "D": "L / C"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1/(2RC) is the damping coefficient α (in s⁻¹), which is 1/τ.",
+        "B": "Since α = 1/(2RC), the envelope time constant is τ = 1/α = 2RC seconds.",
+        "C": "1/(LC) is ω0².",
+        "D": "L/C is Z0² (Ω²)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q145",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The dynamic impedance of a practical parallel resonant circuit at resonance is:",
+      "options": {
+        "A": "Zero",
+        "B": "Maximum",
+        "C": "Minimum",
+        "D": "Infinite (only if ideal lossless)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Zero is false.",
+        "B": "At parallel resonance, reactive susceptances cancel leaving minimum admittance and maximum dynamic impedance Zd = L / (CR).",
+        "C": "Minimum impedance occurs in SERIES resonance.",
+        "D": "Infinite applies only to an ideal lossless parallel LC tank (R = 0)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q146",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A balanced 3-phase star-connected load absorbs 120 kW and draws a leading current of 100 A at a line voltage of 866 V, 50 Hz. The impedance per phase is:",
+      "options": {
+        "A": "(4 + j3) Ω",
+        "B": "(4 - j3) Ω",
+        "C": "(3 + j4) Ω",
+        "D": "(3 - j4) Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "+j3 is inductive (lagging), whereas current is leading.",
+        "B": "Vph = 866/√3 = 500 V ⇒ |Z| = 500/100 = 5 Ω. From P = 3I²R: R = 120,000/(3×100²) = 4 Ω. Thus XC = √(5² - 4²) = 3 Ω ⇒ Z = (4 - j3) Ω. (Note: YCT mistakenly divided 866 by π getting 275.8 V, though the answer 4 - j3 Ω is exact.)",
+        "C": "Swaps R and X and wrong sign.",
+        "D": "Swaps R and X."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q147",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The phase current in a balanced star-connected load supplied by a 3-phase, 380 V supply is 10 A. What is the impedance per phase?",
+      "options": {
+        "A": "65.82 Ω",
+        "B": "26.87 Ω",
+        "C": "21.94 Ω",
+        "D": "19.0 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "65.82 Ω is delta impedance (√3 × 380 / 10).",
+        "B": "26.87 Ω is incorrect.",
+        "C": "Vph = 380/√3 = 219.39 V ⇒ Zph = 219.39/10 = 21.94 Ω.",
+        "D": "19.0 Ω divides by 2 instead of √3."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q148",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RLC circuit, when the supply frequency is BELOW the resonant frequency, the power factor is:",
+      "options": {
+        "A": "Unity",
+        "B": "Lagging",
+        "C": "Leading",
+        "D": "Zero"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Unity occurs at resonance.",
+        "B": "Lagging occurs above resonance (XL > XC).",
+        "C": "Below resonance, XC > XL so the circuit is capacitive with a leading power factor.",
+        "D": "Only zero if R = 0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q149",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A series RLC circuit is supplied by 220 V, 50 Hz. At resonance, capacitor voltage VC = 550 V and current I = 1 A. Determine R, L, and C:",
+      "options": {
+        "A": "R = 110 Ω, C = 3.63 μF, L = 1.75 H",
+        "B": "R = 220 Ω, C = 3.63 μF, L = 0.75 H",
+        "C": "R = 220 Ω, C = 5.79 μF (printed 5.75 μF), L = 1.75 H",
+        "D": "R = 110 Ω, C = 5.75 μF, L = 0.75 H"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect R and C.",
+        "B": "Incorrect C and L.",
+        "C": "At resonance R = V/I = 220/1 = 220 Ω. XL = XC = 550/1 = 550 Ω ⇒ L = 550/(2π×50) = 1.75 H, and C = 1/(2π×50×550) = 5.79 μF (exam rounded to 5.75 μF).",
+        "D": "Incorrect R and L."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q150",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Three impedances are connected in delta: phases I and II have R1 - jXL, phase III has R3 + jXC, with R1 = R2 = R3 and |XL| = |XC|. This 3-phase load is:",
+      "options": {
+        "A": "Balanced",
+        "B": "Balanced or unbalanced depending on frequency",
+        "C": "Unbalanced",
+        "D": "Neither balanced nor unbalanced"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Balanced requires equal magnitude AND equal phase angle across all three phases.",
+        "B": "The sign difference (-j vs +j) persists at all frequencies.",
+        "C": "Because Z1 = Z2 = R - jX while Z3 = R + jX (different phase angle!), the three phase impedances are not identical—making the load UNBALANCED.",
+        "D": "It is clearly unbalanced."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q151",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The apparent power S in a balanced 3-phase star-connected load is given by:",
+      "options": {
+        "A": "√3 VL IL",
+        "B": "√3 VL IL cos φ",
+        "C": "√3 VL IL sin φ",
+        "D": "3 VL IL"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Apparent power S = √3 VL IL (VA) for both balanced star and delta loads.",
+        "B": "That is active power P (W).",
+        "C": "That is reactive power Q (VAR).",
+        "D": "Overcounts by √3."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q152",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "At resonance in both series RLC and parallel RLC circuits:",
+      "options": {
+        "A": "PF is better in series than parallel",
+        "B": "PF is leading in series and lagging in parallel",
+        "C": "PF is leading in parallel and lagging in series",
+        "D": "PF is unity in BOTH series and parallel RLC circuits"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Both are unity (1.0).",
+        "B": "Both are unity.",
+        "C": "Both are unity.",
+        "D": "At resonance, net reactance/susceptance vanishes in both topologies, giving unity power factor (cos φ = 1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q153",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit (R = 10 Ω, L = 1 H, C = 1 μF) is connected to a 230 V variable-frequency source. When frequency is set to ZERO (DC steady state), the circuit current is:",
+      "options": {
+        "A": "23 A",
+        "B": "11.5 A",
+        "C": "46 A",
+        "D": "Zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "23 A ignores the series capacitor blocking DC.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "At f = 0, XC = 1/(2πfC) = ∞ (open circuit), so steady-state current is strictly zero."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q154",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The active power P delivered to a balanced 3-phase system is given by:",
+      "options": {
+        "A": "√3 Vline Iline cos φ",
+        "B": "√3 Vline Iphase cos φ",
+        "C": "√3 Vphase Iline cos φ",
+        "D": "√3 Vphase Iphase cos φ"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "P = √3 VL IL cos φ = 3 Vph Iph cos φ.",
+        "B": "Mixes line and phase quantities (fails in star/delta mismatch).",
+        "C": "Mixes phase and line quantities.",
+        "D": "Missing a factor of √3 (should be 3 Vph Iph cos φ)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q155",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The power factor at resonance in an RLC circuit is:",
+      "options": {
+        "A": "Zero",
+        "B": "Unity",
+        "C": "0.5 lagging",
+        "D": "0.5 leading"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "At resonance Z = R, so cos φ = R/Z = 1 (unity).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q156",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The total instantaneous power supplied by a balanced 3-phase AC supply to a balanced RL load is:",
+      "options": {
+        "A": "Zero",
+        "B": "Constant (time-invariant)",
+        "C": "Pulsating with zero average",
+        "D": "Pulsating with non-zero average"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Active power is non-zero.",
+        "B": "In a balanced 3-phase system, the three double-frequency 2ωt pulsating power terms are 120° apart (actually 240° apart) and sum to zero—leaving total instantaneous power strictly constant at √3 VL IL cos φ.",
+        "C": "Describes a pure reactive 1-phase load.",
+        "D": "Describes a single-phase RL load."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q157",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RLC circuit at resonance, the magnitude of the capacitor voltage VC:",
+      "options": {
+        "A": "Is always zero",
+        "B": "Can never exceed supply voltage",
+        "C": "Can exceed supply voltage and is 90° out of phase with it",
+        "D": "Can exceed supply voltage and is in phase with it"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "VC = Q·V ≠ 0.",
+        "B": "VC = Q·V > V whenever Q > 1.",
+        "C": "At resonance VC = Q·V (which exceeds V if Q > 1) and lags supply voltage V by 90°.",
+        "D": "Capacitor voltage lags V by 90°."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q158",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "For the impedance-vs.-frequency variation of a practical parallel RLC circuit (UPPCL AE 2016):\n1. At very low frequency, XL is very small and XC is very large, so total impedance is essentially inductive.\n2. Above resonance, capacitive susceptance dominates (XC < XL) and total impedance decreases.",
+      "options": {
+        "A": "Both 1 and 2 are true",
+        "B": "Both 1 and 2 are false",
+        "C": "Only 1 is true",
+        "D": "Only 2 is true"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In a parallel RLC circuit, the smaller reactance shorts the larger one: below fr, XL < XC (inductive); above fr, XC < XL (capacitive), and |Z| falls away from its resonant peak.",
+        "B": "Both hold for parallel RLC.",
+        "C": "Statement 2 is also true.",
+        "D": "Statement 1 is also true."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q159",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series resonant circuit, if L is doubled and C is doubled, the new resonant frequency is:",
+      "options": {
+        "A": "Twice the original",
+        "B": "Half of the original",
+        "C": "Unchanged",
+        "D": "Four times the original"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "fr' = 1/[2π√(2L·2C)] = fr / 2.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q160",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If d is the distance of a surface from a point light source of intensity I, the illumination varies as:",
+      "options": {
+        "A": "d",
+        "B": "d²",
+        "C": "1/d",
+        "D": "I / d²"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "By the inverse-square law, E = I / d²."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q161",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit is predominantly inductive:",
+      "options": {
+        "A": "At resonant frequency",
+        "B": "Below resonant frequency",
+        "C": "Above resonant frequency",
+        "D": "At the lower half-power frequency"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Purely resistive at resonance.",
+        "B": "Capacitive below resonance (XC > XL).",
+        "C": "Above f0, XL = ωL > XC = 1/(ωC), so the series RLC circuit is predominantly inductive.",
+        "D": "Lower half-power is capacitive (0.707 lead)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q162",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit has R = 2 Ω, L = 50 mH, and C = 5 μF. Its Q-factor at resonance is:",
+      "options": {
+        "A": "50",
+        "B": "20",
+        "C": "55",
+        "D": "35"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Q = (1/R)√(L/C) = (1/2)√(50×10⁻³ / 5×10⁻⁶) = (1/2)√10⁴ = 100/2 = 50.",
+        "B": "20 is incorrect.",
+        "C": "55 is incorrect.",
+        "D": "35 is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q163",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The minimum insulation resistance to earth of a low-voltage electrical installation should be approximately:",
+      "options": {
+        "A": "0.1 MΩ",
+        "B": "0.2 MΩ",
+        "C": "0.5 MΩ",
+        "D": "1 MΩ"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Too low.",
+        "B": "Too low.",
+        "C": "0.5 MΩ is sometimes minimum for 230 V handheld appliances, but standard IE/PSC rule cites 1 MΩ.",
+        "D": "Standard rule of thumb: insulation resistance should be at least ~1 MΩ (or 1 MΩ per 1000 V of operating voltage, minimum 1 MΩ)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q164",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RLC circuit operating ABOVE its resonant frequency, the current:",
+      "options": {
+        "A": "Lags the applied voltage",
+        "B": "Leads the applied voltage",
+        "C": "Is in phase with applied voltage",
+        "D": "Is zero"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Above f0, XL > XC (inductive), so current lags the applied voltage.",
+        "B": "Leads below f0.",
+        "C": "In phase at f0.",
+        "D": "Non-zero for finite frequency."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q165",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit has R = 47 Ω, L = 2 H, and C = 2 μF, supplied by v(t) = 10√2 sin(500t) V. The RMS current at resonance is:",
+      "options": {
+        "A": "0.833 A",
+        "B": "0.212 A",
+        "C": "0.196 A",
+        "D": "0 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "XL = 500×2 = 1000 Ω = XC = 1/(500×2×10⁻⁶) (exact resonance). Vrms = 10 V ⇒ Irms = 10 / 47 = 0.2128 A ≈ 0.212 A.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q166",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "In a series RL circuit with R = 1000 Ω and applied voltage v(t) = 150√2 sin(500t) V, the RMS voltage across R is 120 V. Find inductance L:",
+      "options": {
+        "A": "0.5 H",
+        "B": "0.6 H",
+        "C": "1.0 H",
+        "D": "1.5 H"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Vrms = 150 V ⇒ VL = √(150² - 120²) = 90 V. Current I = 120/1000 = 0.12 A ⇒ XL = 90/0.12 = 750 Ω ⇒ L = 750/500 = 1.5 H."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q167",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A floating neutral in a 3-phase 4-wire unbalanced system is undesirable because it causes:",
+      "options": {
+        "A": "Uniform high voltage across all loads",
+        "B": "Uniform low voltage across all loads",
+        "C": "Unequal (shifted) voltages across the phase loads",
+        "D": "Zero line currents"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Lightly loaded phases get high voltage while heavily loaded phases drop low.",
+        "B": "Not uniformly low.",
+        "C": "Without a solid neutral return, neutral-point shift causes unequal phase voltages—overvolting lightly loaded phases and damaging appliances.",
+        "D": "Line currents remain non-zero."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q168",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "When the supply frequency is decreased, the magnitude of impedance of a parallel RL circuit:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains constant",
+        "D": "Becomes infinite"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Opposite (increases when f increases).",
+        "B": "Decreasing f reduces XL = 2πfL, increasing inductive susceptance BL = 1/XL, increasing total admittance |Y|, and thus DECREASING impedance |Z| = 1/|Y|.",
+        "C": "Depends directly on frequency.",
+        "D": "Becomes zero at f = 0."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q169",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a balanced three-phase system, the phase voltages are separated from each other by:",
+      "options": {
+        "A": "45°",
+        "B": "90°",
+        "C": "120°",
+        "D": "180°"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Quadrature (2-phase).",
+        "C": "360° / 3 = 120° electrical.",
+        "D": "Single-phase split."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q170",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "When the supply frequency applied to a series RC circuit is decreased, the total impedance magnitude:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains the same",
+        "D": "Always doubles"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Decreasing f increases XC = 1/(2πfC), which increases |Z| = √(R² + XC²).",
+        "B": "Decreases when f increases.",
+        "C": "Frequency-dependent.",
+        "D": "Does not double uniformly because R stays fixed."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q171",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a balanced 3-phase 4-wire system feeding perfectly balanced loads, the neutral current is:",
+      "options": {
+        "A": "Zero",
+        "B": "One-third of phase current",
+        "C": "Two-thirds of phase current",
+        "D": "Maximum"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Three equal currents displaced by 120° sum vectorially to zero: Ia + Ib + Ic = 0.",
+        "B": "Non-zero only under imbalance or triplen harmonics.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q172",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In the series RLC circuit shown (VR = 3 V, VL = 14 V, VC = 10 V RMS), the RMS input voltage is:",
+      "options": {
+        "A": "10 V",
+        "B": "27 V",
+        "C": "5 V",
+        "D": "24 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "10 V is VC alone.",
+        "B": "27 V adds algebraically.",
+        "C": "V = √[VR² + (VL - VC)²] = √[3² + (14 - 10)²] = √25 = 5 V.",
+        "D": "24 V is VL + VC."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"45\" width=\"230\" height=\"80\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"85\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"89\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V=?</text><rect x=\"78\" y=\"38\" width=\"38\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"97\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">VR=3V</text><path d=\"M140,45 Q148,31 156,45 Q164,31 172,45\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"156\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">VL=14V</text><line x1=\"215\" y1=\"36\" x2=\"215\" y2=\"54\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"223\" y1=\"36\" x2=\"223\" y2=\"54\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"219\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">VC=10V</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V = √[3² + (14 - 10)²] = √25 = 5 V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q173",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The electric spot-welding process fundamentally depends on:",
+      "options": {
+        "A": "Generation of I²R heat at the interface",
+        "B": "Application of mechanical forging pressure",
+        "C": "Both (A) and (B)",
+        "D": "Arc ionization"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Pressure is also essential to fuse the softened metal.",
+        "B": "Heat generation is also essential.",
+        "C": "Spot welding passes a high current to create localized I²R resistance heating to a plastic state and applies electrode forging pressure to fuse the sheets.",
+        "D": "Spot welding is resistance welding, not arc welding."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q174",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The illumination on a surface due to a point light source at distance d varies as:",
+      "options": {
+        "A": "1 / d²",
+        "B": "1 / d",
+        "C": "d",
+        "D": "d²"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "By the inverse-square law, E ∝ 1/d².",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q175",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Three equal impedances are first connected in DELTA across a balanced 3-phase supply. If the SAME impedances are reconnected in STAR across the same supply, then:",
+      "options": {
+        "A": "Phase currents become one-third",
+        "B": "Line currents become one-third",
+        "C": "Power consumed becomes one-third",
+        "D": "Power consumed triples"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Phase current drops to 1/√3 (not 1/3), while line current drops to 1/3 (note: both B and C are physically true, with C being the primary keyed option in Karnataka PSC AE 2017!).",
+        "B": "Actually IL(Y) = IL(Δ)/3 is also true, because Iph(Y)=Vph/Z=VL/(√3Z) and Iph(Δ)=VL/Z ⇒ IL(Δ)=√3VL/Z ⇒ IL(Y)/IL(Δ)=1/3; standard key highlights power consumed P_Y = P_Δ/3 (C).",
+        "C": "P_Y = P_Δ / 3 — one-third of delta power.",
+        "D": "Opposite direction."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q176",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit has L = 10 mH, C = 1 μF, R = 3.3 Ω, and supply E(t) = cos(ωt) V. At resonance, the current amplitude is:",
+      "options": {
+        "A": "3.3 A",
+        "B": "0.15 A",
+        "C": "0.30 A",
+        "D": "None of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "3.3 Ω is R, not I.",
+        "B": "0.15 A is half.",
+        "C": "At resonance Z = R = 3.3 Ω, so peak current amplitude Im = 1 V / 3.3 Ω = 0.303 A ≈ 0.30 A.",
+        "D": "Option C is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q177",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit achieves unity power factor when operated at frequency f (in Hz) equal to:",
+      "options": {
+        "A": "1 / (LC)",
+        "B": "1 / √(LC)",
+        "C": "1 / (ω²LC)",
+        "D": "1 / [2π√(LC)]"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect units.",
+        "B": "1/√(LC) is angular frequency ω in rad/s, not f in Hz.",
+        "C": "Incorrect.",
+        "D": "Unity PF occurs at series resonance: f = 1 / [2π√(LC)] Hz."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q178",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A first-order RC low-pass filter has R = 50 Ω and C = 5 μF. At what frequency is its voltage transfer magnitude gain equal to 0.25?",
+      "options": {
+        "A": "4.92 kHz",
+        "B": "0.49 kHz",
+        "C": "2.46 kHz",
+        "D": "24.6 kHz"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "|H(jω)| = 1/√[1 + (ωRC)²] = 0.25 ⇒ 1 + (ωRC)² = 16 ⇒ ωRC = √15 ⇒ f = √15 / (2π × 50 × 5×10⁻⁶) = 2466 Hz ≈ 2.46 kHz.",
+        "D": "Off by 10."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q179",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series LCR circuit has resonant frequency f0 with R = 1 Ω, L = 1 H, C = 1 F. If all three component values are tripled, the new resonant frequency is:",
+      "options": {
+        "A": "3 f0",
+        "B": "Unaltered",
+        "C": "f0 / √3",
+        "D": "f0 / 3"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "f0' = 1 / [2π√((3L)(3C))] = 1 / [3 × 2π√(LC)] = f0 / 3."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q180",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "Balanced 3-phase voltages Va = 1∠0°, Vb = 1∠120°, Vc = 1∠240° (acb sequence) are given. The magnitude and phase angle of line voltage Vbc = Vb - Vc are:",
+      "options": {
+        "A": "1/√3, -90°",
+        "B": "√3, +90°",
+        "C": "√3, -30°",
+        "D": "1/√3, +30°"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Vb = -0.5 + j0.866; Vc = -0.5 - j0.866 ⇒ Vbc = Vb - Vc = j1.732 = √3∠+90°.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"165\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"160\" y1=\"90\" x2=\"225\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"230\" y=\"94\" font-size=\"9\" fill=\"#000\">Va=1∠0°</text><line x1=\"160\" y1=\"90\" x2=\"127\" y2=\"34\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"122\" y=\"30\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">Vb=1∠120°</text><line x1=\"160\" y1=\"90\" x2=\"127\" y2=\"146\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"122\" y=\"152\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">Vc=1∠240°</text><line x1=\"160\" y1=\"90\" x2=\"160\" y2=\"20\" stroke=\"#000\" stroke-width=\"2.5\" stroke-dasharray=\"5,2\"/><text x=\"166\" y=\"25\" font-size=\"10\" fill=\"#000\">Vbc=Vb-Vc=√3∠90°</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q181",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The characteristic equation of a series RLC circuit is:",
+      "options": {
+        "A": "s² + (R/L)s + LC = 0",
+        "B": "s² + (1/LC)s + (R/L) = 0",
+        "C": "s² + (R/L)s + sLC = 0",
+        "D": "s² + (R/L)s + 1/(LC) = 0"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Swaps coefficients.",
+        "C": "Incorrect.",
+        "D": "From sL + R + 1/(sC) = 0, dividing by L gives s² + (R/L)s + 1/(LC) = 0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q182",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A parallel RLC circuit has quality factor Q0 = 200 at resonance. If R = 1 kΩ and C = 1 μF, the inductance L is:",
+      "options": {
+        "A": "25 pH",
+        "B": "25 μH",
+        "C": "40 mH",
+        "D": "40 nH"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Off by 10⁶.",
+        "B": "Q0 = R√(C/L) ⇒ 200 = 1000√(10⁻⁶ / L) ⇒ (0.2)² = 10⁻⁶ / L ⇒ L = 10⁻⁶ / 0.04 = 25 μH.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q183",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A 50 Ω resistor, an inductor with internal resistance, and a capacitor are in series across a 100 V variable-frequency supply. At 200 Hz, current reaches its MAXIMUM value (0.7 A). What is the ratio XL / XC?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "1.5",
+        "D": "2.5"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Maximum current in a series RLC circuit occurs strictly at resonance, where XL = XC ⇒ XL / XC = 1.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q184",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Refractory high-temperature metals such as columbium (niobium) are most cleanly welded by:",
+      "options": {
+        "A": "MIG welding",
+        "B": "TIG welding",
+        "C": "Electron beam welding",
+        "D": "Flash butt welding"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Contamination risk for reactive refractory metals.",
+        "B": "Lower energy density than EBW.",
+        "C": "Electron beam welding operates in a high vacuum with a tightly focused high-velocity electron beam—ideal for reactive, high-melting-point metals like columbium/tantalum/titanium.",
+        "D": "Not optimal for precision refractory joints."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q185",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which electric lamp is LEAST tolerant of supply voltage fluctuations?",
+      "options": {
+        "A": "Incandescent (filament) lamp",
+        "B": "Sodium vapor lamp",
+        "C": "Mercury iodide lamp",
+        "D": "Mercury vapor lamp"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Incandescent lamp life varies inversely with roughly the 13th–14th power of voltage (small overvoltages drastically shorten filament life).",
+        "B": "Ballast-regulated discharge lamps tolerate larger swings.",
+        "C": "More tolerant than tungsten filaments.",
+        "D": "More tolerant than tungsten filaments."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q186",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A series RLC circuit has f0 = 1 kHz and Q = 100. If R, L, and C are each doubled, the new Q-factor is:",
+      "options": {
+        "A": "25",
+        "B": "50",
+        "C": "100",
+        "D": "200"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Q = (1/R)√(L/C). Doubling L and C leaves √(L/C) unchanged, while doubling R halves Q: Q_new = 100 / 2 = 50.",
+        "C": "Ignores doubling R.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q187",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "What value of capacitance Z placed in parallel with a 2 H inductor produces parallel resonance at 500 Hz?",
+      "options": {
+        "A": "125.00 μF",
+        "B": "304.20 μF",
+        "C": "2.0 μF",
+        "D": "0.05 μF"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "C = 1 / (4π² × 500² × 2) = 0.0507 μF ≈ 0.05 μF."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q188",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A high-Q quartz crystal exhibits series resonance at ωs and parallel resonance at ωp. How do they compare?",
+      "options": {
+        "A": "ωs ≪ ωp",
+        "B": "ωs ≫ ωp",
+        "C": "ωs is very close to, but greater than ωp",
+        "D": "ωs is very close to, but slightly less than ωp"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "They are extremely close (within <1%).",
+        "B": "ωp > ωs, never ωs ≫ ωp.",
+        "C": "ωp is always slightly higher than ωs.",
+        "D": "ωs = 1/√(LCs) and ωp = √[(1 + Cs/Cp)/(LCs)]. Because Cp ≫ Cs, ωs is very close to and slightly BELOW ωp."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"88\" x2=\"100\" y2=\"88\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"88\" x2=\"280\" y2=\"88\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"100\" y=\"45\" width=\"120\" height=\"86\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"36\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">L - Cs - R (Series Branch)</text><line x1=\"154\" y1=\"120\" x2=\"154\" y2=\"142\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"166\" y1=\"120\" x2=\"166\" y2=\"142\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Cp (Shunt) ⇒ ωs &lt; ωp (very close)</text><text x=\"160\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Quartz Crystal Model</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q189",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If specific energy consumption is S (Wh/tonne-km), total energy is T (Wh), train weight is W (tonnes), and run distance is D (km), then:",
+      "options": {
+        "A": "S·T = W·D",
+        "B": "W·D = T/S (printed T/WD = S)",
+        "C": "T·D = W·S",
+        "D": "S = T / (W·D)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Dimensionally wrong.",
+        "B": "Same concept, option D is the explicit standard formula.",
+        "C": "Dimensionally wrong.",
+        "D": "Specific energy consumption S = Total energy (Wh) / [Weight (tonnes) × Distance (km)] = T / (W·D)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q190",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RL circuit with R = 10 Ω and L = 20 mH carrying i(t) = 4 sin(500t) A, the applied voltage v(t) is:",
+      "options": {
+        "A": "40 sin(500t) V",
+        "B": "56.56 sin(500t + 45°) V",
+        "C": "40 cos(500t) V",
+        "D": "56.56 cos(500t + 45°) V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Ignores XL = 10 Ω.",
+        "B": "XL = 500 × 0.02 = 10 Ω ⇒ Z = 10 + j10 = 10√2∠45° Ω. Thus v(t) = 4 × 10√2 sin(500t + 45°) = 56.56 sin(500t + 45°) V.",
+        "C": "Wrong magnitude and function.",
+        "D": "Wrong trig function (sin, not cos)."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"50\" y=\"50\" width=\"220\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"88\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"50\" y=\"92\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">v(t)</text><rect x=\"105\" y=\"43\" width=\"38\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"124\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10 Ω</text><path d=\"M180,50 Q188,36 196,50 Q204,36 212,50 Q220,36 228,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"204\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">20 mH</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">i=4sin(500t), Z=10+j10=10√2∠45° ⇒ v=56.56sin(500t+45°)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q191",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Increasing the Q-factor of an inductive coil causes its power factor to:",
+      "options": {
+        "A": "Increase",
+        "B": "Decrease",
+        "C": "Remain unaltered",
+        "D": "Oscillate"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Opposite effect.",
+        "B": "Since Q = tan φ, higher Q drives φ closer to 90°, causing cos φ = 1/√(1 + Q²) to DECREASE.",
+        "C": "Directly coupled to Q.",
+        "D": "Monotonically decreases."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q192",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The magnitude of current AT resonance in a series RLC circuit is limited/affected solely by the value of:",
+      "options": {
+        "A": "R",
+        "B": "L",
+        "C": "C",
+        "D": "R, L, and C equally"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At resonance XL = XC, so Z = R and I0 = V / R depends exclusively on resistance R.",
+        "B": "L cancels C at resonance.",
+        "C": "C cancels L at resonance.",
+        "D": "L and C determine f0, not I0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q193",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Three resistors of 1 Ω, 2 Ω, and 3 Ω are connected in delta. In the equivalent star network, the highest arm resistance is:",
+      "options": {
+        "A": "1/4 Ω",
+        "B": "1/3 Ω",
+        "C": "1/2 Ω",
+        "D": "1 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "1/3 Ω (= 1×2/6) is the smallest arm.",
+        "C": "1/2 Ω (= 1×3/6) is the middle arm.",
+        "D": "Sum = 6 Ω. Highest star arm = (2 × 3) / 6 = 1 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"160,28 80,128 240,128\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"95\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,2\"/><line x1=\"160\" y1=\"95\" x2=\"80\" y2=\"128\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,2\"/><line x1=\"160\" y1=\"95\" x2=\"240\" y2=\"128\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,2\"/><text x=\"108\" y=\"72\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1 Ω</text><text x=\"212\" y=\"72\" font-size=\"10\" fill=\"#000\">2 Ω</text><text x=\"160\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">3 Ω</text><text x=\"160\" y=\"166\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Star arms: 1/3 Ω, 1/2 Ω, 1 Ω (max = 1 Ω)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q194",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In the balanced 3-phase power formula P = √3 VL IL cos φ, the angle φ is the angle between:",
+      "options": {
+        "A": "Line voltage and line current",
+        "B": "Line voltage and phase current",
+        "C": "Phase voltage and line current",
+        "D": "Phase voltage and phase current"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Line voltage and line current differ by 30° ± φ.",
+        "B": "Incorrect.",
+        "C": "Only equal to D in star, not delta.",
+        "D": "By universal definition, φ is the phase angle between phase voltage Vph and phase current Iph."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q195",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a series RL circuit supplied by 220 V RMS where XL = R, the RMS voltage across the inductor is:",
+      "options": {
+        "A": "220 / √2 V",
+        "B": "220√2 V",
+        "C": "220 V",
+        "D": "110 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Since XL = R, VR = VL, and √(VR² + VL²) = √2 VL = 220 V ⇒ VL = 220 / √2 V (≈ 155.6 V).",
+        "B": "Exceeds supply voltage (impossible in RL without resonance).",
+        "C": "Ignores resistor drop.",
+        "D": "Uses algebraic sum instead of quadrature."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"50\" y=\"50\" width=\"220\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"88\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"50\" y=\"92\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">220V</text><rect x=\"105\" y=\"43\" width=\"38\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"124\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R</text><path d=\"M180,50 Q188,36 196,50 Q204,36 212,50 Q220,36 228,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"204\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">XL = R</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">VR = VL ⇒ VL = VS / √2 = 220 / √2 V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q196",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Furnaces used in electric crematoriums are generally of the ______ heating type:",
+      "options": {
+        "A": "Resistance heating",
+        "B": "Induction heating",
+        "C": "Dielectric heating",
+        "D": "Arc heating"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Electric crematorium chambers use high-temperature indirect resistance heating elements (e.g., SiC/metallic coils) for controlled, uniform chamber heating.",
+        "B": "Used for metals only.",
+        "C": "Used for non-metallic dielectric materials.",
+        "D": "Used for melting steel."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q197",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "For the same wattage rating, the amount of radiant heat produced is LEAST in a:",
+      "options": {
+        "A": "Fluorescent lamp",
+        "B": "Filament (GLS) lamp",
+        "C": "Sodium vapor lamp",
+        "D": "Mercury vapor lamp"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Fluorescent tubes convert a higher share of energy to visible light with cool phosphor operation, radiating far less IR heat than filament or HID lamps.",
+        "B": "Filament lamps radiate >85% of input power as infrared heat.",
+        "C": "Produces more heat than fluorescent tubes.",
+        "D": "Produces considerable heat."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q198",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "At the half-power frequencies of a series RLC circuit, the current equals ______ times the resonant current:",
+      "options": {
+        "A": "1/2",
+        "B": "1/√2",
+        "C": "1/4",
+        "D": "1/√3"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Gives 1/4 power.",
+        "B": "I = I0 / √2 ⇒ P = I²R = ½ I0²R.",
+        "C": "Gives 1/16 power.",
+        "D": "Gives 1/3 power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q199",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In RLC circuits, the line current AT resonance is:",
+      "options": {
+        "A": "Max in parallel, min in series",
+        "B": "Max in series, min in parallel",
+        "C": "Max in both",
+        "D": "Min in both"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Reversed.",
+        "B": "Series RLC has minimum Z (max current); parallel RLC has maximum Z (min line current).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q200",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "In the parallel RLC circuit shown (R = 1/3 Ω, L = 1/4 H, C = 3 F) with input voltage v(t) = sin(2t) V, the resulting total current i(t) is:",
+      "options": {
+        "A": "5 sin(2t + 53.1°) A",
+        "B": "5 sin(2t - 53.1°) A",
+        "C": "25 sin(2t + 53.1°) A",
+        "D": "25 sin(2t - 53.1°) A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At ω = 2 rad/s: G = 3 S, BL = 1/(ωL) = 1/(2×0.25) = 2 S, BC = ωC = 2×3 = 6 S. Y = 3 + j(6 - 2) = 3 + j4 = 5∠53.13° S ⇒ i(t) = 5 sin(2t + 53.1°) A.",
+        "B": "Wrong sign (BC > BL, so leading +53.1°).",
+        "C": "Wrong magnitude.",
+        "D": "Wrong magnitude and sign."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"45\" x2=\"275\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"125\" x2=\"275\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"95\" y1=\"45\" x2=\"95\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"245\" y1=\"45\" x2=\"245\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"88\" y=\"68\" width=\"14\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"80\" y=\"88\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">1/3 Ω</text><path d=\"M170,60 Q182,68 170,76 Q182,84 170,92 Q182,100 170,108\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"88\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">1/4 H</text><line x1=\"237\" y1=\"80\" x2=\"253\" y2=\"80\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"237\" y1=\"90\" x2=\"253\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"260\" y=\"88\" font-size=\"9\" fill=\"#000\">3 F</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">ω=2: Y = 3 + j(6 - 2) = 5∠53.1° S ⇒ i=5sin(2t+53.1°)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q201",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In an ideal lossless parallel LC circuit at resonance, the net current drawn from the AC main supply is:",
+      "options": {
+        "A": "Very large (infinite)",
+        "B": "Zero",
+        "C": "V√(LC)",
+        "D": "V / √(LC)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Branch currents IL and IC are large, NOT the supply current.",
+        "B": "At resonance XL = XC, so IL and IC are equal in magnitude and 180° out of phase—cancelling completely at the supply node (Is = 0).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"125\" y1=\"45\" x2=\"125\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"215\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M125,60 Q138,68 125,76 Q138,84 125,92 Q138,100 125,108\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"112\" y=\"88\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">L</text><line x1=\"205\" y1=\"80\" x2=\"225\" y2=\"80\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"90\" x2=\"225\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"232\" y=\"88\" font-size=\"11\" fill=\"#000\">C</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Ideal parallel LC at resonance: IL + IC = 0 ⇒ I_supply = 0</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q202",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If all resistances of a delta-connected network are scaled by a factor k (k > 0), the resistances of its equivalent star network are scaled by:",
+      "options": {
+        "A": "k²",
+        "B": "k",
+        "C": "1/k",
+        "D": "1/k²"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "In R_Y = (Ra·Rb)/(Ra+Rb+Rc), numerator scales by k² and denominator by k, giving net linear scaling by k²/k = k.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q203",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "In the symmetric double-bridge resistive circuit shown (APPSC AEE 2019 / ESE 2004: 6 V supply across balanced bridge arms reducing to 4 Ω || 6 Ω || 12 Ω), the source current I is:",
+      "options": {
+        "A": "2 A",
+        "B": "1 A",
+        "C": "3 A",
+        "D": "0.5 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 A is Req, not I.",
+        "B": "1 A is incorrect.",
+        "C": "Both internal bridges are balanced, eliminating cross-branch currents and reducing the network to 4 Ω || 6 Ω || 12 Ω = 2 Ω. Thus I = 6 V / 2 Ω = 3 A.",
+        "D": "0.5 A is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q204",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Incandescent filament lamps normally operate at a power factor of approximately:",
+      "options": {
+        "A": "0.5 lagging",
+        "B": "0.8 lagging",
+        "C": "Unity (1.0)",
+        "D": "0.8 leading"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "A tungsten filament behaves almost as a pure ohmic resistor, operating at unity power factor (≈ 1.0).",
+        "D": "Not capacitive."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q205",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "What approximate percentage of electrical input energy is radiated as visible light (per APPSC AEE 2019) by an incandescent filament lamp?",
+      "options": {
+        "A": "2 to 5%",
+        "B": "10 to 15%",
+        "C": "25 to 30%",
+        "D": "40 to 50%"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Lower than APPSC's key.",
+        "B": "Typical tungsten incandescent lamps radiate only ~10–15% of input energy in the useful/visible band, losing the remainder as heat/IR.",
+        "C": "Too high (typical of CFL/fluorescent).",
+        "D": "Too high (typical of LEDs)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q206",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "For the same wattage rating, which lamp has the LOWEST initial purchase price?",
+      "options": {
+        "A": "Fluorescent tube",
+        "B": "Mercury vapor lamp",
+        "C": "GLS (incandescent) lamp",
+        "D": "Sodium vapor lamp"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Requires ballast/starter.",
+        "B": "High-cost discharge lamp.",
+        "C": "Standard GLS incandescent bulbs need no ballast/choke and are cheapest upfront.",
+        "D": "Most expensive among the four."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q207",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a fluorescent tube circuit, the choke (ballast) primarily serves to:",
+      "options": {
+        "A": "Reduce flicker",
+        "B": "Minimize starting surge only",
+        "C": "Limit/reduce starting and running current (and kick-start the arc)",
+        "D": "Correct power factor"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Capacitor/lead-lag ballast handles flicker.",
+        "B": "Choke creates a high voltage surge on start to ignite the gas.",
+        "C": "The choke acts as a current-limiting impedance after ionization and generates the inductive voltage kick needed to strike the arc.",
+        "D": "Choke actually worsens power factor (lagging)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q208",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The capacitor connected across the AC supply terminals of a fluorescent tube fitting is primarily used to:",
+      "options": {
+        "A": "Stabilize the arc",
+        "B": "Reduce starting current",
+        "C": "Improve the supply power factor",
+        "D": "Eliminate humming noise"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "The choke stabilizes the arc.",
+        "B": "The choke limits current.",
+        "C": "Because the choke makes the tube inductive (~0.5 lagging PF), a shunt capacitor compensates reactive power to improve the overall power factor.",
+        "D": "Unrelated."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q209",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "What gas is filled inside a VACUUM filament lamp?",
+      "options": {
+        "A": "Nitrogen",
+        "B": "Argon",
+        "C": "Air",
+        "D": "None of the above (evacuated)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Nitrogen is used in GAS-FILLED lamps, not vacuum lamps.",
+        "B": "Argon is used in GAS-FILLED lamps, not vacuum lamps.",
+        "C": "Air would immediately oxidize and burn out the hot tungsten filament.",
+        "D": "By definition, a vacuum filament lamp is completely evacuated and contains NO gas."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q210",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which vapor is present inside a fluorescent tube to generate ultraviolet radiation when ionized?",
+      "options": {
+        "A": "Argon–neon only",
+        "B": "Argon and CO2",
+        "C": "Mercury vapor",
+        "D": "Helium and oxygen"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Argon aids starting, not primary UV emission.",
+        "B": "CO2 is not used.",
+        "C": "Low-pressure mercury vapor emits UV radiation when ionized; the tube's phosphor coating converts that UV into visible white light.",
+        "D": "Oxygen destroys electrodes."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q211",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If the bandwidth of a resonant circuit is 10 kHz and the lower half-power frequency is 120 kHz, what is the upper half-power frequency?",
+      "options": {
+        "A": "130 kHz",
+        "B": "125 kHz",
+        "C": "120 kHz",
+        "D": "110 kHz"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "BW = f2 - f1 ⇒ f2 = f1 + BW = 120 + 10 = 130 kHz.",
+        "B": "125 kHz is approximately f0, not f2.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q212",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "For the series RLC circuit shown (90 Ω + 10 Ω = 100 Ω total R, L = 5 H, C = 100 μF), determine the quality factor Q at resonance:",
+      "options": {
+        "A": "2.1",
+        "B": "2.24",
+        "C": "3.24",
+        "D": "4.24"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Q = (1/R)√(L/C) = (1/100)√(5 / 100×10⁻⁶) = (√50,000)/100 = 2.236 ≈ 2.24.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"50\" width=\"230\" height=\"75\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"65\" y=\"43\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"81\" y=\"34\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">90 Ω</text><rect x=\"112\" y=\"43\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"128\" y=\"34\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">10 Ω</text><path d=\"M162,50 Q170,36 178,50 Q186,36 194,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"178\" y=\"30\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">5 H</text><line x1=\"226\" y1=\"40\" x2=\"226\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"234\" y1=\"40\" x2=\"234\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"230\" y=\"32\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100µF</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R=100Ω: Q = (1/R)√(L/C) = (1/100)√(5/10⁻⁴) = 2.24</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q213",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which circuit component opposes any sudden change in voltage across it?",
+      "options": {
+        "A": "Resistance",
+        "B": "Capacitance",
+        "C": "Inductance",
+        "D": "Conductance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Resistors permit instantaneous voltage jumps.",
+        "B": "A capacitor obeys i = C(dv/dt) and resists sudden voltage changes across its plates.",
+        "C": "Inductors oppose sudden changes in CURRENT, not voltage.",
+        "D": "Conductance is 1/R."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q214",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "When four capacitors of 1/4 μF each are connected in series, the resultant capacitance is:",
+      "options": {
+        "A": "1 μF",
+        "B": "1/8 μF",
+        "C": "1/16 μF",
+        "D": "4 μF"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1 μF is the PARALLEL combination (4 × 1/4).",
+        "B": "Incorrect.",
+        "C": "For n equal series capacitors, Ceq = C / n = (1/4) / 4 = 1/16 μF.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q215",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A periodic rectangular pulse waveform of period T = 3 stays at amplitude A for 2/3 of the cycle and 0 for 1/3 of the cycle. Its RMS value is:",
+      "options": {
+        "A": "(3/2) A",
+        "B": "√(2/3) A",
+        "C": "(1/√3) A",
+        "D": "√2 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Exceeds peak A (impossible).",
+        "B": "Irms = √[(A²·1 + A²·1 + 0·1) / 3] = √(2A²/3) = √(2/3) A.",
+        "C": "Corresponds to duty cycle 1/3.",
+        "D": "Exceeds peak A."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"120\" x2=\"290\" y2=\"120\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"135\" x2=\"50\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.5\"/><polyline points=\"50,120 50,55 170,55 170,120 230,120 230,55 280,55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><text x=\"40\" y=\"59\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">A</text><text x=\"110\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2 units</text><text x=\"200\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">1 unit (T=3)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Irms = √[(A²·1 + A²·1 + 0·1)/3] = √(2/3) A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q216",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A first-order RC low-pass network has time constant RC = 1 ms. For input vi(t) = √2 sin(10³ t) V, the steady-state output voltage vo(t) is:",
+      "options": {
+        "A": "sin(10³ t + 45°)",
+        "B": "sin(10³ t + 53°)",
+        "C": "sin(10³ t - 53°)",
+        "D": "sin(10³ t - 45°)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "RC LPF lags, not leads.",
+        "B": "Wrong angle and sign.",
+        "C": "Wrong angle.",
+        "D": "ωRC = 10³ × 10⁻³ = 1 ⇒ |H| = 1/√2 and ∠H = -tan⁻¹(1) = -45°. Output = (√2/√2) sin(10³t - 45°) = sin(10³t - 45°) V."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"50\" x2=\"265\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"125\" x2=\"265\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"95\" y=\"43\" width=\"38\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"114\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R</text><line x1=\"210\" y1=\"50\" x2=\"210\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"82\" x2=\"220\" y2=\"82\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"92\" x2=\"220\" y2=\"92\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"228\" y=\"90\" font-size=\"10\" fill=\"#000\">C (RC=1ms)</text><text x=\"30\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vi</text><text x=\"280\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vo</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">ωRC = 1 ⇒ |H|=1/√2, ∠H=-45° ⇒ Vo=sin(10³t - 45°)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q217",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The relation between resonant frequency f0 and the two half-power frequencies f1 and f2 is:",
+      "options": {
+        "A": "f0 = √(f1 · f2)",
+        "B": "f0 = (f1 + f2) / 2",
+        "C": "f0 = f1 · f2",
+        "D": "f0² = f1² + f2²"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "The resonant frequency is the exact geometric mean of the two half-power frequencies: f0 = √(f1 · f2).",
+        "B": "Arithmetic mean is only an approximation for high Q (Q > 10).",
+        "C": "Missing square root.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q218",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a balanced star network, the measured resistance between any two terminals is 6 Ω. The resistance between any two terminals of the EQUIVALENT delta network is:",
+      "options": {
+        "A": "18 Ω",
+        "B": "6 Ω",
+        "C": "4.5 Ω",
+        "D": "9 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "18 Ω is incorrect.",
+        "B": "An equivalent transformation ALWAYS preserves terminal-to-terminal resistance! (Each Y arm = 3 Ω → each Δ arm = 9 Ω → across 2 terminals: 9 || 18 = 6 Ω.)",
+        "C": "4.5 Ω is incorrect.",
+        "D": "9 Ω is a single delta arm resistance, not terminal-to-terminal."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q219",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A balanced delta-connected load of Z_Δ Ω/phase is equivalent to a balanced star-connected load of Z_Y Ω/phase if:",
+      "options": {
+        "A": "Z_Y = (1/3) Z_Δ",
+        "B": "Z_Δ = Z_Y",
+        "C": "Z_Δ = (1/3) Z_Y",
+        "D": "Z_Y = 3 Z_Δ"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For balanced impedances, Z_Y = Z_Δ / 3.",
+        "B": "Incorrect.",
+        "C": "Inverts star and delta.",
+        "D": "Inverts star and delta."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q220",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A 3-phase, 3-wire, 100 V system supplies a balanced delta load of Z = (2 + j7) Ω/phase. If line C is opened (single-phasing), the magnitudes/angles of line currents IA, IB, IC are:",
+      "options": {
+        "A": "20.6∠-74.05°, 20.6∠-74.05° (opposing IB), 0 A",
+        "B": "20.6∠-74.05°, 0, 0",
+        "C": "41.2∠90°, 0, 0",
+        "D": "None of the above"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "With line C open, Z_AB is in parallel with (Z_BC + Z_CA), giving Zeq = Z || 2Z = (2/3)Z. Thus |IA| = |IB| = 100 / [(2/3)|2 + j7|] = 150 / 7.28 = 20.60 A (angle -tan⁻¹(7/2) = -74.05°, and IC = 0 A). Note: IB flows opposite to IA.",
+        "B": "By KCL, IB cannot be zero when IA flows.",
+        "C": "Incorrect.",
+        "D": "Option A matches KPSC AE 2014 exact value."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"160,30 85,125 235,125\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"35\" y1=\"125\" x2=\"85\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"50\" y=\"116\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">IA</text><line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"30\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"178\" y=\"22\" font-size=\"9\" fill=\"#000\">IB</text><line x1=\"242\" y1=\"125\" x2=\"285\" y2=\"125\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"270\" y=\"114\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">C open (0A)</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Zeq = Z || 2Z = (2/3)Z ⇒ |IA|=|IB|=100/((2/3)|2+j7|)=20.6 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q221",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A series RLC circuit has R = 50 Ω, L = 100 μH, and C = 1 μF. The lower half-power frequency f1 is approximately:",
+      "options": {
+        "A": "30.55 kHz",
+        "B": "1.92 kHz",
+        "C": "51.92 kHz",
+        "D": "3.065 kHz (printed 3.015 kHz)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "51.92 kHz is close to the upper half-power frequency.",
+        "D": "α = R/(2L) = 250,000 s⁻¹, ω0² = 1/(LC) = 10¹⁰ ⇒ ω1 = -α + √(α² + ω0²) = 19,258 rad/s ⇒ f1 = 19,258/(2π) = 3.065 kHz (closest option 3.015 kHz)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q222",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The power in a series RLC circuit drops to HALF of its resonant value when the current magnitude equals:",
+      "options": {
+        "A": "V / (2R)",
+        "B": "V / (√2 R)",
+        "C": "V / (√3 R)",
+        "D": "2V / R"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "V/(2R) gives 1/4 power.",
+        "B": "P = I²R = ½(V²/R) ⇒ I = V / (√2 R).",
+        "C": "Gives 1/3 power.",
+        "D": "Gives 4× power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q223",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A choke (inductive ballast) is provided in a fluorescent lamp circuit primarily to:",
+      "options": {
+        "A": "Eliminate corona effect",
+        "B": "Avoid radio interference",
+        "C": "Limit current and provide stability to the arc",
+        "D": "Improve power factor"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Unrelated.",
+        "B": "Capacitor suppresses RF interference, not choke.",
+        "C": "Fluorescent arcs exhibit negative resistance; the choke limits current safely and stabilizes the arc.",
+        "D": "Choke reduces power factor (lagging)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q224",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "For a given schedule speed, the specific energy consumption (Wh/tonne-km) of an electric train is:",
+      "options": {
+        "A": "Larger for suburban service",
+        "B": "Larger for main-line service",
+        "C": "Equal for both services",
+        "D": "Independent of stop spacing"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Suburban trains stop frequently over short distances, wasting a high fraction of kinetic energy in frequent braking/re-acceleration—so specific energy consumption is much higher.",
+        "B": "Main-line trains cruise long distances with fewer stops, giving much lower Wh/tonne-km.",
+        "C": "Differs substantially.",
+        "D": "Stop spacing is a major factor."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q225",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Supply voltage V is applied across a series RLC circuit. A voltmeter connected directly across the COMBINATION of L and C reads what at resonance?",
+      "options": {
+        "A": "Zero",
+        "B": "V",
+        "C": "2V",
+        "D": "0.5 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At resonance VL and VC are equal in magnitude and 180° out of phase, so V_LC = VL + VC = 0 V!",
+        "B": "V drops entirely across R, not LC.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q226",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "When its temperature is DECREASED, the resistance of a carbon filament lamp:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains the same",
+        "D": "Drops to zero"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Carbon has a NEGATIVE temperature coefficient (NTC) of resistance, so cooling it causes its resistance to INCREASE.",
+        "B": "Decreasing R when cooled describes metals (PTC).",
+        "C": "NTC materials change markedly with temperature.",
+        "D": "Not a superconductor."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q227",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A core-type low-frequency induction furnace (per HPPSC AE 2019) is typically operated at around:",
+      "options": {
+        "A": "10 Hz",
+        "B": "50 Hz",
+        "C": "500 Hz",
+        "D": "5 kHz"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Low supply frequency (~10 Hz, e.g., via frequency changer) reduces high leakage reactance and avoids excessive magnetic pinching/low power factor in large core-type induction furnaces.",
+        "B": "50 Hz causes lower PF in very large core-type designs.",
+        "C": "500 Hz is medium-frequency coreless furnace.",
+        "D": "5 kHz is high-frequency surface hardening."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q228",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In control engineering, a servomechanism is a feedback control system whose controlled output is:",
+      "options": {
+        "A": "Mechanical position",
+        "B": "Velocity",
+        "C": "Acceleration",
+        "D": "Any of these (position, velocity, or acceleration)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Position is the most common, though velocity and acceleration also qualify.",
+        "B": "Velocity servos exist.",
+        "C": "Acceleration servos exist.",
+        "D": "Any feedback control system regulating mechanical motion—position, velocity, or acceleration—is a servomechanism."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q229",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which of the following lamps emits nearly monochromatic (single-wavelength) light?",
+      "options": {
+        "A": "Fluorescent tube",
+        "B": "Sodium vapor lamp",
+        "C": "Mercury vapor lamp",
+        "D": "GLS incandescent lamp"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Emits broad white phosphor spectrum.",
+        "B": "Low-pressure sodium vapor lamps emit almost exclusively at the sodium D-lines (~589 nm yellow)—nearly monochromatic light.",
+        "C": "Emits multiple blue/green/UV spectral lines.",
+        "D": "Emits a continuous blackbody spectrum."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q230",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which welding method is widely preferred for welding aluminum alloys (shielded from oxidation)?",
+      "options": {
+        "A": "Tungsten inert-gas (TIG) arc welding",
+        "B": "Oxy-acetylene gas welding",
+        "C": "Bare-electrode DC arc welding",
+        "D": "Simple AC stick welding"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "TIG (tungsten arc) welding with inert gas shielding prevents Al2O3 oxidation and gives clean, high-integrity welds on aluminum alloys.",
+        "B": "Oxidizes aluminum readily unless heavily fluxed.",
+        "C": "Poor weld quality on aluminum.",
+        "D": "Standard uncoated electrodes perform poorly."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q231",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "For economical operation and maximum power utilization, an electric arc furnace is ideally operated near a power factor of:",
+      "options": {
+        "A": "Unity (1.0)",
+        "B": "0.707 lagging",
+        "C": "0.8 leading",
+        "D": "0.5 leading"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Arc furnaces cannot operate at unity PF because external inductance stabilizes the arc.",
+        "B": "Setting arc resistance equal to circuit reactance (R = X) yields maximum arc power transfer at cos φ = 1/√2 = 0.707 lagging.",
+        "C": "Arc furnaces are inherently inductive (lagging).",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q232",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The impulse response of a first-order RL circuit (voltage across R or current) is a:",
+      "options": {
+        "A": "Rising exponential function",
+        "B": "Decaying exponential function",
+        "C": "Unit step function",
+        "D": "Parabolic function"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Rising exponential is the step response.",
+        "B": "h(t) = (R/L) e^(-(R/L)t) u(t) is a decaying exponential function.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q233",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A long air-core solenoid of length 1000 mm has 3000 turns wound on a 60 mm diameter paper tube. Its self-inductance is approximately:",
+      "options": {
+        "A": "3.2 μH",
+        "B": "3.2 mH",
+        "C": "32 mH",
+        "D": "3.2 H"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Off by 10.",
+        "C": "A = π(0.03)² = 2.827×10⁻³ m². L = μ0 N² A / l = (4π×10⁻⁷ × 3000² × 2.827×10⁻³) / 1.0 = 0.03198 H ≈ 32 mH.",
+        "D": "Off by 100."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q234",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A star network has arms j5 Ω (node A), 10 Ω (node B), and 20 Ω (node C). After converting to delta (ZA, ZB, ZC), which impedance is NOT one of the three delta arms?",
+      "options": {
+        "A": "10 + j7.5 Ω",
+        "B": "30 - j40 Ω",
+        "C": "20 + j15 Ω",
+        "D": "10 + j15 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Z_AB = (200 + j150)/20 = 10 + j7.5 Ω (is a delta arm).",
+        "B": "Z_BC = (200 + j150)/(j5) = 30 - j40 Ω (is a delta arm).",
+        "C": "Z_CA = (200 + j150)/10 = 20 + j15 Ω (is a delta arm).",
+        "D": "10 + j15 Ω does NOT equal any of the three delta arms."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"85\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"85\" x2=\"90\" y2=\"128\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"85\" x2=\"230\" y2=\"128\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"160,30 90,128 230,128\" fill=\"none\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"4,2\"/><text x=\"160\" y=\"22\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">A (j5 Ω)</text><text x=\"80\" y=\"132\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">B (10 Ω)</text><text x=\"240\" y=\"132\" font-size=\"10\" fill=\"#000\">C (20 Ω)</text><text x=\"160\" y=\"160\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Δ arms: 10+j7.5, 20+j15, 30-j40 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q235",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "Three identical capacitors connected in DELTA across a balanced 3-phase supply deliver 90 kVAR. If the SAME three capacitors are reconnected in STAR across the same supply, they deliver:",
+      "options": {
+        "A": "10 kVAR",
+        "B": "30 kVAR (printed 30 MVAR in exam key typo)",
+        "C": "90 kVAR",
+        "D": "270 kVAR (incorrect YCT key)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Reconnecting the same capacitors (same XC) from delta to star reduces voltage per capacitor from VL to VL/√3. Since Q = 3Vph²/XC, Q_Y = Q_Δ / 3 = 90/3 = 30 kVAR! (Note: Vizag Steel MT 2013 printed 'MVAR' typo and YCT erroneously multiplied by 3 getting 270!)",
+        "C": "Only true if capacitance C were tripled (CY = 3CΔ).",
+        "D": "270 kVAR corresponds to multiplying by 3 (error: confuses equivalent star capacitance CY = 3CΔ with reconnecting the same capacitors!)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q236",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The total instantaneous power in a balanced 3-phase AC circuit:",
+      "options": {
+        "A": "Is constant at every instant of time",
+        "B": "Pulsates at half supply frequency",
+        "C": "Pulsates at supply frequency",
+        "D": "Pulsates at twice supply frequency"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Double-frequency pulsating components from the three phases cancel identically, making total 3-phase instantaneous power strictly constant.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Pulsating at 2f describes a single-phase circuit, not balanced 3-phase."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q237",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The range of frequencies over which a system's response remains within acceptable limits (typically above -3 dB) is called its:",
+      "options": {
+        "A": "Modulation frequency",
+        "B": "Demodulation frequency",
+        "C": "Carrier frequency",
+        "D": "Bandwidth"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Bandwidth = f_upper - f_lower is the passband frequency range within acceptable limits."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q238",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Which photometric quantity has the SI unit candela per square meter (cd/m²)?",
+      "options": {
+        "A": "Luminous flux",
+        "B": "Luminous intensity",
+        "C": "Illumination",
+        "D": "Luminance"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Lumen (lm).",
+        "B": "Candela (cd).",
+        "C": "Lux (lm/m²).",
+        "D": "Luminance (brightness) is luminous intensity per unit projected area, measured in cd/m² (nits)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q239",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In electric railway traction, the 'crest speed' is defined as the:",
+      "options": {
+        "A": "Minimum speed during a run",
+        "B": "Maximum speed attained by the train during a run",
+        "C": "Distance between stops divided by running time",
+        "D": "Maximum speed divided by acceleration time"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Crest speed is the peak (maximum) speed reached by a train between two stops.",
+        "C": "That is the average running speed.",
+        "D": "That is average acceleration."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q240",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "Three star-connected load impedances of (6 + j9) Ω each are fed from a 400 V, 50 Hz supply via lines of impedance (1 + j2) Ω each. The total input power (source) and output power (load) are respectively:",
+      "options": {
+        "A": "6688 W and 9854 W",
+        "B": "6591 W and 5649 W",
+        "C": "4359 W and 8269 W",
+        "D": "5469 W and 6591 W"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Output cannot exceed input.",
+        "B": "Vph = 400/√3 = 230.94 V; total Z/ph = (6+j9)+(1+j2) = 7+j11 Ω (|Z|=13.04 Ω). I = 230.94/13.04 = 17.71 A. Input P = 3I²(7) = 6588 W (≈6591 W); Output P = 3I²(6) = 5647 W (≈5649 W).",
+        "C": "Incorrect.",
+        "D": "Swaps input and output."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q241",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "If all three resistors of a delta-connected network are scaled by a positive constant m (m > 0), the equivalent star resistances are scaled by:",
+      "options": {
+        "A": "m",
+        "B": "1/m",
+        "C": "m²",
+        "D": "1/m²"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Star–delta resistance transformations are homogeneous of degree 1: scaling all Δ resistors by m scales all equivalent Y resistors by m.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q242",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The kVA power-handling capacity of an open-delta (V–V) bank of two identical transformers compared to a closed delta–delta (Δ–Δ) bank of three identical transformers is:",
+      "options": {
+        "A": "1 / √3 (≈ 57.7%)",
+        "B": "2 times",
+        "C": "0.5 times",
+        "D": "√3 times"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "P_VV / P_ΔΔ = (√3 Vph Iph) / (3 Vph Iph) = 1 / √3 ≈ 0.577 (57.7%).",
+        "B": "Incorrect.",
+        "C": "Often confused with 66.7%; exact V–V rating is 57.7%.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q243",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a balanced delta-connected CAPACITIVE load with phase voltage magnitude Vp and phase current magnitude Ip, the total 3-phase complex power S is:",
+      "options": {
+        "A": "√3 Vp Ip ∠+φ VA",
+        "B": "√3 Vp Ip ∠-φ VA",
+        "C": "Vp Ip ∠+φ VA",
+        "D": "3 Vp Ip ∠-φ VA"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Uses √3 instead of 3, and +φ (inductive).",
+        "B": "Uses √3 instead of 3 (with Vp, Ip the factor is 3).",
+        "C": "Single-phase only.",
+        "D": "Total 3-phase complex power = 3 Vp Ip ∠-φ VA (negative angle for capacitive/leading load)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q244",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "In a balanced acb (negative-sequence) 3-phase system, Van = 100∠20° V. The line-to-line voltage Vac is:",
+      "options": {
+        "A": "100√3∠50° V",
+        "B": "100√3∠-50° V",
+        "C": "100∠50° V",
+        "D": "(100/√3)∠150° V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In acb sequence, Vcn lags Van by 120° (Vcn = 100∠-100°). Thus Vac = Van - Vcn = 100∠20° - 100∠-100° = 100√3∠+50° V.",
+        "B": "Wrong sign on angle.",
+        "C": "Missing √3 factor.",
+        "D": "Incorrect magnitude and angle."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"95\" x2=\"260\" y2=\"95\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"165\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"160\" y1=\"95\" x2=\"225\" y2=\"71\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"230\" y=\"72\" font-size=\"9\" fill=\"#000\">Van=100∠20°</text><line x1=\"160\" y1=\"95\" x2=\"148\" y2=\"160\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"140\" y=\"156\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">Vcn=100∠-100°</text><line x1=\"160\" y1=\"95\" x2=\"215\" y2=\"30\" stroke=\"#000\" stroke-width=\"2.5\" stroke-dasharray=\"5,2\"/><text x=\"220\" y=\"34\" font-size=\"9\" fill=\"#000\">Vac=100√3∠50°</text><text x=\"160\" y=\"176\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">acb sequence: Vac leads Van by +30°</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q245",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "The quality factor Q of a parallel RLC resonant circuit is:",
+      "options": {
+        "A": "(1/R)√(L/C)",
+        "B": "R√(C/L)",
+        "C": "1/√(LC)",
+        "D": "√(LC)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "(1/R)√(L/C) is for a SERIES RLC circuit.",
+        "B": "For parallel RLC: Q = R / (ω0L) = ω0RC = R√(C/L).",
+        "C": "That is ω0 (rad/s).",
+        "D": "That is 1/ω0 (s)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q246",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A balanced delta load of 30∠30° Ω/phase has a terminal voltage of 4.4 kV line-to-line, fed via lines of impedance ZL = 2∠30° Ω each. Find the line-to-line voltage at the sending bus:",
+      "options": {
+        "A": "4.62 kV",
+        "B": "5.28 kV",
+        "C": "4.4 kV",
+        "D": "4.69 kV"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Converting delta to star gives ZY = 10∠30° Ω/ph (same angle as line impedance 2∠30° Ω!). So voltages add in phase: VL_bus = 4.4 × (10 + 2)/10 = 4.4 × 1.2 = 5.28 kV.",
+        "C": "Ignores line drop.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"35\" y1=\"88\" x2=\"285\" y2=\"88\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"95\" y=\"80\" width=\"58\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"124\" y=\"68\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">Zline = 2∠30° Ω</text><rect x=\"210\" y=\"80\" width=\"58\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"239\" y=\"68\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">ZY = 10∠30° Ω</text><text x=\"45\" y=\"75\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Bus VL=?</text><text x=\"265\" y=\"114\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">Load VL=4.4kV</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Single-phase eq: Vbus = 4.4 × (12/10) = 5.28 kV</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q247",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A balanced 3-phase RYB star-connected source with phase voltage 100 V supplies a balanced delta-connected load of (16 - j12) Ω/phase. The load phase current and line current are respectively:",
+      "options": {
+        "A": "5√3 A and 30 A",
+        "B": "10√3 A and 30 A",
+        "C": "5√3 A and 15 A",
+        "D": "10√3 A and 15 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Line current is 15 A, not 30 A.",
+        "B": "Incorrect.",
+        "C": "VL = 100√3 V; |Z| = √(16² + 12²) = 20 Ω. Load Iph = (100√3)/20 = 5√3 A; line current IL = √3 × 5√3 = 15 A.",
+        "D": "Incorrect Iph."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q248",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Moderate",
+      "question": "A 3-phase star-connected 1000 V alternator feeds a 500 kW delta-connected induction motor (PF = 0.8 lag, efficiency = 0.9). The currents in each alternator phase and each motor phase are respectively:",
+      "options": {
+        "A": "321 A and 321.5 A",
+        "B": "401 A and 231.5 A",
+        "C": "321 A and 185.4 A",
+        "D": "401 A and 185.4 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Forgets motor efficiency 0.9.",
+        "B": "Pin = 500/0.9 = 555.56 kW. Line current IL = 555,556 / (√3 × 1000 × 0.8) = 400.94 ≈ 401 A (= alternator phase current). Motor delta phase current = 400.94/√3 = 231.5 A.",
+        "C": "Forgets efficiency and uses wrong ratio.",
+        "D": "Incorrect motor phase current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q249",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "Choose the INCORRECT statement among the following:",
+      "options": {
+        "A": "Resistor R in series with a short circuit behaves as resistor R",
+        "B": "Resistor R in series with an open circuit behaves as an open circuit",
+        "C": "Resistor R in parallel with a short circuit behaves as a short circuit",
+        "D": "Resistor R in parallel with an open circuit behaves as an open circuit"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "True (R + 0 = R).",
+        "B": "True (R + ∞ = ∞).",
+        "C": "True (R || 0 = 0).",
+        "D": "INCORRECT: A resistor R in parallel with an open circuit behaves as RESISTOR R (R || ∞ = R), NOT an open circuit!"
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q250",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "In a balanced star-connected 3-phase network, the line-to-phase voltage and current relations are:",
+      "options": {
+        "A": "Vph = VL, Iph = IL / √3",
+        "B": "Vph = VL / √3, Iph = IL / √3",
+        "C": "Vph = VL, Iph = IL",
+        "D": "Vph = VL / √3, Iph = IL"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Describes delta, not star.",
+        "B": "Incorrect current relation.",
+        "C": "Incorrect voltage relation.",
+        "D": "In star (wye), line current equals phase current (Iph = IL) and phase voltage equals VL / √3."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MS_Q251",
+      "subject": "Network Theory",
+      "chapter": "Miscellaneous (Three Phase Circuit)",
+      "difficulty": "Easy",
+      "question": "A balanced 3-phase, 3-wire supply feeds three identical star-connected resistors. If ONE resistor is disconnected (open-circuited), the percentage reduction in power consumption is:",
+      "options": {
+        "A": "33.33%",
+        "B": "50%",
+        "C": "66.67%",
+        "D": "75%"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "33.33% is for a DELTA load, not a 3-wire STAR load!",
+        "B": "Normal star power P1 = VL²/R. With one resistor open, the remaining two resistors are in series (2R) across VL, giving P2 = VL²/(2R) = 0.5 P1 — a 50% reduction!",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"85\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"85\" x2=\"90\" y2=\"128\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"85\" x2=\"230\" y2=\"128\" stroke=\"#000\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"150\" y=\"58\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">R</text><text x=\"115\" y=\"102\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">R</text><text x=\"208\" y=\"102\" font-size=\"10\" fill=\"#000\">R (open)</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">P_normal = VL²/R; P_open = VL²/(2R) ⇒ 50% reduction</text></svg>",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_MS2_R1",
+      "subject": "Network Theory",
+      "matter": "Opening one branch of a balanced 3-phase resistive load behaves very differently in delta vs. 3-wire star. In delta, the remaining two branches still see full VL, so power drops by 1/3 (33.33%). In a 3-wire star, the remaining two resistors fall in series (2R) across VL, so power drops by exactly 50%!",
+      "exam_link": "1 resistor open (3-ph 3-wire): Delta → power drops BY 33.33% (1/3). Star → power drops BY 50% (1/2)!",
+      "count": 4,
+      "sourceQuestion": "A balanced 3-phase, 3-wire supply feeds three identical star-connected resistors. If ONE resistor is disconnected (open-circuited), the percentage reduction in power consumption is:"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R2",
+      "subject": "Network Theory",
+      "matter": "Do NOT confuse 'equivalent star capacitance' (CY = 3CΔ) with physically reconnecting the SAME capacitors from delta to star! Because each capacitor keeps its own reactance XC, moving the same three capacitors from delta (across VL) to star (across VL/√3) cuts their reactive power output to ONE-THIRD (Q_Y = Q_Δ / 3).",
+      "exam_link": "TRAP ALERT: Same capacitors Δ → Y: Q_Y = Q_Δ / 3 (e.g., 90 kVAR → 30 kVAR). Equivalent C_Y = 3 C_Δ is only for EQUAL kVAR!",
+      "count": 3,
+      "sourceQuestion": "Three identical capacitors connected in DELTA across a balanced 3-phase supply deliver 90 kVAR. If the SAME three capacitors are reconnected in STAR across the same supply, they deliver:"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R3",
+      "subject": "Network Theory",
+      "matter": "An open-delta (V–V) bank formed by two identical single-phase transformers delivers √3 Vph Iph, whereas a closed delta–delta (Δ–Δ) bank of three identical transformers delivers 3 Vph Iph. Therefore, V–V handles 1/√3 ≈ 57.7% of the Δ–Δ bank's kVA capacity (not 66.7%).",
+      "exam_link": "Open-Delta (V–V) capacity = (1 / √3) × (Δ–Δ capacity) ≈ 57.7% (each transformer runs at 86.6% overload factor if rated same).",
+      "count": 2,
+      "sourceQuestion": "The kVA power-handling capacity of an open-delta (V–V) bank of two identical transformers compared to a closed delta–delta (Δ–Δ) bank is:"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R4",
+      "subject": "Network Theory",
+      "matter": "When one supply line (say line C) opens on a balanced delta-connected 3-phase load, the two healthy lines A and B feed Z_AB in parallel with (Z_BC + Z_CA), which equals (2/3)Z. Hence the two healthy line currents equal 1.5 × (VL / |Z|) — NOT √3 × (VL / |Z|)!",
+      "exam_link": "Single-phasing (1 line open) on delta load: Zeq = Z || 2Z = (2/3)Z ⇒ |IA| = |IB| = 1.5 × Iph_normal, IC = 0.",
+      "count": 1,
+      "sourceQuestion": "A 3-phase, 3-wire, 100 V system supplies a balanced delta load of Z = (2 + j7) Ω/phase. If line C is opened (single-phasing), the magnitudes/angles of line currents IA, IB, IC are:"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R5",
+      "subject": "Network Theory",
+      "matter": "In a balanced 3-phase system, phase sequence dictates whether line voltage leads or lags phase voltage. In positive (abc/RYB) sequence, Vab leads Van by +30°; in negative (acb) sequence, Vac leads Van by +30° (and Vbc = √3 Vph∠+90° when Va = Vph∠0°).",
+      "exam_link": "abc sequence: Vab leads Van by +30°. acb sequence: Vac leads Van by +30° (Vbc = √3 Vp∠+90° if Va=Vp∠0°).",
+      "count": 3,
+      "sourceQuestion": "In a balanced acb (negative-sequence) 3-phase system, Van = 100∠20° V. The line-to-line voltage Vac is:"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R6",
+      "subject": "Network Theory",
+      "matter": "At series RLC resonance, total reactance cancels and supply voltage drops entirely across R—so a voltmeter connected across the combined L + C terminals reads strictly 0 V! Individually, however, VL and VC are magnified to Q × V (and sit 90° out of phase with V).",
+      "exam_link": "Series RLC at resonance: Voltmeter across L+C = 0 V. Voltmeter across C (or L) alone = Q × V.",
+      "count": 3,
+      "sourceQuestion": "Supply voltage V is applied across a series RLC circuit. A voltmeter connected directly across the COMBINATION of L and C reads what at resonance?"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R7",
+      "subject": "Network Theory",
+      "matter": "A quartz crystal is modeled by a high-Q series motional branch (L, Cs, R) in parallel with a static holder capacitance Cp (Cp ≫ Cs). This produces two resonant frequencies: a series resonance ωs and a parallel anti-resonance ωp that are very close together, with ωs slightly lower than ωp.",
+      "exam_link": "Quartz crystal resonances: ωs < ωp (extremely close; crystal oscillator operates in the inductive zone between ωs and ωp).",
+      "count": 1,
+      "sourceQuestion": "A high-Q quartz crystal exhibits series resonance at ωs and parallel resonance at ωp. How do they compare?"
+    },
+    {
+      "id": "YCT_V1_NT_MS2_R8",
+      "subject": "Network Theory",
+      "matter": "Electric lighting and lamp essentials frequently appear in PSC miscellaneous sections: candela measures luminous intensity, lumen measures flux, lux measures illumination, and cd/m² measures luminance. GLS bulbs emit ~10–15% as light (lowest upfront cost, least voltage-tolerant), sodium vapor lamps emit monochromatic yellow light, and fluorescent lamps use mercury vapor plus a choke ballast and shunt PF capacitor.",
+      "exam_link": "Luminance = cd/m². Sodium vapor = monochromatic yellow. Fluorescent = mercury vapor + choke (limits current) + shunt C (improves PF).",
+      "count": 7,
+      "sourceQuestion": "Which photometric quantity has the SI unit candela per square meter (cd/m²)?"
+    }
+  ]
+}
