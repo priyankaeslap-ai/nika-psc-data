@@ -1,0 +1,3524 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_Ch5to8_Full_148Q",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_TP_Q1",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For the symmetric two-port network shown (4 kΩ series arms on both top and bottom rails of ports 1 and 2, with a 2 kΩ central shunt arm), the value of Z11 / Z22 is:",
+      "options": {
+        "A": "1",
+        "B": "4",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z11 = 4 + 2 + 4 = 10 kΩ and Z22 = 4 + 2 + 4 = 10 kΩ (symmetric network satisfies Z11 = Z22), so Z11 / Z22 = 1.",
+        "B": "4 implies an asymmetric network.",
+        "C": "2 implies Z11 = 2Z22.",
+        "D": "3 implies Z11 = 3Z22."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"125\" x2=\"280\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"95\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4 kΩ</text><rect x=\"205\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"225\" y=\"38\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4 kΩ</text><rect x=\"75\" y=\"118\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"95\" y=\"146\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4 kΩ</text><rect x=\"205\" y=\"118\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"225\" y=\"146\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4 kΩ</text><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"73\" width=\"14\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"10\" fill=\"#000\">2 kΩ</text><circle cx=\"40\" cy=\"55\" r=\"3\" fill=\"#000\"/><circle cx=\"40\" cy=\"125\" r=\"3\" fill=\"#000\"/><circle cx=\"280\" cy=\"55\" r=\"3\" fill=\"#000\"/><circle cx=\"280\" cy=\"125\" r=\"3\" fill=\"#000\"/><text x=\"24\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Port 1</text><text x=\"296\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Port 2</text><text x=\"160\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Symmetric: Z11 = Z22 = 10 kΩ ⇒ Z11/Z22 = 1</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q2",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For the two-port π-network shown (10 Ω shunt at port 1, 30 Ω series arm, 60 Ω shunt at port 2), the open-circuit impedance parameters Z11 and Z22 are:",
+      "options": {
+        "A": "10 Ω and 60 Ω",
+        "B": "15 Ω and 20 Ω",
+        "C": "30 Ω and 10 Ω",
+        "D": "9 Ω and 24 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "10 Ω and 60 Ω are the original π shunt resistors, not open-circuit impedances.",
+        "B": "Incorrect Δ→Y conversion.",
+        "C": "Incorrect values.",
+        "D": "Converting Δ (10, 30, 60 Ω) to T gives series arms 3 Ω and 18 Ω with shunt arm 6 Ω. Thus Z11 = 3 + 6 = 9 Ω and Z22 = 18 + 6 = 24 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"55\" x2=\"220\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">30 Ω</text><rect x=\"93\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"86\" y=\"96\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">10 Ω</text><rect x=\"213\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"233\" y=\"96\" font-size=\"11\" fill=\"#000\">60 Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Δ→T: 3Ω, 18Ω, 6Ω shunt ⇒ Z11 = 9Ω, Z22 = 24Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q3",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The condition AD - BC = 1 for a two-port network implies that the network is:",
+      "options": {
+        "A": "Reciprocal network",
+        "B": "Lumped element network only",
+        "C": "Lossless network",
+        "D": "Unilateral network"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "AD - BC = 1 is the universal condition for reciprocity in terms of transmission (ABCD) parameters.",
+        "B": "A lumped network need not be reciprocal if it contains dependent sources or gyrators.",
+        "C": "Lossless networks have purely imaginary Z/Y parameters (or real A, D and imaginary B, C).",
+        "D": "Unilateral networks are non-reciprocal (AD - BC ≠ 1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q4",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When port 1 of a two-port circuit is short-circuited (V1 = 0), I1 = 4 I2 and V2 = 0.25 I2. Which of the following is true?",
+      "options": {
+        "A": "Y11 = 4",
+        "B": "Y12 = 16",
+        "C": "Y21 = 16",
+        "D": "Y22 = 0.25"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Y11 is defined with V2 = 0, not V1 = 0.",
+        "B": "Y12 = I1 / V2 | (V1 = 0) = (4 I2) / (0.25 I2) = 16 S.",
+        "C": "Y21 is defined with V2 = 0, not V1 = 0.",
+        "D": "Y22 = I2 / V2 | (V1 = 0) = 1 / 0.25 = 4 S, not 0.25 S."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q5",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "When two 2-port networks (with Z-parameters superscripted 'a' and 'b') are connected in series (printed 'cascade' in WBPSC 2009), the combined z12 is given by:",
+      "options": {
+        "A": "(z12a·z12b)/(z11b + z22b)",
+        "B": "(z12a·z12b)/(z12a + z12b)",
+        "C": "(z11a·z22b)/(z12a·z12b)",
+        "D": "z12a + z12b"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Note: For true CASCADE connection, z12 = (z12a·z12b)/(z22a + z11b); option A has typo z11b+z22b instead of z22a+z11b.",
+        "B": "Incorrect formula.",
+        "C": "Incorrect formula.",
+        "D": "WBPSC 2009 keyed D: z12a + z12b, which applies to SERIES-connected two-port networks (Z = Za + Zb)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q6",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For cascade connection of any number of two-port networks, the individual transmission (ABCD) parameter matrices have to be:",
+      "options": {
+        "A": "Multiplied",
+        "B": "Added",
+        "C": "Inverted and then multiplied",
+        "D": "Inverted and then added"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "The overall ABCD matrix of cascaded two-port networks is the matrix product [T] = [T1][T2]...[Tn].",
+        "B": "Addition applies to Z (series) or Y (parallel), not ABCD.",
+        "C": "No inversion is needed when multiplying in cascade order.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q7",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In terms of ABCD parameters, a two-port network is symmetrical if:",
+      "options": {
+        "A": "B = C",
+        "B": "C = D",
+        "C": "D = A",
+        "D": "A = B"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "B and C even have different units (Ω vs S).",
+        "B": "C and D have different units.",
+        "C": "Symmetry requires A = D in ABCD parameters (meaning input and output ports look identical).",
+        "D": "A and B have different units."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q8",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port network is reciprocal if:",
+      "options": {
+        "A": "Z11 = Z22",
+        "B": "AD - BC = 1",
+        "C": "A = D",
+        "D": "h12 = h21"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Z11 = Z22 is the condition for symmetry, not reciprocity.",
+        "B": "AD - BC = 1 is the exact reciprocity condition in ABCD parameters.",
+        "C": "A = D is the condition for symmetry, not reciprocity.",
+        "D": "Reciprocity in h-parameters is h12 = -h21 (with a minus sign)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q9",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port network is represented by I1 = 2V1 + V2 and I2 = V1 + V2. Its impedance parameters (Z11, Z12, Z21, Z22) are:",
+      "options": {
+        "A": "1, -1, -1, 2",
+        "B": "1, 1, 1, 2",
+        "C": "2, 1, 1, 1",
+        "D": "2, -1, -1, 1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "[Y] = [[2, 1], [1, 1]], det(Y) = 2 - 1 = 1. Inverting: [Z] = [Y]⁻¹ = [[1, -1], [-1, 2]] Ω.",
+        "B": "Misses the negative signs on the off-diagonal terms.",
+        "C": "Confuses Y with Z.",
+        "D": "Swaps diagonal elements and keeps wrong entries."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q10",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For the first-order RC low-pass two-port network shown (BPSC Poly. Lect. 2016, time constant τ = 8 s), what is the voltage transfer function V2(s) / V1(s)?",
+      "options": {
+        "A": "s / (8s + 1)",
+        "B": "1 / (8s + 1)",
+        "C": "s / (s + 8)",
+        "D": "1 / (s + 8)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "s/(8s + 1) is a high-pass filter transfer function.",
+        "B": "For a low-pass RC section with RC = 8 s, V2/V1 = (1/sC) / (R + 1/sC) = 1 / (RCs + 1) = 1 / (8s + 1).",
+        "C": "Wrong coefficient placement.",
+        "D": "Wrong denominator (would have DC gain 1/8 instead of 1)."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q11",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A passive two-port network operates in steady state. Compared to its input, its steady-state output can NEVER offer:",
+      "options": {
+        "A": "Higher voltage",
+        "B": "Lower impedance",
+        "C": "Greater power",
+        "D": "Better regulation"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "A passive step-up transformer easily offers higher voltage.",
+        "B": "A step-down transformer offers lower output impedance.",
+        "C": "By conservation of energy, a passive network contains no energy sources, so output power can never exceed input power.",
+        "D": "Voltage regulation can improve across certain passive configurations."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q12",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For the π-network shown with shunt admittances YA, YB and series admittance YC, the parameter Y12 is:",
+      "options": {
+        "A": "YA + YB",
+        "B": "YC + YAYB/(YA+YB)",
+        "C": "-YC",
+        "D": "YC"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "YA + YB does not match any Y-parameter.",
+        "B": "Incorrect expression.",
+        "C": "With both currents entering ports 1 and 2, I1 = (YA + YC)V1 - YC·V2, so Y12 = Y21 = -YC.",
+        "D": "Misses the negative sign required by port current convention."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"55\" x2=\"220\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">YC</text><rect x=\"93\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"86\" y=\"96\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">YA</text><rect x=\"213\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"233\" y=\"96\" font-size=\"11\" fill=\"#000\">YB</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">π-network: Y11 = YA+YC, Y12 = -YC, Y22 = YB+YC</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q13",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "If the ABCD parameters of a two-port network are A = 1, B = 2 Ω, C = 1 S, and D = 3, and a load ZL = 10 Ω is connected across port 2, the input impedance Zin is:",
+      "options": {
+        "A": "12/13 Ω",
+        "B": "13/12 Ω",
+        "C": "3 Ω",
+        "D": "4 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Zin = (A·ZL + B) / (C·ZL + D) = (1×10 + 2) / (1×10 + 3) = 12/13 Ω.",
+        "B": "Inverts Zin (gives Yin).",
+        "C": "3 Ω ignores the load.",
+        "D": "4 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q14",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When a number of two-port networks are connected in cascade, the individual:",
+      "options": {
+        "A": "Impedance matrices are added",
+        "B": "Admittance matrices are added",
+        "C": "Chain (ABCD) matrices are multiplied",
+        "D": "h-matrices are multiplied"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Z-matrices add in SERIES connection.",
+        "B": "Y-matrices add in PARALLEL connection.",
+        "C": "Chain (transmission / ABCD) matrices multiply for cascaded two-port networks.",
+        "D": "h-matrices add in series-parallel connection, not multiply."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q15",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The hybrid parameter representing the open-circuit reverse voltage gain is:",
+      "options": {
+        "A": "h11 = V1/I1 | (V2 = 0)",
+        "B": "h21 = I2/I1 | (V2 = 0)",
+        "C": "h12 = V1/V2 | (I1 = 0)",
+        "D": "h22 = I2/V2 | (I1 = 0)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "h11 is the short-circuit input impedance.",
+        "B": "h21 is the short-circuit forward current gain.",
+        "C": "From V1 = h11 I1 + h12 V2, setting I1 = 0 yields h12 = V1 / V2 (open-circuit reverse voltage gain).",
+        "D": "h22 is the open-circuit output admittance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q16",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When two 2-port networks are connected in cascade, the overall parameters are obtained by multiplying the individual:",
+      "options": {
+        "A": "Z-parameter matrices",
+        "B": "h-parameter matrices",
+        "C": "Y-parameter matrices",
+        "D": "ABCD-parameter matrices"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Z adds in series.",
+        "B": "h adds in series-parallel.",
+        "C": "Y adds in parallel.",
+        "D": "ABCD (transmission) parameter matrices multiply directly for cascade connections."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q17",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "Determine the Z-parameter matrix of the π-network shown (21 Ω series arm, 42 Ω shunt at port 1, 10.5 Ω shunt at port 2):",
+      "options": {
+        "A": "[6, 9; 9, 18] Ω",
+        "B": "[18, 6; 6, 9] Ω",
+        "C": "[9, 6; 6, 18] Ω",
+        "D": "[18, 9; 9, 6] Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect diagonal values.",
+        "B": "Converting π (42, 21, 10.5 Ω, sum = 73.5 Ω) to T: Z1 = (21×42)/73.5 = 12 Ω, Z2 = (21×10.5)/73.5 = 3 Ω, Z3 = (42×10.5)/73.5 = 6 Ω. Thus Z11 = 18 Ω, Z12 = Z21 = 6 Ω, Z22 = 9 Ω.",
+        "C": "Swaps Z11 and Z22.",
+        "D": "Incorrect off-diagonals."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"55\" x2=\"220\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"140\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">21 Ω</text><rect x=\"93\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"86\" y=\"96\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">42 Ω</text><rect x=\"213\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"233\" y=\"96\" font-size=\"11\" fill=\"#000\">10.5 Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">π→T: Z1=12Ω, Z2=3Ω, Z3=6Ω ⇒ Z=[18, 6; 6, 9] Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q18",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In terms of y-parameters, the h-parameters (h11, h12, h21, h22) are:",
+      "options": {
+        "A": "h11=y11, h12=y11+y12, h21=y12-y11, h22=y22",
+        "B": "h11=1/y11, h12=z12/z22, h21=y21, h22=Δy/y11",
+        "C": "h11=1/y11, h12=-y12/y11, h21=y21/y11, h22=Δy/y11",
+        "D": "h11=1/y11, h12=-y12/y11, h21=y21/y11, h22=y11/Δy"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Dimensionally wrong.",
+        "B": "Mixes z and y parameters.",
+        "C": "From I1 = y11 V1 + y12 V2 → V1 = (1/y11)I1 - (y12/y11)V2. Substituting into I2 = y21 V1 + y22 V2 gives h21 = y21/y11 and h22 = (y11y22 - y12y21)/y11 = Δy/y11.",
+        "D": "Inverts h22."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q19",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In terms of transmission (ABCD) parameters, the Z-parameters (Z11, Z12, Z21, Z22) are:",
+      "options": {
+        "A": "A/C, ΔT/C, 1/C, D/C",
+        "B": "D/C, ΔT/C, 1/C, A/C",
+        "C": "C/A, ΔT/C, 1/C, C/D",
+        "D": "ΔT/C, A/C, D/C, 1/C"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "From V1 = AV2 - BI2 and I1 = CV2 - DI2 (I2 entering port 2): V2 = (1/C)I1 + (D/C)I2 and V1 = (A/C)I1 + (ΔT/C)I2, where ΔT = AD - BC.",
+        "B": "Swaps A and D.",
+        "C": "Inverts Z11 and Z22.",
+        "D": "Scrambles entries."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q20",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Two two-port networks connected in cascade have their overall network represented by multiplying the individual:",
+      "options": {
+        "A": "Z-parameter matrices",
+        "B": "h-parameter matrices",
+        "C": "y-parameter matrices",
+        "D": "ABCD-parameter matrices"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Z adds in series.",
+        "B": "h adds in series-parallel.",
+        "C": "y adds in parallel.",
+        "D": "ABCD matrices multiply in cascade."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q21",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In a two-port network, the condition for reciprocity in terms of h-parameters is:",
+      "options": {
+        "A": "h11 = -h22",
+        "B": "h11 = h22",
+        "C": "h12 = -h21",
+        "D": "h12 = h21"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "h11 and h22 have different units (Ω vs S).",
+        "B": "h11 and h22 cannot be equated.",
+        "C": "Reciprocity in hybrid (h) parameters requires h12 = -h21.",
+        "D": "Missing the minus sign (g-parameters also have g12 = -g21)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q22",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The short-circuit admittance (Y) matrix of a single series impedance Z connected between port 1 and port 2 is:",
+      "options": {
+        "A": "[1/Z, 1/Z; 1/Z, 1/Z]",
+        "B": "[1/Z, -1/Z; -1, 1]",
+        "C": "[1/Z, 0; 0, -1/Z]",
+        "D": "[1/Z, -1/Z; -1/Z, 1/Z]"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Off-diagonals must be negative.",
+        "B": "Bottom row is missing 1/Z.",
+        "C": "Off-diagonals are non-zero.",
+        "D": "I1 = (V1 - V2)/Z and I2 = (V2 - V1)/Z = -(1/Z)V1 + (1/Z)V2, giving Y = [1/Z, -1/Z; -1/Z, 1/Z]."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"135\" y=\"52\" width=\"50\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Z</text><circle cx=\"50\" cy=\"60\" r=\"3\" fill=\"#000\"/><circle cx=\"50\" cy=\"125\" r=\"3\" fill=\"#000\"/><circle cx=\"270\" cy=\"60\" r=\"3\" fill=\"#000\"/><circle cx=\"270\" cy=\"125\" r=\"3\" fill=\"#000\"/><text x=\"34\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V1</text><text x=\"286\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V2</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Y = [1/Z, -1/Z ; -1/Z, 1/Z]</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q23",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Given the Y-parameter matrix Y = [0.3, -0.2; -0.2, 0.3] S of a two-port network, the impedance parameter Z22 is:",
+      "options": {
+        "A": "5 Ω",
+        "B": "6 Ω",
+        "C": "4 Ω",
+        "D": "1.5 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "5 Ω is incorrect.",
+        "B": "det(Y) = (0.3)(0.3) - (-0.2)(-0.2) = 0.09 - 0.04 = 0.05. Z22 = Y11 / det(Y) = 0.3 / 0.05 = 6 Ω.",
+        "C": "4 Ω is Z12 = Z21 = 0.2 / 0.05.",
+        "D": "1.5 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q24",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In the dependent-source two-port circuit shown (10 Ω series resistor carrying I1 and 15 Ω shunt resistor carrying 2 I1 when I2 = 0), the parameter Z11 is:",
+      "options": {
+        "A": "50 Ω",
+        "B": "15 Ω",
+        "C": "35 Ω",
+        "D": "40 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "50 Ω is incorrect.",
+        "B": "15 Ω is the shunt resistor alone.",
+        "C": "35 Ω is incorrect.",
+        "D": "By KVL at port 1 with I2 = 0: V1 = 10 I1 + 15(2 I1) = 40 I1 ⇒ Z11 = V1 / I1 = 40 Ω."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q25",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The hybrid parameters h11 and h22 are related to Z and Y parameters as:",
+      "options": {
+        "A": "h11 = Z11 and h22 = 1/Z22",
+        "B": "h11 = Z11 and h22 = Y22",
+        "C": "h11 = 1/Y11 and h22 = 1/Z22",
+        "D": "h11 = 1/Y11 and h22 = Y22"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "h11 is measured at V2 = 0 (short circuit), so h11 = 1/Y11, not Z11.",
+        "B": "Both differ by port termination.",
+        "C": "h11 = V1/I1|(V2=0) = 1/Y11, and h22 = I2/V2|(I1=0) = 1/Z22.",
+        "D": "h22 is measured at I1 = 0 (open circuit), so h22 = 1/Z22, not Y22."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q26",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For a two-port network, the condition for symmetry in terms of Z-parameters is:",
+      "options": {
+        "A": "Z11 = Z22",
+        "B": "Z12 = Z21",
+        "C": "Z11 = Z12",
+        "D": "Z21 = Z22"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A two-port network is symmetrical when both ports exhibit equal open-circuit driving-point impedances: Z11 = Z22.",
+        "B": "Z12 = Z21 is the condition for RECIPROCITY, not symmetry.",
+        "C": "Incorrect condition.",
+        "D": "Incorrect condition."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q27",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The matrix equation defining hybrid (h) parameters of a two-port network is:",
+      "options": {
+        "A": "[V1; V2] = [h][I1; I2]",
+        "B": "[I1; I2] = [h][V1; V2]",
+        "C": "[V1; I2] = -[h][I1; V2]",
+        "D": "[V1; I2] = [h][I1; V2]"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "That defines Z-parameters.",
+        "B": "That defines Y-parameters.",
+        "C": "No negative sign prefixes [h].",
+        "D": "Hybrid equations are V1 = h11 I1 + h12 V2 and I2 = h21 I1 + h22 V2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q28",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Match List-I with List-II:\nA. g-parameters  B. y-parameters  C. h-parameters  D. ABCD-parameters\n1. Transmission  2. Hybrid  3. Admittance  4. Inverse hybrid",
+      "options": {
+        "A": "A-4, B-3, C-2, D-1",
+        "B": "A-1, B-2, C-3, D-4",
+        "C": "A-4, B-3, C-1, D-2",
+        "D": "A-2, B-1, C-3, D-4"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "g = inverse hybrid (4), y = admittance (3), h = hybrid (2), ABCD = transmission (1).",
+        "B": "Incorrect.",
+        "C": "Swaps C and D.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q29",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port device satisfies i1 = 2v1 + v2 and i2 = v1 + v2. Its impedance parameters (Z11, Z12, Z21, Z22) are:",
+      "options": {
+        "A": "(2, 1, 1, 1)",
+        "B": "(1, -1, -1, 2)",
+        "C": "(1, 1, 1, 2)",
+        "D": "(2, -1, -1, 1)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "These are the Y-parameters, not Z-parameters.",
+        "B": "Inverting [Y] = [2, 1; 1, 1] (det = 1) gives [Z] = [1, -1; -1, 2].",
+        "C": "Misses negative off-diagonals.",
+        "D": "Wrong diagonal entries."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q30",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A passive two-port network is in steady state. Compared to its input, the output can NEVER provide:",
+      "options": {
+        "A": "Higher voltage",
+        "B": "Lower impedance",
+        "C": "Greater power",
+        "D": "Better regulation"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Possible via transformer turns ratio.",
+        "B": "Possible via impedance transformation.",
+        "C": "A passive network cannot amplify power, so Pout ≤ Pin always.",
+        "D": "Not forbidden."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q31",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For a two-port network with transmission matrix [A, B; C, D], the open-circuit input impedance (I2 = 0) at port 1 is:",
+      "options": {
+        "A": "A/C",
+        "B": "AD/BC",
+        "C": "AB/CD",
+        "D": "D/C"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Setting I2 = 0 in V1 = AV2 + BI2 and I1 = CV2 + DI2 gives Zin = V1/I1 = A/C.",
+        "B": "Dimensionally wrong.",
+        "C": "Dimensionally wrong.",
+        "D": "D/C is the open-circuit output impedance from port 2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q32",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Two-port networks connected in cascade are combined into a single network by multiplying their individual:",
+      "options": {
+        "A": "z-parameter matrices",
+        "B": "h-parameter matrices",
+        "C": "y-parameter matrices",
+        "D": "ABCD-parameter matrices"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "z adds in series.",
+        "B": "h adds in series-parallel.",
+        "C": "y adds in parallel.",
+        "D": "ABCD matrices multiply for cascade connections."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q33",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "For a series-parallel RL circuit (R1 in series with L, R2 shunt across port 2; natural frequencies s + 2 = 0 and s + 5 = 0), Z11(s) and Z22(s) have the respective forms:",
+      "options": {
+        "A": "K1(s+5)/(s+2), K2(s+2)/(s+5)",
+        "B": "K1(s+2)/(s+5), K2(s+5)/(s+2)",
+        "C": "K1·s/(s+5), K2(s+2)/(s+5)",
+        "D": "K1(s+2)/(s+5), K2(s+2)/(s+5)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect pole-zero location.",
+        "B": "Swaps forms.",
+        "C": "Z11 = (sL)(R1+R2)/(sL+R1+R2) has a zero at s = 0 (K1·s/(s+5)), while Z22 = R2(R1+sL)/(sL+R1+R2) has a zero at s = -R1/L = -2 (K2(s+2)/(s+5)).",
+        "D": "Z11 has its zero at origin, not -2."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q34",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "For the dependent-source two-port network shown (LMRC AE 2015: 25 Ω series, 100 Ω shunt, dependent current source 2I1), the Y-parameter matrix is:",
+      "options": {
+        "A": "[-0.04, 0.04; -0.04, 0.03]",
+        "B": "[0.04, -0.04; 0.04, -0.03]",
+        "C": "[0.04, -0.03; -0.04, 0.03]",
+        "D": "[-0.04, 0.03; 0.04, 0.03]"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Signs reversed.",
+        "B": "From V1 = 25I1 + V2 → I1 = 0.04 V1 - 0.04 V2. Substituting into KCL I2 = I1 + V2/100 → I2 = 0.04 V1 - 0.03 V2.",
+        "C": "Wrong off-diagonal entries.",
+        "D": "Wrong signs."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q35",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In the standard hybrid (h-parameter) two-port equivalent circuit model, the input and output ports are modeled as:",
+      "options": {
+        "A": "Both voltage sources",
+        "B": "Input current source, output voltage source",
+        "C": "Input voltage source (h12 V2), output current source (h21 I1)",
+        "D": "Both current sources"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Both voltage sources describe the Z-model.",
+        "B": "Input current source & output voltage source describe the g-model.",
+        "C": "V1 = h11 I1 + h12 V2 uses a series voltage source at port 1, and I2 = h21 I1 + h22 V2 uses a shunt current source at port 2.",
+        "D": "Both current sources describe the Y-model."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q36",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "For the bridged-T two-port network shown (UPPCL AE 2019: 4 Ω, 2 Ω, 2 Ω, 2 Ω), solving loop equations gives V1 = 4I1 + 3I2 and V2 = 3I1 + 3.5I2. What is the transfer impedance Z21?",
+      "options": {
+        "A": "1 Ω",
+        "B": "3 Ω",
+        "C": "4 Ω",
+        "D": "2 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 Ω is incorrect.",
+        "B": "Z21 = V2 / I1 | (I2 = 0) = 3 Ω.",
+        "C": "4 Ω is Z11.",
+        "D": "2 Ω is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q37",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In the two-port network shown (JUVNL AE 2017: V1 = (11/4)i1 + (1/4)i2), the impedance parameters Z11 and Z12 are:",
+      "options": {
+        "A": "2.25 Ω and 0.5 Ω",
+        "B": "2.75 Ω and 0.25 Ω",
+        "C": "3 Ω and 0.25 Ω",
+        "D": "3 Ω and 0.5 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Z11 = 11/4 = 2.75 Ω and Z12 = 1/4 = 0.25 Ω.",
+        "C": "Z11 is 2.75 Ω, not 3 Ω.",
+        "D": "Both values incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q38",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In terms of ABCD parameters, a two-port network is symmetrical if and only if:",
+      "options": {
+        "A": "A = B",
+        "B": "B = C",
+        "C": "C = D",
+        "D": "D = A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Symmetry in transmission (ABCD) parameters holds iff A = D."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q39",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When two 2-port networks are connected in PARALLEL, the combined parameters obtained by simply adding the individual matrices are the:",
+      "options": {
+        "A": "Z-parameters",
+        "B": "h-parameters",
+        "C": "Y-parameters",
+        "D": "ABCD-parameters"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Z-parameters add in series.",
+        "B": "h-parameters add in series-parallel.",
+        "C": "In parallel connection, voltages are common and currents add, so [Y] = [Y1] + [Y2].",
+        "D": "ABCD matrices multiply in cascade."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q40",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Asymmetrical two-port networks satisfy:",
+      "options": {
+        "A": "Zsc1 = Zoc1",
+        "B": "Zsc1 = Zsc2",
+        "C": "Zoc1 ≠ Zsc1",
+        "D": "Zsc1 ≠ Zsc2 and Zoc1 ≠ Zoc2"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Does not define asymmetry.",
+        "B": "Symmetrical networks satisfy Zsc1 = Zsc2.",
+        "C": "Incomplete.",
+        "D": "Unlike symmetrical networks (where Zoc1 = Zoc2 and Zsc1 = Zsc2), asymmetrical networks have unequal open- and short-circuit port impedances."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q41",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Compared to its input, the steady-state output of a passive two-port network can NEVER offer:",
+      "options": {
+        "A": "Higher voltage",
+        "B": "Lower impedance",
+        "C": "Greater power",
+        "D": "Better regulation"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Passive transformers can step up voltage.",
+        "B": "Passive transformers can step down impedance.",
+        "C": "Conservation of energy prohibits passive networks from delivering more power than they absorb.",
+        "D": "Possible in select cases."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q42",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For an ideal 1 : n step-up transformer (V1/V2 = 1/n, I1 = -n I2 with I2 entering port 2), the transmission (T/ABCD) matrix under V1 = AV2 + BI2, I1 = CV2 + DI2 is:",
+      "options": {
+        "A": "[n, 0; 0, 1]",
+        "B": "[1/n, 0; 0, n]",
+        "C": "[1/n, 0; 0, -n]",
+        "D": "[1, n; 0, 0]"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Uses the I2-leaving-port-2 convention (I1 = CV2 - DI2).",
+        "C": "Comparing V1 = (1/n)V2 + 0·I2 and I1 = 0·V2 - n·I2 gives T = [1/n, 0; 0, -n].",
+        "D": "Singular/invalid."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"55\" x2=\"125\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"125\" x2=\"125\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M125,55 Q140,65 125,73 Q140,83 125,91 Q140,101 125,109 Q140,119 125,125\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"155\" y1=\"55\" x2=\"155\" y2=\"125\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"165\" y1=\"55\" x2=\"165\" y2=\"125\" stroke=\"#000\" stroke-width=\"1.5\"/><path d=\"M195,55 Q180,65 195,73 Q180,83 195,91 Q180,101 195,109 Q180,119 195,125\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"195\" y1=\"55\" x2=\"270\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"195\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">1 : n Ideal Transformer</text><text x=\"72\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V1, I1→</text><text x=\"246\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V2, ←I2</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V1 = (1/n)V2, I1 = -nI2</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q43",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "A two-port network (UPPCL AE 2015) has a 1 Ω resistor bridged directly across its top input and output terminals (putting Y_bridge = [1, -1; -1, 1] in parallel with the original network). Its resulting Y-matrix is:",
+      "options": {
+        "A": "[5, 2; 1, 2]",
+        "B": "[6, 1; 0, 3]",
+        "C": "[10, 2; 0, 4]",
+        "D": "[5, 1; 0, 2]"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Adding the parallel bridge resistor shifts I1' = I1 + (V1-V2)/1 and I2' = I2 + (V2-V1)/1, yielding Y' = [5, 1; 0, 2] S."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q44",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The condition of symmetry for inverse hybrid (g) parameters is:",
+      "options": {
+        "A": "g11·g21 - g12·g22 = 1",
+        "B": "g12·g21 - g11·g22 = 1",
+        "C": "g11·g22 - g12·g21 = 1",
+        "D": "g12·g22 - g12·g21 = 1"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Wrong index pairing.",
+        "B": "Wrong sign (equals -1).",
+        "C": "Symmetry in both h and g parameters is given by determinant = 1: Δg = g11·g22 - g12·g21 = 1.",
+        "D": "Wrong index pairing."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q45",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "A two-port network satisfies I1 = 2V1 + V2 and I2 = 2V1 + 3V2. Note: matrix inversion gives Z12 = -Y12/ΔY = -1/4 Ω, while Karnataka PSC AE 2017 keyed:",
+      "options": {
+        "A": "-2 Ω",
+        "B": "-1 Ω",
+        "C": "-1/2 Ω",
+        "D": "1/4 Ω (exact magnitude; true signed value is -1/4 Ω)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "ΔY = (2×3) - (1×2) = 4. Exact Z12 = -Y12 / ΔY = -1/4 Ω; Karnataka PSC AE 2017 omitted the negative sign and keyed option D (1/4 Ω)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q46",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port device is defined by i1 = 2V1 + V2 and i2 = V1 + V2. Its impedance parameters (Z11, Z12, Z21, Z22) are:",
+      "options": {
+        "A": "(2, 1, 1, 1)",
+        "B": "(1, -1, -1, 2)",
+        "C": "(1, 1, 1, 2)",
+        "D": "(2, -1, -1, 1)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "These are the Y-parameters.",
+        "B": "Solving for V1, V2 gives V1 = i1 - i2 and V2 = -i1 + 2i2 → (1, -1, -1, 2).",
+        "C": "Misses negative signs.",
+        "D": "Wrong diagonals."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q47",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port network has impedance matrix [Z11, Z12; Z21, Z22]. If a 1 Ω resistor is connected in SERIES with port 1, the modified impedance matrix is:",
+      "options": {
+        "A": "[Z11+1, Z12+1; Z21, Z22+1]",
+        "B": "[Z11+1, Z12; Z21, Z22+1]",
+        "C": "[Z11+1, Z12; Z21, Z22]",
+        "D": "[Z11+1, Z12; Z21+1, Z22]"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Adds 1 Ω to wrong entries.",
+        "B": "Corresponds to adding 1 Ω at BOTH port 1 and port 2.",
+        "C": "Only V1 increases by 1·I1 (V1' = (Z11+1)I1 + Z12 I2), while V2 is unchanged → only Z11 increases by 1 Ω.",
+        "D": "Incorrectly modifies Z21."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q48",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The h-parameters of a bipolar junction transistor (BJT) depend on its:",
+      "options": {
+        "A": "Configuration (CE/CB/CC)",
+        "B": "DC operating point (Q-point)",
+        "C": "Temperature",
+        "D": "All of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "h-parameters differ sharply between CE, CB, and CC.",
+        "B": "hie, hfe, etc. vary strongly with IC and VCE.",
+        "C": "β and VBE shift with temperature.",
+        "D": "All three—configuration, operating point, and temperature—directly affect BJT h-parameters."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q49",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For a symmetric T-network with 4 Ω series arms and a 4 Ω shunt arm (V1 = 8I1 + 4I2, V2 = 4I1 + 8I2), the parameters h12 and h21 are:",
+      "options": {
+        "A": "1 Ω and 2 Ω",
+        "B": "2 Ω and 1",
+        "C": "6 Ω and -1/2",
+        "D": "None of the above (+1/2 and -1/2)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect values and units (h12 and h21 are dimensionless).",
+        "B": "Incorrect values.",
+        "C": "6 Ω is h11 (NOT h12), though UJVNL AE 2016 mistakenly asked for h12 and h21 while keying C.",
+        "D": "Solving yields I2 = -0.5 I1 + 0.125 V2 and V1 = 6 I1 + 0.5 V2, so strictly h12 = +1/2 and h21 = -1/2 (None of the above)."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q50",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "For a T-network (Z1, Z2 series, Z3 shunt, load Z4 across port 2), writing loop equations gives I1/V1 = 1/(Z1+Z3), I1/I2 = Z3/(Z1+Z3) [feedback], I2/I1 = -Z3/(Z2+Z3+Z4), and Vo/I2 = Z4. Which forward gain path represents Vo / I2?",
+      "options": {
+        "A": "-Z3 / (Z2+Z3+Z4)",
+        "B": "Z4",
+        "C": "1 / (Z1+Z3)",
+        "D": "Z3 / (Z1+Z3)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "That is the branch transmittance from I1 to I2.",
+        "B": "By Ohm's law across the output load Z4, Vo = I2·Z4, so the output branch transmittance from I2 to Vo is Z4 (matching Option B of OPSC AEE 2015).",
+        "C": "That is the branch from V1 to I1 (at I2 = 0).",
+        "D": "That is the feedback branch from I2 back to I1."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q51",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In the resistive two-port network shown (UKPSC AE 2012, equivalent series resistance 20 Ω between ports 1 and 2), the admittance parameter Y12 is:",
+      "options": {
+        "A": "-0.2 mho",
+        "B": "0.1 mho",
+        "C": "-0.05 mho",
+        "D": "0.05 mho"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "-0.2 mho corresponds to 5 Ω, not 20 Ω.",
+        "B": "0.1 mho has the wrong sign and value.",
+        "C": "For a reciprocal passive network with effective transfer resistance 20 Ω, Y12 = -1/20 = -0.05 mho (S).",
+        "D": "Missing negative sign."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q52",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For the two-port network shown (DMRC AM 2018: after Δ→Y conversion, V1 = 2I1 + 0.5V2 and I2 = -0.5I1 + 0.5V2), the hybrid parameters h11 and h21 are:",
+      "options": {
+        "A": "0.5 S and -0.5",
+        "B": "2 Ω and 0.5",
+        "C": "0.5 and 0.5 S",
+        "D": "2 Ω and -0.5"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.5 S is 1/h11.",
+        "B": "h21 is negative (-0.5), not +0.5.",
+        "C": "Wrong values and units.",
+        "D": "Comparing with V1 = h11 I1 + h12 V2 and I2 = h21 I1 + h22 V2 gives h11 = 2 Ω and h21 = -0.5."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q53",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Hard",
+      "question": "In a linear two-port network: 10 V at port 1 gives 4 A at shorted port 2; 5 V at port 1 gives 1.25 A through a 1 Ω load at port 2. When 3 V is applied at port 1, what current flows through a 2 Ω load at port 2?",
+      "options": {
+        "A": "0.34 A",
+        "B": "0.44 A",
+        "C": "0.54 A",
+        "D": "0.64 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Using V1 = AV2 + BI2 (I2 leaving): (1) 10 = 4B → B = 2.5 Ω. (2) 5 = 1.25A + 2.5(1.25) → A = 1.5. (3) 3 = 1.5(2I2) + 2.5I2 = 5.5I2 → I2 = 3/5.5 = 0.545 A ≈ 0.54 A.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q54",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When two 2-port networks are connected in parallel, it is most convenient to use:",
+      "options": {
+        "A": "Open-circuit impedance parameters (Z)",
+        "B": "Short-circuit admittance parameters (Y)",
+        "C": "Transmission parameters (ABCD)",
+        "D": "Inverse hybrid parameters (g)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Z is for series connection.",
+        "B": "In parallel, Y-matrices simply add: [Y] = [Y1] + [Y2].",
+        "C": "ABCD is for cascade connection.",
+        "D": "g is for parallel-series connection."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q55",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In a two-port network, open-circuit impedance (Z) parameters express:",
+      "options": {
+        "A": "V1, V2 in terms of I1, I2",
+        "B": "I1, I2 in terms of V1, V2",
+        "C": "V1, I1 in terms of V2, I2",
+        "D": "V1, I2 in terms of V2, I1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "V1 = Z11 I1 + Z12 I2 and V2 = Z21 I1 + Z22 I2.",
+        "B": "That defines Y-parameters.",
+        "C": "That defines ABCD-parameters.",
+        "D": "That defines h-parameters."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q56",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For the symmetric bridged/delta two-port network shown (APPSC AEE 2019: converting Δ→Y yields T-network with 0.5 Ω, 0.5 Ω series + 2 Ω input and 0.25 Ω shunt), Z11 and Z12 are:",
+      "options": {
+        "A": "Z11 = 2.75 Ω and Z12 = 0.25 Ω (printed 2.7 Ω)",
+        "B": "Z11 = 3 Ω and Z12 = 0.5 Ω",
+        "C": "Z11 = 3 Ω and Z12 = 0.25 Ω",
+        "D": "Z11 = 2.25 Ω and Z12 = 0.5 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z11 = 2 + 0.5 + 0.25 = 2.75 Ω (printed 2.7 Ω in exam option) and Z12 = Z21 = 0.25 Ω.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q57",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The two-port hybrid parameter h21 is called:",
+      "options": {
+        "A": "Open-circuit output admittance",
+        "B": "Short-circuit input impedance",
+        "C": "Open-circuit reverse voltage gain",
+        "D": "Short-circuit forward current gain"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "That is h22.",
+        "B": "That is h11.",
+        "C": "That is h12.",
+        "D": "h21 = I2 / I1 | (V2 = 0) is the short-circuit forward current gain (analogous to β / hfe in CE BJTs)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q58",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Hybrid (h) parameters express:",
+      "options": {
+        "A": "V1 and V2 in terms of I1 and I2",
+        "B": "I1 and I2 in terms of V1 and V2",
+        "C": "I1 and V2 in terms of V1 and I2",
+        "D": "V1 and I2 in terms of I1 and V2"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Z-parameters.",
+        "B": "Y-parameters.",
+        "C": "Inverse hybrid (g) parameters.",
+        "D": "Hybrid equations express V1 and I2 in terms of I1 and V2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q59",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For a reciprocal two-port network, the open-circuit output voltage V2 divided by the input current I1 (with I2 = 0) equals:",
+      "options": {
+        "A": "1 / h12",
+        "B": "Z12",
+        "C": "1 / y12",
+        "D": "h12"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "By definition V2/I1|(I2=0) = Z21, and by reciprocity Z21 = Z12.",
+        "C": "1/y12 ≠ Z12 in general.",
+        "D": "h12 is dimensionless voltage ratio."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q60",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The Z-parameters of a single shunt resistor R connected across port 1 and port 2 are:",
+      "options": {
+        "A": "Z11=2R, Z22=2R, Z12=R, Z21=R",
+        "B": "Z11=R, Z22=R, Z12=2R, Z21=2R",
+        "C": "Z11=2R, Z22=2R, Z12=2R, Z21=2R",
+        "D": "Z11=R, Z22=R, Z12=R, Z21=R"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "V1 = V2 = (I1 + I2)R = R·I1 + R·I2, so all four Z-parameters equal R."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"152\" y=\"75\" width=\"16\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"176\" y=\"96\" font-size=\"12\" fill=\"#000\">R</text><text x=\"34\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V1</text><text x=\"286\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V2</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Shunt R: Z11 = Z12 = Z21 = Z22 = R</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q61",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "A two-port network has transmission parameters [A, B; C, D]. Its open-circuit input impedance at port 1 (I2 = 0) is:",
+      "options": {
+        "A": "AD/BC",
+        "B": "D/C",
+        "C": "AB/DC",
+        "D": "A/C"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Dimensionally wrong.",
+        "B": "D/C is at port 2, not port 1.",
+        "C": "Dimensionally wrong.",
+        "D": "Setting I2 = 0 gives Zin = V1/I1 = (AV2)/(CV2) = A/C."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q62",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Find the Z-parameter matrix of the T-network shown (24 Ω input series, 8 Ω output series, 8 Ω shunt):",
+      "options": {
+        "A": "[32, 8; 8, 16]",
+        "B": "[-32, 8; -8, 16]",
+        "C": "[16, 8; 8, 16]",
+        "D": "[32, 8; 8, 32]"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z11 = 24 + 8 = 32 Ω, Z12 = Z21 = 8 Ω, Z22 = 8 + 8 = 16 Ω.",
+        "B": "Passive resistances yield positive Z-parameters.",
+        "C": "Z11 is 32 Ω, not 16 Ω.",
+        "D": "Z22 is 16 Ω, not 32 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"95\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">24 Ω</text><rect x=\"205\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"225\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">8 Ω</text><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"96\" font-size=\"11\" fill=\"#000\">8 Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z = [32, 8 ; 8, 16] Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q63",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "For the transfer function of a stable physical passive two-port network, which property ALWAYS holds?",
+      "options": {
+        "A": "All zeros must lie only in the left half of the s-plane",
+        "B": "All poles may lie anywhere in the s-plane",
+        "C": "Any poles lying on the imaginary (jω) axis must be simple",
+        "D": "All of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Non-minimum-phase passive transfer functions (like lattice/all-pass networks) can have zeros in the RHP.",
+        "B": "Unstable right-half-plane poles are forbidden in passive networks.",
+        "C": "True: Stability/passivity requires all jω-axis poles to be simple (order 1). Note: ISRO 2017 erroneously keyed D.",
+        "D": "Statements A and B are false for general passive transfer functions."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q64",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "A series impedance Z1 cascaded with a shunt impedance Z2 has equivalent ABCD parameter C = 0.1∠90° S. What is the value of Z2?",
+      "options": {
+        "A": "500∠-60° Ω",
+        "B": "j0.10 Ω",
+        "C": "-j10 Ω",
+        "D": "50∠-60° Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "0.1∠90° is 1/Z2 (admittance), not Z2.",
+        "C": "Multiplying [1, Z1; 0, 1] × [1, 0; 1/Z2, 1] gives C = 1/Z2. Thus Z2 = 1 / (0.1∠90°) = 10∠-90° = -j10 Ω.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q65",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The Y-parameter matrix of a single 5 Ω series resistor connected between port 1 and port 2 is:",
+      "options": {
+        "A": "[-1/5, 1/5; 1/5, -1/5] S",
+        "B": "[1/5, -1/5; -1/5, 1/5] S",
+        "C": "[-5, 5; 5, -5] S",
+        "D": "[5, -5; -5, 5] S"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Diagonal terms must be positive.",
+        "B": "I1 = (V1 - V2)/5 and I2 = (-V1 + V2)/5 → Y = [1/5, -1/5; -1/5, 1/5] S.",
+        "C": "Confuses Z with Y and wrong signs.",
+        "D": "Confuses impedance (5 Ω) with admittance (1/5 S)."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"50\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"135\" y=\"52\" width=\"50\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">5 Ω</text><text x=\"34\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V1</text><text x=\"286\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V2</text><text x=\"160\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Y = [1/5, -1/5 ; -1/5, 1/5] S</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q66",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "In a standard two-port network (port 1 terminals a, b; port 2 terminals c, d), the port condition requires:",
+      "options": {
+        "A": "ib = ic",
+        "B": "ia = id",
+        "C": "ic = id (and ia = ib)",
+        "D": "None of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Port 1 and port 2 currents need not be equal.",
+        "B": "Cross-port currents are not constrained.",
+        "C": "By the port condition, current entering one terminal of a port equals current leaving the other terminal of the same port: ia = ib AND ic = id (ESE 2017 gave credit to both C and D).",
+        "D": "Both C and D are true."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q67",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For a two-port reciprocal network, A = 4, B = 7 Ω, and C = 5 S. What is the value of D?",
+      "options": {
+        "A": "9.5",
+        "B": "9.0",
+        "C": "8.5",
+        "D": "8.0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "9.5 gives AD - BC = 3 ≠ 1.",
+        "B": "For reciprocity, AD - BC = 1 → 4D - (7)(5) = 1 → 4D = 36 → D = 9.0.",
+        "C": "8.5 gives AD - BC = -1.",
+        "D": "8.0 gives AD - BC = -3."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q68",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "Which of the following represents reciprocity in terms of z-parameters?\n1. z11 = z12   2. z12 = z22   3. z12 = z21",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "3 only",
+        "D": "1, 2 and 3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Reciprocity requires equality of forward and reverse transfer impedances: z12 = z21.",
+        "D": "Only 3 is correct."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q69",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Moderate",
+      "question": "In terms of ABCD-parameters of a reciprocal two-port network, the arms ZA, ZB, and shunt ZC of the equivalent T-network are respectively:",
+      "options": {
+        "A": "(A-1)/C, (D-1)/C, and 1/C",
+        "B": "A/C, (D-1)/C, and 1/C",
+        "C": "(A-1)/C, D/C, and 1/C",
+        "D": "A/C, D/C, and BC/C"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Since Z11 = A/C, Z22 = D/C, Z12 = Z21 = 1/C (for AD - BC = 1): ZA = Z11 - Z12 = (A-1)/C, ZB = Z22 - Z12 = (D-1)/C, ZC = 1/C.",
+        "B": "Omits subtracting 1/C from ZA.",
+        "C": "Omits subtracting 1/C from ZB.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q70",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The Z-parameters (Z11, Z12, Z21, Z22) for the T-network shown (8 Ω input, 2 Ω output, 4 Ω shunt) are respectively:",
+      "options": {
+        "A": "12 Ω, 4 Ω, 4 Ω, 6 Ω",
+        "B": "8 Ω, 6 Ω, 4 Ω, 4 Ω",
+        "C": "12 Ω, 6 Ω, 6 Ω, 4 Ω",
+        "D": "8 Ω, 4 Ω, 6 Ω, 6 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z11 = 8 + 4 = 12 Ω, Z12 = Z21 = 4 Ω, Z22 = 2 + 4 = 6 Ω.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"95\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">8 Ω</text><rect x=\"205\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"225\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">2 Ω</text><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"96\" font-size=\"11\" fill=\"#000\">4 Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z11=12Ω, Z12=Z21=4Ω, Z22=6Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q71",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "When a number of two-port networks are cascaded, then:",
+      "options": {
+        "A": "z-parameters are added",
+        "B": "y-parameters are added",
+        "C": "h-parameters are multiplied",
+        "D": "ABCD-parameters are multiplied"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "z adds in series.",
+        "B": "y adds in parallel.",
+        "C": "h adds in series-parallel.",
+        "D": "ABCD (transmission) parameter matrices multiply directly when cascaded."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q72",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The defining equations for V1 and V2 of a two-port network in terms of its Z-parameters are:",
+      "options": {
+        "A": "Z12 I1 + Z12 I2 and Z21 I1 + Z21 I2",
+        "B": "Z11 I1 + Z12 I2 and Z21 I1 + Z22 I2",
+        "C": "Z21 I1 + Z21 I2 and Z12 I1 + Z12 I2",
+        "D": "Z12 I1 + Z12 I2 and Z21 I1 + Z22 I2"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect indices.",
+        "B": "Standard Z-parameter equations are V1 = Z11 I1 + Z12 I2 and V2 = Z21 I1 + Z22 I2.",
+        "C": "Incorrect indices.",
+        "D": "Incorrect indices."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q73",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "For the T-network shown (2 Ω input, 3 Ω output, 6 Ω shunt), the hybrid parameter h21 is:",
+      "options": {
+        "A": "-2/3",
+        "B": "2/3",
+        "C": "-1/9",
+        "D": "1/9"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At V2 = 0 (port 2 shorted), current I1 entering splits between 6 Ω and 3 Ω. With I2 entering port 2: I2 = -I1 × 6/(6 + 3) = -(2/3)I1 ⇒ h21 = -2/3.",
+        "B": "Misses the minus sign (current exits port 2 when V2 = 0).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"75\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"95\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">2 Ω</text><rect x=\"205\" y=\"48\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"225\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">3 Ω</text><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"153\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"96\" font-size=\"11\" fill=\"#000\">6 Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">At V2=0: h21 = I2/I1 = -6/(6+3) = -2/3</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TP_Q74",
+      "subject": "Network Theory",
+      "chapter": "Two Port & Network Function",
+      "difficulty": "Easy",
+      "question": "The condition AD - BC = 1 for a two-port network implies that the network is:",
+      "options": {
+        "A": "Reciprocal network",
+        "B": "Lumped element network only",
+        "C": "Lossless network",
+        "D": "Unilateral network"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "AD - BC = 1 is the universal reciprocity criterion in transmission (ABCD) parameters.",
+        "B": "A lumped network with dependent sources can be non-reciprocal.",
+        "C": "Does not guarantee zero loss.",
+        "D": "Unilateral networks are non-reciprocal."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q1",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Moderate",
+      "question": "Two coils of negligible resistance with self-inductances 0.2 H and 0.1 H are connected in parallel. If their mutual inductance is 0.1 H, the two possible effective inductances are:",
+      "options": {
+        "A": "0.02 H and 0.1 H",
+        "B": "0.5 H and 0.1 H",
+        "C": "0.02 H and 0.5 H",
+        "D": "0.1 H and 0.5 H"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Leq = (L1·L2 - M²) / (L1 + L2 ± 2M). Numerator = 0.02 - 0.01 = 0.01. Opposing (+2M): 0.01 / 0.5 = 0.02 H. Aiding (-2M): 0.01 / 0.1 = 0.1 H.",
+        "B": "0.5 H is the denominator, not Leq.",
+        "C": "0.5 H is incorrect.",
+        "D": "0.5 H is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q2",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The reluctance of a magnetic flux path is 2000 AT/Wb. If the length is reduced by 50% and cross-sectional area is increased by 50%, its new reluctance becomes ______ the original:",
+      "options": {
+        "A": "Three times",
+        "B": "One-third of",
+        "C": "Twice",
+        "D": "Half"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Inverts the ratio.",
+        "B": "Reluctance S = l / (μA). With l' = 0.5l and A' = 1.5A, S'/S = 0.5 / 1.5 = 1/3.",
+        "C": "Incorrect.",
+        "D": "Ignores the 50% area increase."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q3",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two identical coils of 1000 turns each lie so that 60% of the flux produced by coil 1 links coil 2. A current of 5 A in coil 1 produces 0.05 mWb. Find the mutual inductance M:",
+      "options": {
+        "A": "6 mH",
+        "B": "6 H",
+        "C": "60 mH",
+        "D": "60 H"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Linked flux Φ2 = 0.6 × 0.05 mWb = 0.03 mWb. Mutual inductance M = N2·Φ2 / I1 = (1000 × 0.03×10⁻³) / 5 = 6 mH.",
+        "B": "Off by 1000.",
+        "C": "Off by 10.",
+        "D": "Off by 10000."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q4",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "With reference to the dot convention in coupled magnetic circuits:\n1. Current entering the dotted terminal of coil 1 induces a positive mutual voltage at the dotted terminal of coil 2.\n2. Current entering dotted terminal of coil 1 induces negative mutual voltage at dotted terminal of coil 2.\n3. Current leaving dotted terminal of coil 1 induces positive mutual voltage at dotted terminal of coil 2.\n4. Current leaving dotted terminal of coil 1 induces negative mutual voltage at dotted terminal of coil 2.",
+      "options": {
+        "A": "1 and 3 are correct",
+        "B": "1 and 4 are correct",
+        "C": "2 and 3 are correct",
+        "D": "2 and 4 are correct"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "3 contradicts 1.",
+        "B": "By the standard dot convention: entering dot → + at other dot (1); leaving dot → - at other dot (4).",
+        "C": "Both 2 and 3 are inverted.",
+        "D": "2 is false."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q5",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Moderate",
+      "question": "The effective inductance across terminals A–B of an infinite inductive ladder (each section: series L and shunt L) is:",
+      "options": {
+        "A": "(1 + √3) L",
+        "B": "(1 + √5) L / 2",
+        "C": "(1 + √5) L",
+        "D": "(1 + √7) L"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Applies when each section has 2L series + L shunt.",
+        "B": "By self-similarity: Leq = L + (L || Leq) = L + L·Leq/(L + Leq) → Leq² - L·Leq - L² = 0 → Leq = [(1 + √5)/2] L (golden ratio × L).",
+        "C": "Forgets dividing by 2.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"30\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M55,50 Q63,36 71,50 Q79,36 87,50 Q95,36 103,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"79\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">L</text><line x1=\"125\" y1=\"50\" x2=\"125\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M125,68 Q138,76 125,84 Q138,92 125,100 Q138,108 125,116\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"142\" y=\"95\" font-size=\"11\" fill=\"#000\">L</text><path d=\"M165,50 Q173,36 181,50 Q189,36 197,50 Q205,36 213,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"189\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">L</text><line x1=\"230\" y1=\"50\" x2=\"230\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"275\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\">... ∞</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Leq = L + (L || Leq) ⇒ Leq = (1 + √5)L / 2</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q6",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two coils of inductance 4 H and 6 H are connected in series opposition with mutual inductance M = 3 H. The equivalent inductance is:",
+      "options": {
+        "A": "2 H",
+        "B": "1 H",
+        "C": "4 H",
+        "D": "16 H"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 H is incorrect.",
+        "B": "1 H is incorrect.",
+        "C": "Series opposition: Leq = L1 + L2 - 2M = 4 + 6 - 2(3) = 4 H.",
+        "D": "16 H is series aiding (+2M)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q7",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "What is the magnetic field intensity H inside a toroid having N turns, mean length l, carrying current I?",
+      "options": {
+        "A": "H = N·I·l",
+        "B": "H = N / (I·l)",
+        "C": "H = N·I² / l",
+        "D": "H = N·I / l"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Multiplies by l instead of dividing.",
+        "B": "Dimensionally wrong.",
+        "C": "Current is not squared.",
+        "D": "By Ampere's circuital law, H·l = N·I ⇒ H = N·I / l (AT/m)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q8",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two coupled inductors L1 = 0.2 H and L2 = 0.8 H have a coefficient of coupling k = 0.7. The mutual inductance M is:",
+      "options": {
+        "A": "0.2 H",
+        "B": "0.28 H",
+        "C": "0.112 H",
+        "D": "1 H"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.2 H is incorrect.",
+        "B": "M = k√(L1·L2) = 0.7√(0.2 × 0.8) = 0.7 × √0.16 = 0.7 × 0.4 = 0.28 H.",
+        "C": "0.112 H forgets the square root.",
+        "D": "1 H is L1 + L2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q9",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Moderate",
+      "question": "In a series RLC circuit containing two coupled coils L1 = L2 = 2 H (M = 1 H, connected in subtractive/opposing polarity) and C = 2 F, the resonant frequency in Hz is:",
+      "options": {
+        "A": "1 / (4π) Hz",
+        "B": "1 / (4√3 π) Hz",
+        "C": "1 / (2√10 π) Hz",
+        "D": "1 / (4√2 π) Hz"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Leq = L1 + L2 - 2M = 2 + 2 - 2(1) = 2 H. f0 = 1 / [2π√(Leq·C)] = 1 / [2π√(2×2)] = 1 / (4π) Hz.",
+        "B": "Incorrect Leq.",
+        "C": "Uses aiding Leq = 6 H wrongly.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q10",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two coupled coils L1 = 6 H and L2 = 8 H are connected in series opposition and have a total equivalent inductance of 6 H. The mutual inductance M is:",
+      "options": {
+        "A": "8 H",
+        "B": "3 H",
+        "C": "6 H",
+        "D": "4 H"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "8 H exceeds √(6×8).",
+        "B": "3 H gives Leq = 8 H.",
+        "C": "6 H gives Leq = 2 H.",
+        "D": "6 + 8 - 2M = 6 → 2M = 8 → M = 4 H."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q11",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The combined inductance of two coils connected in series is 0.6 H or 0.1 H, depending on relative current directions. The mutual inductance M is:",
+      "options": {
+        "A": "0.25 H",
+        "B": "0.3 H",
+        "C": "0.05 H",
+        "D": "0.125 H"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.25 H (= 2M) forgets to divide by 4.",
+        "B": "0.3 H is incorrect.",
+        "C": "0.05 H is incorrect.",
+        "D": "M = (L_aid - L_opp) / 4 = (0.6 - 0.1) / 4 = 0.5 / 4 = 0.125 H."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q12",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "For two magnetically coupled inductors L1 and L2, the mutual inductance M always satisfies:",
+      "options": {
+        "A": "M = L1² + L2²",
+        "B": "M > (L1 + L2)/2",
+        "C": "M > √(L1·L2)",
+        "D": "M ≤ √(L1·L2)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Violates k ≤ 1.",
+        "C": "Violates k ≤ 1.",
+        "D": "Since M = k√(L1·L2) and coupling coefficient 0 ≤ k ≤ 1, M ≤ √(L1·L2) always."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q13",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two coils in series opposition (differential connection) have L1 = 2 mH, L2 = 4 mH, and M = 0.15 mH. The equivalent inductance is:",
+      "options": {
+        "A": "5.7 mH",
+        "B": "5.85 mH",
+        "C": "6 mH",
+        "D": "6.15 mH"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Leq = 2 + 4 - 2(0.15) = 6 - 0.30 = 5.7 mH.",
+        "B": "5.85 mH subtracts only M instead of 2M.",
+        "C": "6 mH ignores mutual coupling.",
+        "D": "6.15 mH adds M instead of subtracting 2M."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q14",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "A phase-lag compensator network can be considered as a:",
+      "options": {
+        "A": "Low-pass filter",
+        "B": "High-pass filter",
+        "C": "Band-pass filter",
+        "D": "Band-stop filter"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A lag compensator attenuates high frequencies and passes low frequencies, acting as a low-pass filter (whereas a lead compensator acts as a high-pass filter).",
+        "B": "Lead compensator acts as a high-pass filter.",
+        "C": "Not band-pass.",
+        "D": "Not band-stop."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q15",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The magnetic field intensity H at a radial distance r from a long straight conductor carrying current I is:",
+      "options": {
+        "A": "I / (4πr)",
+        "B": "I / (2πr)",
+        "C": "I / (4r)",
+        "D": "I / (2r)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect factor 4π.",
+        "B": "By Ampere's law, H·(2πr) = I ⇒ H = I / (2πr) A/m.",
+        "C": "Incorrect.",
+        "D": "I/(2r) is the field at the center of a circular loop, not a straight wire."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q16",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The total energy stored in two mutually coupled coils carrying currents I1 and I2 is:",
+      "options": {
+        "A": "½ L2 I1² + ½ L1 I2² + M I1 I2",
+        "B": "½ L1 I1² + ½ L2 I2² + M I1 I2",
+        "C": "½ L1 I1² + ½ L2 I2² - M I1 I2",
+        "D": "½ L1 I1² + ½ L2 I2² ± M I1 I2"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Swaps L1 and L2.",
+        "B": "Only covers aiding fluxes.",
+        "C": "Only covers opposing fluxes.",
+        "D": "Depending on whether the mutual fluxes aid (+) or oppose (-), stored energy is U = ½ L1 I1² + ½ L2 I2² ± M I1 I2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q17",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Which of the following improves the mutual coupling (increases k) between primary and secondary coils?",
+      "options": {
+        "A": "Transformer oil of high breakdown voltage",
+        "B": "High-reluctance magnetic core",
+        "C": "Winding material of high resistivity",
+        "D": "Low-reluctance magnetic core"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Oil provides electrical insulation and cooling, not magnetic flux coupling.",
+        "B": "High reluctance increases leakage flux and lowers k.",
+        "C": "High resistivity increases copper losses.",
+        "D": "A low-reluctance ferromagnetic core concentrates nearly all magnetic flux inside the core linking both windings, raising k close to 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q18",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The current in a coil changes from 5 A to 1 A in 0.4 s, inducing a voltage of 40 V. The self-inductance of the coil is:",
+      "options": {
+        "A": "1 H",
+        "B": "2 H",
+        "C": "4 H",
+        "D": "10 H"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1 H is incorrect.",
+        "B": "2 H is half L.",
+        "C": "Using |e| = L |ΔI/Δt|: 40 = L × (4 / 0.4) = 10L ⇒ L = 4 H.",
+        "D": "10 H is di/dt, not L."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q19",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Moderate",
+      "question": "For two mutually coupled inductors L1 and L2 connected in parallel with OPPOSING dot polarities (as shown), the equivalent inductance between terminals P and Q is:",
+      "options": {
+        "A": "(L1 + L2 + 2M)/(L1 L2 - M²)",
+        "B": "(L1 + L2 - 2M)/(L1 L2 - M²)",
+        "C": "(L1 L2 - M²)/(L1 + L2 + 2M)",
+        "D": "(L1 L2 - M²)/(L1 + L2 - 2M)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Dimensionally inverted (units of H⁻¹).",
+        "B": "Dimensionally inverted.",
+        "C": "For parallel opposing coupled coils, Leq = (L1·L2 - M²) / (L1 + L2 + 2M).",
+        "D": "That is for parallel AIDING coupled coils."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"45\" x2=\"275\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"130\" x2=\"275\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"115\" y1=\"45\" x2=\"115\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M115,65 Q128,72 115,80 Q128,88 115,96 Q128,104 115,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M205,65 Q218,72 205,80 Q218,88 205,96 Q218,104 205,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"65\" r=\"3.5\" fill=\"#000\"/><circle cx=\"194\" cy=\"112\" r=\"3.5\" fill=\"#000\"/><text x=\"95\" y=\"92\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">L1</text><text x=\"225\" y=\"92\" font-size=\"11\" fill=\"#000\">L2</text><text x=\"160\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Parallel Opposing Dots (M)</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Leq = (L1L2 - M²) / (L1 + L2 + 2M)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q20",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "If two coils of self-inductances L1 and L2 and mutual inductance M are connected in series opposition, the total inductance is:",
+      "options": {
+        "A": "L1 + L2 + 2M",
+        "B": "L1 + L2 - 2M",
+        "C": "L1 - L2 - 2M",
+        "D": "L1 - L2 + 2M"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Series aiding.",
+        "B": "Series opposition cancels mutual flux linkage: Leq = L1 + L2 - 2M.",
+        "C": "Cannot subtract L2.",
+        "D": "Cannot subtract L2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q21",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "The mutual inductance M between two coils L1 and L2 always satisfies:",
+      "options": {
+        "A": "M = L1 L2",
+        "B": "M < L1 L2",
+        "C": "M = √(L1 L2) always",
+        "D": "M ≤ √(L1 L2)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Dimensionally wrong.",
+        "B": "Dimensionally wrong.",
+        "C": "Equality holds only for perfect coupling (k = 1).",
+        "D": "Since 0 ≤ k ≤ 1, M = k√(L1·L2) ≤ √(L1·L2)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q22",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Two inductors of 5 H and 4 H have a mutual inductance of 2.5 H. The coefficient of coupling k is:",
+      "options": {
+        "A": "1.78",
+        "B": "0.125",
+        "C": "0.56",
+        "D": "4.47"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "k cannot exceed 1.",
+        "B": "2.5 / 20 forgets the square root.",
+        "C": "k = M / √(L1·L2) = 2.5 / √(5 × 4) = 2.5 / 4.472 = 0.559 ≈ 0.56.",
+        "D": "4.47 is √(L1·L2), not k."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q23",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Hard",
+      "question": "Three coupled coils in series have L1 = 5 H, L2 = 10 H, L3 = 15 H, with M12 = 2 H (aiding), M13 = 1 H (opposing), and M23 = 3 H (opposing). The total inductance is:",
+      "options": {
+        "A": "42 H",
+        "B": "26 H",
+        "C": "36 H",
+        "D": "18 H"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "42 H adds all mutual terms positively (30 + 12).",
+        "B": "Leq = L1 + L2 + L3 + 2M12 - 2M13 - 2M23 = (5 + 10 + 15) + 4 - 2 - 6 = 26 H.",
+        "C": "36 H misses subtracting 2M13 and 2M23.",
+        "D": "18 H subtracts all mutual terms."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q24",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Moderate",
+      "question": "In the series RLC circuit with coupled coils shown (R = 10 Ω, L1 = L2 = 20 mH, M = 5 mH aiding, C = 0.05 μF), the resonant frequency is:",
+      "options": {
+        "A": "4.18 kHz",
+        "B": "2.88 kHz",
+        "C": "5.18 kHz",
+        "D": "3.18 kHz"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Leq = 20 + 20 + 2(5) = 50 mH. f0 = 1 / [2π√(50×10⁻³ × 0.05×10⁻⁶)] = 1 / (2π × 5×10⁻⁵) = 3.18 kHz."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"45\" width=\"240\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"65\" y=\"38\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"81\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R=10Ω</text><path d=\"M120,45 Q128,31 136,45 Q144,31 152,45\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M170,45 Q178,31 186,45 Q194,31 202,45\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"34\" r=\"3\" fill=\"#000\"/><circle cx=\"172\" cy=\"34\" r=\"3\" fill=\"#000\"/><text x=\"160\" y=\"24\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">L1=L2=20mH, M=5mH (+)</text><line x1=\"274\" y1=\"84\" x2=\"286\" y2=\"84\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"274\" y1=\"94\" x2=\"286\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"266\" y=\"93\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">0.05µF</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Leq = 50mH ⇒ f0 = 1/(2π√(Leq·C)) = 3.18 kHz</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q25",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "Consider these statements:\n1. Mutual inductance describes voltage induced in one coil due to changing current in another coil.\n2. Dot convention assigns the polarity sign to mutual voltage.\n3. Coupling coefficient is k = M / (L1 + L2).\nWhich are correct?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1 and 3 only",
+        "C": "1 and 2 only",
+        "D": "2 and 3 only"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Statement 3 is false.",
+        "B": "Statement 3 is false (denominator is √(L1·L2), not L1 + L2).",
+        "C": "Statements 1 and 2 are true; statement 3 is false because k = M / √(L1·L2).",
+        "D": "Statement 3 is false."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q26",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "A varying magnetic flux linking a single-turn coil is Φ = X·t². If at t = 3 s the induced emf is +9 V, then the value of X is:",
+      "options": {
+        "A": "-0.66 Wb·s⁻²",
+        "B": "1.5 Wb·s⁻²",
+        "C": "0.66 Wb·s⁻²",
+        "D": "-1.5 Wb·s⁻²"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Misses the minus sign from Lenz's law.",
+        "C": "Incorrect.",
+        "D": "e = -dΦ/dt = -2Xt. At t = 3 s: 9 = -2X(3) = -6X ⇒ X = -1.5 Wb·s⁻²."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_MC_Q27",
+      "subject": "Network Theory",
+      "chapter": "Magnetic Coupled Circuit, Duality",
+      "difficulty": "Easy",
+      "question": "A solenoid has 4000 turns and an inductance of 0.126 H. The energy stored in its magnetic field when carrying 2 A is:",
+      "options": {
+        "A": "0.252 J",
+        "B": "8000 J",
+        "C": "0.504 J",
+        "D": "1008 J"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "E = ½ L I² = ½ × 0.126 × 2² = 2 × 0.126 = 0.252 J.",
+        "B": "N·I = 8000 AT is MMF, not energy.",
+        "C": "Forgets the 1/2 factor.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q1",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The number of closed paths (loops) in a tree of a connected graph is:",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "0",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "A tree cannot contain 3 loops.",
+        "B": "A tree cannot contain 2 loops.",
+        "C": "By definition, a tree connects all nodes of a graph WITHOUT forming any closed loop, so the number of closed paths is strictly 0.",
+        "D": "Adding even 1 loop creates a link/chord."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q2",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Moderate",
+      "question": "For a connected graph with fundamental loop (tie-set) matrix Bf = [Bl | Bt] corresponding to links and twigs:\n1. Bl is always an identity matrix.\n2. Bt is an identity matrix.\n3. Rank of Bf is b - (n - 1).\nWhich statements are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Statement 2 is false (Bt is generally not an identity matrix).",
+        "B": "Statement 2 is false.",
+        "C": "Each fundamental loop contains exactly one link (so Bl = I_l), and rank(Bf) = l = b - n + 1 = b - (n - 1). Thus 1 and 3 are correct.",
+        "D": "Statement 2 is false."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q3",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "In a connected network with n nodes and e elements (branches), the number of independent mesh/loop equations required is:",
+      "options": {
+        "A": "e - n + 1",
+        "B": "e + n + 1",
+        "C": "e + n - 1",
+        "D": "e - n - 1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Independent KVL (loop) equations = number of links l = e - (n - 1) = e - n + 1.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q4",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A connected network has 6 elements (branches) and 3 nodes. The numbers of tree branches (twigs) and co-tree branches (links) are respectively:",
+      "options": {
+        "A": "2 and 4",
+        "B": "4 and 2",
+        "C": "3 and 6",
+        "D": "6 and 3"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Twigs = n - 1 = 3 - 1 = 2; Links (co-tree branches) = b - (n - 1) = 6 - 2 = 4.",
+        "B": "Reverses twigs and links.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q5",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "If a connected network has B branches, N nodes, and L independent loops, the number of independent nodal (KCL) equations is:",
+      "options": {
+        "A": "N + L - 1",
+        "B": "B - 1",
+        "C": "B - N",
+        "D": "N - 1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Selecting one node as reference leaves exactly N - 1 independent nodal (KCL) equations."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q6",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The number of basic (fundamental) cut-sets associated with a tree of a connected network having n nodes and e elements is:",
+      "options": {
+        "A": "n",
+        "B": "e - n + 1",
+        "C": "n - 1",
+        "D": "e + n - 1"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "One node is reference.",
+        "B": "e - n + 1 is the number of fundamental TIE-SETS (loops/links), NOT cut-sets (note: UPPSC 2008 / YCT miskeyed B).",
+        "C": "Each fundamental cut-set contains exactly one twig; since a tree has n - 1 twigs, there are exactly n - 1 fundamental cut-sets.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q7",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "If there exists at least one path between every pair of vertices (nodes) in a graph, the graph is known as a:",
+      "options": {
+        "A": "Complete path",
+        "B": "Disconnected graph",
+        "C": "Connected graph",
+        "D": "Euler path"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Not standard graph terminology.",
+        "B": "A disconnected graph has isolated components with no path between them.",
+        "C": "A graph is connected iff every pair of nodes is linked by at least one path.",
+        "D": "An Euler path traverses every edge exactly once."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q8",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "For a connected network of 10 branches and 4 nodes, what is the number of independent loops (printed 'independent nodes' typo in UPPCL AE 2016)?",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "5",
+        "D": "4"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Number of independent loops (links) l = b - n + 1 = 10 - 4 + 1 = 7. (Note: true independent nodes = n - 1 = 3, which is not listed.)",
+        "B": "6 is incorrect.",
+        "C": "5 is incorrect.",
+        "D": "4 is the total number of nodes."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q9",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "For a COMPLETE graph with n = 4 nodes, the total number of possible spanning trees is:",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "2"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "4 is incorrect.",
+        "B": "8 is incorrect.",
+        "C": "By Cayley's formula for a complete graph, number of spanning trees = n^(n-2) = 4^(4-2) = 4² = 16.",
+        "D": "2 is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q10",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "In data/computer networks, network performance is primarily associated with:\n(i) Bandwidth   (ii) Latency",
+      "options": {
+        "A": "(i) only",
+        "B": "(ii) only",
+        "C": "Both (i) and (ii)",
+        "D": "Neither"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Latency is also critical.",
+        "B": "Bandwidth is also critical.",
+        "C": "Network performance depends on both throughput/bandwidth and delay/latency.",
+        "D": "Both apply."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q11",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "For a connected network with b branches and n nodes, the minimum number of independent mesh (KVL) equations is:",
+      "options": {
+        "A": "b + n",
+        "B": "b",
+        "C": "b - n",
+        "D": "b - n + 1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Overcounts.",
+        "C": "Misses the '+1'.",
+        "D": "Independent mesh equations = number of links = b - n + 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q12",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "An electric network with 6 nodes (printed 'six independent nodes') will have how many independent nodal equations (note: GPSC 2016 printed 'loop equations')?",
+      "options": {
+        "A": "10",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Independent nodal equations = n - 1 = 6 - 1 = 5. (GPSC 2016 confused nodal equations with loop equations, since loop equations require knowing b.)",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q13",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The number of branches (twigs) in a tree of a connected graph is ______ the number of nodes of the graph:",
+      "options": {
+        "A": "One less than",
+        "B": "One more than",
+        "C": "Two less than",
+        "D": "Same as"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A tree on n nodes has exactly n - 1 branches (one less than n).",
+        "B": "n + 1 creates 2 loops.",
+        "C": "n - 2 disconnects the graph.",
+        "D": "n branches creates 1 closed loop."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q14",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "For a connected graph with 5 branches and 3 nodes, the number of chords (links) in the co-tree is:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Chords/links l = b - (n - 1) = 5 - (3 - 1) = 3.",
+        "B": "4 is incorrect.",
+        "C": "5 is total branches.",
+        "D": "6 exceeds total branches."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q15",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A connected network has 7 nodes and 5 independent loops. The number of branches in the network is:",
+      "options": {
+        "A": "13",
+        "B": "12",
+        "C": "11",
+        "D": "10"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "13 is incorrect.",
+        "B": "12 forgets '-1'.",
+        "C": "b = l + n - 1 = 5 + 7 - 1 = 11 branches.",
+        "D": "10 is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q16",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The number of fundamental cut-sets of any connected graph is:",
+      "options": {
+        "A": "Same as the number of twigs (n - 1)",
+        "B": "Same as the number of links",
+        "C": "Same as the number of nodes",
+        "D": "Equal to 1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Each fundamental cut-set contains exactly one twig and a set of links, so there are n - 1 fundamental cut-sets (equal to the number of twigs / tree branches).",
+        "B": "Number of links equals fundamental tie-sets (loops), not cut-sets.",
+        "C": "One node is reference.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q17",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "If B is the total number of branches and N is the number of nodes in a connected graph, the number of links (L) is:",
+      "options": {
+        "A": "B + N + 1",
+        "B": "B + N - 1",
+        "C": "B - N - 1",
+        "D": "B - N + 1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "L = B - (N - 1) = B - N + 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q18",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "What is the number of independent loop (KVL) equations in a connected circuit with 12 branches and 7 nodes?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "12",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "5 is too small.",
+        "B": "l = b - n + 1 = 12 - 7 + 1 = 6 independent loop equations.",
+        "C": "12 is total branches.",
+        "D": "7 is total nodes."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q19",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Moderate",
+      "question": "In the network graph shown (DMRC AM 2018), the total number of distinct spanning trees is:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "4 undercounts.",
+        "B": "By enumerating acyclic subgraphs spanning all nodes (or det[A·Aᵀ]), the graph yields exactly 5 distinct spanning trees.",
+        "C": "3 undercounts.",
+        "D": "6 overcounts."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q20",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "An electrical network with 8 nodes (7 independent) requires how many independent nodal equations?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Number of independent nodal equations = N - 1 = 8 - 1 = 7."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q21",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The fundamental electrical laws applied directly to cut-sets and tie-sets of a network graph are:",
+      "options": {
+        "A": "Ohm's law only",
+        "B": "Kirchhoff's laws (KCL for cut-sets, KVL for tie-sets)",
+        "C": "Biot-Savart's law",
+        "D": "Lorentz law"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Ohm's law is a branch constitutive relation, not topological.",
+        "B": "Cut-set equations express generalized KCL, while tie-set (fundamental loop) equations express KVL.",
+        "C": "Magnetostatic law.",
+        "D": "Electromagnetic force law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q22",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The numbers of independent KVL and KCL equations for a connected network with n nodes and l links are respectively:",
+      "options": {
+        "A": "l and n",
+        "B": "l and (n - 1)",
+        "C": "(n - 1) and l",
+        "D": "(n - l) and (l - 1)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Independent KCL is n - 1, not n.",
+        "B": "Independent KVL equations = l (number of links), and independent KCL equations = n - 1 (number of twigs).",
+        "C": "Swaps KVL and KCL.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q23",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A graph has N nodes and B branches. The number of links L for any spanning tree is:",
+      "options": {
+        "A": "B + N",
+        "B": "N - B + 1",
+        "C": "N - 2B + 1",
+        "D": "B - N + 1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect sign.",
+        "C": "Incorrect.",
+        "D": "L = B - (N - 1) = B - N + 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q24",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A connected graph has 8 nodes and 5 independent loops. The number of branches in the graph is:",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "12",
+        "D": "8"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "10 is too small.",
+        "B": "14 is too large.",
+        "C": "b = l + n - 1 = 5 + 8 - 1 = 12 branches.",
+        "D": "8 equals nodes."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q25",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Moderate",
+      "question": "If a connected network has n principal nodes and b branches, mesh analysis requires FEWER equations than nodal analysis when n is greater than:",
+      "options": {
+        "A": "b - 1",
+        "B": "b + 1",
+        "C": "(b/2) - 1",
+        "D": "(b/2) + 1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Mesh < Nodal ⇔ (b - n + 1) < (n - 1) ⇒ b + 2 < 2n ⇒ n > (b/2) + 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q26",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A connected network contains B branches and N nodes. The number of independent mesh current equations is:",
+      "options": {
+        "A": "N - (B - 1)",
+        "B": "B - N - 1",
+        "C": "(B + N) - 1",
+        "D": "B - (N - 1)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect sign on 1.",
+        "C": "Incorrect.",
+        "D": "l = B - N + 1 = B - (N - 1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q27",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "The graph of an electric network has N nodes and B branches. The number of links L with respect to a tree is:",
+      "options": {
+        "A": "B - N + 1",
+        "B": "B + N",
+        "C": "N - B + 1",
+        "D": "N - 2B - 1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "L = B - N + 1.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q28",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Moderate",
+      "question": "Given reduced incidence matrix rows:\n  a: [1, 1, 1, 1, 0, 0]\n  b: [0, 1, 0, 0, 1, 1]\n  c: [0, 0, 1, 0, 1, 0]\n(branches 1–6), which subset of 3 branches constitutes a valid tree?",
+      "options": {
+        "A": "{2, 3, 5}",
+        "B": "{1, 2, 6}",
+        "C": "{1, 2, 4}",
+        "D": "{1, 2, 3}"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Columns {2,3,5} are linearly dependent (forms a closed loop).",
+        "B": "Columns {1,2,6} are linearly dependent (col 6 = col 2 - col 1).",
+        "C": "Columns 1 and 4 are identical (parallel loop).",
+        "D": "The 3×3 sub-matrix for branches {1, 2, 3} is upper-triangular with diagonal entries 1, 1, 1 (det = ±1 ≠ 0), confirming no loops → valid spanning tree."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q29",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Moderate",
+      "question": "For a network graph with its tree shown by solid lines (ESE 2018), a fundamental cut-set for tree-branch (twig) number 2 consists of:",
+      "options": {
+        "A": "1, 2, 3, 4 and 5",
+        "B": "1, 2 and 5",
+        "C": "2, 6, 7 and 8",
+        "D": "2, 3 and 4"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Contains multiple twigs (invalid fundamental cut-set).",
+        "B": "Contains multiple twigs.",
+        "C": "A fundamental cut-set contains EXACTLY ONE twig (branch 2) plus only the links connecting the two split sub-graphs (links 6, 7, 8) → {2, 6, 7, 8}.",
+        "D": "Contains multiple twigs."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_GT_Q30",
+      "subject": "Network Theory",
+      "chapter": "Graph Theory",
+      "difficulty": "Easy",
+      "question": "A hot-wire ammeter (included in YCT Ch. 7) can be used for:",
+      "options": {
+        "A": "DC circuits only",
+        "B": "AC circuits only",
+        "C": "Both AC and DC circuits (true RMS)",
+        "D": "High-voltage DC only"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Works on AC (including RF) too.",
+        "B": "Works on DC too.",
+        "C": "Because thermal expansion depends on I²R heating, a hot-wire ammeter responds identically to DC and AC (measuring true RMS even at RF frequencies).",
+        "D": "Not limited to HVDC."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q1",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "An infinite ladder network alternates series 1 Ω resistors and shunt 1 Ω resistors. If RA is the input resistance looking into the series arm and RB is looking into the shunt arm, then:",
+      "options": {
+        "A": "RA = RB = 0",
+        "B": "RA = 1 + RB",
+        "C": "RA < RB",
+        "D": "RA = RB"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Resistances are non-zero.",
+        "B": "Looking past the first series 1 Ω resistor sees RB in series with it, so RA = 1 + RB (and RB = 1 || RA).",
+        "C": "Since RA = 1 + RB, RA is strictly greater than RB.",
+        "D": "RA exceeds RB by 1 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q2",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "Which of the following can be the driving-point impedance Z(s) of a one-port lossless LC reactive network?",
+      "options": {
+        "A": "(s²+1)(s²+2) / [s(s²+3)(s²+4)]",
+        "B": "(s²+1)(s²+3) / [s(s²+2)(s²+4)]",
+        "C": "s(s²+1) / [(s²+2)(s²+3)]",
+        "D": "(s+1) / 1"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Poles/zeros do not alternate: zeros at ω=1, √2 both lie below pole at ω=√3.",
+        "B": "For an LC network, simple poles and zeros must lie on the jω-axis and strictly ALTERNATE: pole(0) < zero(1) < pole(√2) < zero(√3) < pole(2).",
+        "C": "Equal degree odd/even check fails alternation (zeros 0, 1 both below pole √2).",
+        "D": "Contains a real zero at -1 (requires R, not lossless LC)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q3",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Moderate",
+      "question": "The driving-point impedance Z(s) of a parallel RLC network with R = 2 Ω, L = 0.05 H, and C = 5 F is:",
+      "options": {
+        "A": "0.2s / (s² + 0.1s + 2)",
+        "B": "0.2s / (s² + 0.1s + 4)",
+        "C": "0.2s / (s² + s + 4)",
+        "D": "s / (s² + 0.1s + 4)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong constant term (2 instead of 4).",
+        "B": "Y(s) = 1/2 + 1/(0.05s) + 5s = (10s² + s + 40)/(2s) ⇒ Z(s) = 2s / (10s² + s + 40) = 0.2s / (s² + 0.1s + 4).",
+        "C": "Wrong s coefficient (1 instead of 0.1).",
+        "D": "Missing 0.2 numerator factor."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"45\" x2=\"265\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"130\" x2=\"265\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"100\" y1=\"45\" x2=\"100\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175\" y1=\"45\" x2=\"175\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"93\" y=\"70\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"86\" y=\"92\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">2 Ω</text><path d=\"M175,65 Q187,73 175,81 Q187,89 175,97 Q187,105 175,113\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"165\" y=\"92\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">0.05 H</text><line x1=\"242\" y1=\"84\" x2=\"258\" y2=\"84\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"242\" y1=\"94\" x2=\"258\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"266\" y=\"92\" font-size=\"10\" fill=\"#000\">5 F</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z(s) = 1/(0.5 + 20/s + 5s) = 0.2s/(s² + 0.1s + 4)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q4",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Hard",
+      "question": "Which RLC network configuration has the driving-point impedance Z(s) = 2(s² + s + 0.5) / (s² + s + 1)?",
+      "options": {
+        "A": "1 Ω in parallel with 1 H and 1 F",
+        "B": "1 H in series with (1 Ω || 1 F)",
+        "C": "1 Ω in series with [1 H || (1 Ω + 1 F)]",
+        "D": "1 F in series with (1 Ω || 1 H)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Does not give Z(∞) = 2 Ω.",
+        "B": "Gives Z(∞) = ∞.",
+        "C": "Z(s) = 1 + [s || (1 + 1/s)] = 1 + (s² + s)/(s² + s + 1) = (2s² + 2s + 1)/(s² + s + 1) = 2(s² + s + 0.5)/(s² + s + 1).",
+        "D": "Gives Z(0) = ∞."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q5",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "For the RC network shown (R1 in series with [R2 || C]), Z(0) = 5 Ω and Z(∞) = 3 Ω. The values of R1 and R2 are respectively:",
+      "options": {
+        "A": "3 Ω, 2 Ω",
+        "B": "2 Ω, 3 Ω",
+        "C": "2 Ω, 2 Ω",
+        "D": "2 Ω, 1 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At s = ∞ (ω → ∞), C shorts R2 so Z(∞) = R1 = 3 Ω. At s = 0 (DC), C is open so Z(0) = R1 + R2 = 5 Ω ⇒ R2 = 2 Ω.",
+        "B": "Swaps R1 and R2.",
+        "C": "Sum is 4 ≠ 5.",
+        "D": "Sum is 3 ≠ 5."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"88\" x2=\"155\" y2=\"88\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"68\" y=\"80\" width=\"46\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R1</text><rect x=\"155\" y=\"55\" width=\"90\" height=\"66\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"180\" y=\"47\" width=\"40\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"200\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R2</text><rect x=\"194\" y=\"110\" width=\"12\" height=\"22\" fill=\"#fff\"/><line x1=\"196\" y1=\"110\" x2=\"196\" y2=\"132\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"204\" y1=\"110\" x2=\"204\" y2=\"132\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"200\" y=\"144\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C</text><line x1=\"245\" y1=\"88\" x2=\"285\" y2=\"88\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"160\" y=\"166\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z(0) = R1+R2 = 5Ω, Z(∞) = R1 = 3Ω ⇒ R2 = 2Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q6",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "The network function f(s) = (s + 2) / [(s + 1)(s + 3)] represents:",
+      "options": {
+        "A": "RC impedance only",
+        "B": "RL impedance only",
+        "C": "RC impedance and RL admittance",
+        "D": "RC admittance and RL impedance"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Also valid as an RL admittance.",
+        "B": "Wrong (RL impedance has zero nearest to origin, not pole).",
+        "C": "Poles (-1, -3) and zeros (-2, ∞) lie on the negative real axis and alternate, with the pole (-1) nearest to origin and zero (∞) farthest—the exact signature of RC impedance Z_RC(s) and RL admittance Y_RL(s).",
+        "D": "Inverted."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q7",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "A network transfer function T(s) has a zero at s = -1 and complex poles at s = -1 ± j1 (unity multiplier). For a unit step input, the steady-state response is:",
+      "options": {
+        "A": "2∠0°",
+        "B": "1∠-45°",
+        "C": "3∠90°",
+        "D": "0.5∠0°"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "T(s) = (s + 1) / [(s + 1)² + 1]. By Final Value Theorem, steady-state step response = T(0) = 1 / (1 + 1) = 0.5∠0°."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q8",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Moderate",
+      "question": "For the phase-lead RC network shown (R1 || C in series, R2 shunt to ground), the voltage transfer function Vo(s) / Vi(s) is:",
+      "options": {
+        "A": "R1 R2 C / (R1 + R1 R2 Cs)",
+        "B": "R1 R2 Cs / (R1 + R2 + R1 R2 Cs)",
+        "C": "(R1 R2 Cs + R2) / (R1 + R2 + R1 R2 Cs)",
+        "D": "R1 R2 Cs / (R1 + R1 R2 Cs)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Dimensionally wrong.",
+        "B": "Omits the +R2 term in the numerator.",
+        "C": "Parallel impedance Z1 = R1 / (1 + s R1 C). Vo/Vi = R2 / (Z1 + R2) = R2(1 + s R1 C) / (R1 + R2 + s R1 R2 C).",
+        "D": "Omits R2 in numerator and denominator."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"55\" x2=\"280\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"90\" y=\"33\" width=\"90\" height=\"44\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"118\" y=\"25\" width=\"34\" height=\"16\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"135\" y=\"19\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R1</text><rect x=\"129\" y=\"67\" width=\"12\" height=\"20\" fill=\"#fff\"/><line x1=\"131\" y1=\"67\" x2=\"131\" y2=\"87\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"139\" y1=\"67\" x2=\"139\" y2=\"87\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"135\" y=\"99\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C</text><line x1=\"225\" y1=\"55\" x2=\"225\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"218\" y=\"75\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"240\" y=\"96\" font-size=\"11\" fill=\"#000\">R2</text><text x=\"28\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vi</text><text x=\"292\" y=\"96\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vo</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Lead Network: Vo/Vi = R2(1+sR1C) / (R1+R2+sR1R2C)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q9",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "A fundamental property of an R–L driving-point impedance function Z_RL(s) is:",
+      "options": {
+        "A": "The highest critical frequency is a zero",
+        "B": "The critical frequency nearest to the origin is a pole",
+        "C": "The impedance at s = ∞ is always greater than at s = 0",
+        "D": "Its poles are purely imaginary"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Highest critical frequency of Z_RL is a pole (or Z(∞) constant > Z(0)).",
+        "B": "Nearest to origin is a ZERO for Z_RL (a pole for Z_RC).",
+        "C": "Because inductors open at s = ∞ and short at s = 0, Z_RL(∞) > Z_RL(0) always (and slope dZ/dσ > 0 along negative real axis).",
+        "D": "RL poles lie on the negative real axis, not jω-axis."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q10",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "The driving-point impedance Z(s) = 2(s + 1)(s + 3) / [(s + 2)(s + 4)] is:",
+      "options": {
+        "A": "An R–L impedance function",
+        "B": "An R–C impedance function",
+        "C": "An L–C impedance function",
+        "D": "Cannot be realized"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Poles (-2, -4) and zeros (-1, -3) alternate on the negative real axis with the ZERO (-1) nearest to the origin and pole (-4) farthest → R–L impedance function.",
+        "B": "R–C impedance has the POLE nearest to origin.",
+        "C": "LC functions have poles/zeros only on the jω-axis.",
+        "D": "It is completely realizable as an RL network."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q11",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Hard",
+      "question": "Among the driving-point impedances:\nZ1 = (s+2)/(s²+3s+5), Z2 = (s+2)/(s²+5), Z3 = (s+2)/(s+1)², Z4 = (s+2)(s+4)/[(s+1)(s+3)],\nwhich one is a Positive Real (PR) function?",
+      "options": {
+        "A": "Z1",
+        "B": "Z2",
+        "C": "Z3",
+        "D": "Z4"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Re[Z1(jω)] < 0 for ω > √2 (fails PR).",
+        "B": "jω-axis poles at ±j√5 have complex (non-positive-real) residues.",
+        "C": "Double pole at s = -1; real-axis test fails near s = -1.",
+        "D": "Z4 has simple alternating poles/zeros on the negative real axis, Z4(∞) = 1 > 0, and Re[Z4(jω)] = (ω⁴ + 13ω² + 24)/[(ω²+1)(ω²+9)] > 0 for all ω → Positive Real!"
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q12",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "The driving-point impedance of a one-port lossless reactive (LC) network is:",
+      "options": {
+        "A": "(s²+1)(s²+2) / [s(s²+3)(s²+4)]",
+        "B": "(s²+1)(s²+3) / [s(s²+2)(s²+4)]",
+        "C": "s(s+1) / [(s²+2)(s²+3)]",
+        "D": "1 / (s + 1)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Does not alternate on jω-axis.",
+        "B": "Simple poles (0, ±j√2, ±j2) and zeros (±j1, ±j√3) strictly alternate on the imaginary axis.",
+        "C": "Contains a real zero at -1.",
+        "D": "Contains a real pole at -1 (RC, not LC)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q13",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "The driving-point impedance Z(s) = (s + 3) / (s + 4) behaves as:",
+      "options": {
+        "A": "A resistance of 0.75 Ω at low frequencies (s → 0)",
+        "B": "A resistance of 1 Ω at high frequencies (s → ∞)",
+        "C": "A resistance of 0.75 Ω at high frequencies",
+        "D": "Both (A) and (B) above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "True at s → 0 (3/4 = 0.75 Ω), but (B) is also true.",
+        "B": "True at s → ∞ (1 Ω), but (A) is also true.",
+        "C": "False at high frequencies.",
+        "D": "At s → 0, Z(0) = 3/4 = 0.75 Ω; at s → ∞, Z(∞) = 1 Ω. Hence both A and B are true."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q14",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Hard",
+      "question": "For the lossless LC ladder shown (series 1 H inductor feeding shunt 1 F capacitor in parallel with series [1 H + 1 F]), the driving-point impedance Z(s) is:",
+      "options": {
+        "A": "(s⁴ + 3s² + 1) / (s³ + 2s)",
+        "B": "(s⁴ + 2s² + 4) / (s² + 2)",
+        "C": "(s² + 1) / (s⁴ + s² + 1)",
+        "D": "(s³ + 1) / (s⁴ + s² + 1)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Parallel shunt branch: (s + 1/s) || (1/s) = [(s²+1)/s · 1/s] / [(s²+2)/s] = (s² + 1) / [s(s² + 2)]. Adding series s gives Z(s) = s + (s²+1)/(s³+2s) = (s⁴ + 3s² + 1) / (s³ + 2s).",
+        "B": "Not an odd/even ratio (cannot be LC).",
+        "C": "Not an odd/even ratio.",
+        "D": "Incorrect degree."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"50\" x2=\"265\" y2=\"50\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"265\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M70,50 Q80,36 90,50 Q100,36 110,50 Q120,36 130,50\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">s (1 H)</text><line x1=\"165\" y1=\"50\" x2=\"165\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"157\" y1=\"85\" x2=\"173\" y2=\"85\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"157\" y1=\"95\" x2=\"173\" y2=\"95\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"150\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">1/s (1F)</text><line x1=\"235\" y1=\"50\" x2=\"235\" y2=\"130\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M235,62 Q247,69 235,76 Q247,83 235,90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"227\" y1=\"104\" x2=\"243\" y2=\"104\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"227\" y1=\"112\" x2=\"243\" y2=\"112\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"252\" y=\"94\" font-size=\"9\" fill=\"#000\">s+1/s</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Z(s) = (s⁴ + 3s² + 1) / (s³ + 2s)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q15",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "A driving-point impedance function is given by Z(s) = (s + 1)(s + 4) / [s(s + 3)]. The function is:",
+      "options": {
+        "A": "An R–L impedance",
+        "B": "An R–C impedance",
+        "C": "An L–C impedance",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "R–L impedance has a zero nearest the origin, not a pole.",
+        "B": "Poles (0, -3) and zeros (-1, -4) lie on the negative real axis and alternate, with the pole at the origin (s = 0) → R–C impedance function.",
+        "C": "LC functions have poles/zeros on the jω-axis only.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q16",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "Statement (I): A phase-lag network is used to increase both stability and bandwidth of a system.\nStatement (II): A phase-lead network increases the bandwidth of a system.",
+      "options": {
+        "A": "Both true and (II) explains (I)",
+        "B": "Both true but (II) does not explain (I)",
+        "C": "(I) is true, (II) is false",
+        "D": "(I) is false, (II) is true"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Statement (I) is false.",
+        "B": "Statement (I) is false.",
+        "C": "Reverses the truth values.",
+        "D": "A phase-lag network improves stability (phase margin) but DECREASES bandwidth (making response slower), so (I) is false; a phase-lead network INCREASES bandwidth, so (II) is true."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NS_Q17",
+      "subject": "Network Theory",
+      "chapter": "Network Synthesis",
+      "difficulty": "Easy",
+      "question": "Statement (I): Inductors are not used to fabricate lag networks because they introduce bulk, time delay, and hysteresis/core losses.\nStatement (II): A capacitor cannot be used to fabricate a lag network.",
+      "options": {
+        "A": "Both true and (II) explains (I)",
+        "B": "Both true but (II) does not explain (I)",
+        "C": "(I) is true, (II) is false",
+        "D": "(I) is false, (II) is true"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Statement (II) is false.",
+        "B": "Statement (II) is false.",
+        "C": "Inductors are avoided in lag compensators due to size, noise, and core losses (Statement I true), whereas capacitors ARE routinely used in RC lag networks (Statement II false).",
+        "D": "Reverses truth values."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_C58_R1",
+      "subject": "Network Theory",
+      "matter": "Reciprocity and symmetry conditions for a two-port network tell you whether swapping input and output preserves behavior. For reciprocity: Z12 = Z21, Y12 = Y21, h12 = -h21, g12 = -g21, and AD - BC = 1. For symmetry: Z11 = Z22, Y11 = Y22, A = D, and Δh = Δg = 1.",
+      "exam_link": "Reciprocity: Z12=Z21, Y12=Y21, h12=-h21, AD-BC=1. Symmetry: Z11=Z22, Y11=Y22, A=D, Δh=Δg=1.",
+      "count": 12,
+      "sourceQuestion": "The condition AD - BC = 1 for a two-port network implies that the network is:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R2",
+      "subject": "Network Theory",
+      "matter": "Different interconnections of two-port networks combine naturally using specific parameter matrices. Series connections add Z-matrices, parallel connections add Y-matrices, series-parallel connections add h-matrices, parallel-series connections add g-matrices, and cascade connections multiply ABCD (transmission) matrices.",
+      "exam_link": "Series → add Z; Parallel → add Y; Cascade → multiply ABCD; Series-Parallel → add h; Parallel-Series → add g.",
+      "count": 9,
+      "sourceQuestion": "For cascade connection of any number of two-port networks, the individual transmission (ABCD) parameter matrices have to be:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R3",
+      "subject": "Network Theory",
+      "matter": "For a standard T-network with input series arm Z1, output series arm Z2, and shunt arm Z3, the Z-parameters are simply Z11 = Z1 + Z3, Z22 = Z2 + Z3, and Z12 = Z21 = Z3. Conversely, for a π-network with shunt admittances YA, YB and series admittance YC, the Y-parameters are Y11 = YA + YC, Y22 = YB + YC, and Y12 = Y21 = -YC.",
+      "exam_link": "T-network: Z=[Z1+Z3, Z3; Z3, Z2+Z3]. π-network: Y=[YA+YC, -YC; -YC, YB+YC].",
+      "count": 7,
+      "sourceQuestion": "The Z-parameters (Z11, Z12, Z21, Z22) for the T-network shown are respectively:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R4",
+      "subject": "Network Theory",
+      "matter": "Hybrid (h) parameters mix voltage and current variables (V1, I2 in terms of I1, V2), which makes them ideal for transistor modeling. Remember that h11 (short-circuit input impedance) equals 1/Y11, h22 (open-circuit output admittance) equals 1/Z22, h12 is reverse voltage gain, and h21 is forward current gain.",
+      "exam_link": "h-parameters: V1=h11I1+h12V2, I2=h21I1+h22V2. Key identities: h11 = 1/Y11, h22 = 1/Z22.",
+      "count": 6,
+      "sourceQuestion": "The hybrid parameters h11 and h22 are related to Z and Y parameters as:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R5",
+      "subject": "Network Theory",
+      "matter": "A passive two-port network contains no internal energy sources, so by energy conservation its steady-state output power can never exceed its input power. However, using reactive elements or transformers, it can still step up voltage, step down impedance, or change current.",
+      "exam_link": "Passive 2-port network: Output can NEVER deliver greater power than input (Pout ≤ Pin).",
+      "count": 2,
+      "sourceQuestion": "A passive two-port network operates in steady state. Compared to its input, its steady-state output can NEVER offer:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R6",
+      "subject": "Network Theory",
+      "matter": "For a two-port network described by transmission (ABCD) parameters, the open-circuit input impedance at port 1 (with I2 = 0) equals A/C, while the input impedance when terminated in load ZL equals (A·ZL + B)/(C·ZL + D). For a reciprocal network, its equivalent T-network arms are ZA = (A-1)/C, ZB = (D-1)/C, and ZC = 1/C.",
+      "exam_link": "ABCD port formulas: Zin(OC) = A/C; Zin(loaded) = (AZL+B)/(CZL+D); T-arms = (A-1)/C, (D-1)/C, 1/C.",
+      "count": 4,
+      "sourceQuestion": "In terms of ABCD-parameters of a reciprocal two-port network, the arms ZA, ZB, and shunt ZC of the equivalent T-network are respectively:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R7",
+      "subject": "Network Theory",
+      "matter": "For two magnetically coupled coils L1 and L2 with mutual inductance M, the coefficient of coupling k = M / √(L1·L2) always lies between 0 and 1, so M ≤ √(L1·L2). Improving core permeability (lowering magnetic reluctance) maximizes mutual coupling.",
+      "exam_link": "Coupling coefficient: k = M / √(L1·L2) ≤ 1 ⇒ M ≤ √(L1·L2). Max M = √(L1·L2).",
+      "count": 5,
+      "sourceQuestion": "For two magnetically coupled inductors L1 and L2, the mutual inductance M always satisfies:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R8",
+      "subject": "Network Theory",
+      "matter": "Two magnetically coupled coils connected in series yield Leq = L1 + L2 + 2M (aiding) or L1 + L2 - 2M (opposing), and their stored magnetic energy is U = ½L1I1² + ½L2I2² ± MI1I2. Connected in parallel, they yield Leq = (L1L2 - M²)/(L1 + L2 - 2M) for aiding and (L1L2 - M²)/(L1 + L2 + 2M) for opposing.",
+      "exam_link": "Series: L1+L2±2M. Parallel: (L1L2 - M²) / (L1+L2∓2M). Shortcut: M = (L_aid - L_opp)/4.",
+      "count": 9,
+      "sourceQuestion": "Two coils of negligible resistance with self-inductances 0.2 H and 0.1 H are connected in parallel. If their mutual inductance is 0.1 H, the two possible effective inductances are:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R9",
+      "subject": "Network Theory",
+      "matter": "The dot convention uniquely defines the polarity of mutually induced voltage between coupled coils: current entering the dotted terminal of one coil induces a positive voltage at the dotted terminal of the second coil, while current leaving a dot induces a negative voltage at the other dot.",
+      "exam_link": "Dot convention: Current ENTERS dot → '+' at other dot. Current LEAVES dot → '-' at other dot.",
+      "count": 2,
+      "sourceQuestion": "With reference to the dot convention in coupled magnetic circuits:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R10",
+      "subject": "Network Theory",
+      "matter": "In electrical network graph theory, a tree spans all n nodes with zero closed loops using exactly n - 1 twigs (tree branches). Removing any tree leaves l = b - n + 1 links (chords), which equals the number of independent KVL (tie-set/loop) equations, while the n - 1 twigs equal the number of independent KCL (fundamental cut-set) equations.",
+      "exam_link": "Graph counts (b branches, n nodes): Twigs = f-cut-sets = KCL = n-1. Links = f-tie-sets = KVL = b-n+1. Complete graph trees = n^(n-2).",
+      "count": 21,
+      "sourceQuestion": "The numbers of independent KVL and KCL equations for a connected network with n nodes and l links are respectively:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R11",
+      "subject": "Network Theory",
+      "matter": "Comparing equation counts helps pick the fastest analysis method for a network: nodal analysis needs n - 1 equations, while mesh analysis needs b - n + 1 equations. Mesh analysis requires fewer equations (is simpler) whenever b - n + 1 < n - 1, i.e., when n > (b/2) + 1.",
+      "exam_link": "Mesh analysis is simpler than nodal analysis when n > (b / 2) + 1.",
+      "count": 1,
+      "sourceQuestion": "If a network consists of n principal nodes and b branches, mesh analysis becomes simpler than nodal analysis when n is greater than:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R12",
+      "subject": "Network Theory",
+      "matter": "One-port driving-point impedance synthesis relies on pole-zero patterns. Lossless LC impedances have simple alternating poles and zeros exclusively on the jω-axis. RC impedances (and RL admittances) have negative-real-axis alternating singularities with a POLE nearest the origin (and Z(0) > Z(∞)), while RL impedances (and RC admittances) have a ZERO nearest the origin (and Z(∞) > Z(0)).",
+      "exam_link": "LC: jω-axis alternating. RC Z(s) / RL Y(s): POLE nearest origin, Z(0) > Z(∞). RL Z(s) / RC Y(s): ZERO nearest origin, Z(∞) > Z(0).",
+      "count": 7,
+      "sourceQuestion": "The network function f(s) = (s + 2) / [(s + 1)(s + 3)] represents:"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R13",
+      "subject": "Network Theory",
+      "matter": "For a driving-point impedance Z(s) to be physically realizable using passive R, L, and C elements, it must be a Positive Real (PR) function: real for real s, Hurwitz denominator (no RHP poles, simple jω-axis poles with positive real residues), and non-negative real part Re[Z(jω)] ≥ 0 for all real frequencies ω.",
+      "exam_link": "Positive Real test: No RHP poles, simple jω poles with +ve real residues, and Re[Z(jω)] ≥ 0 for all ω.",
+      "count": 2,
+      "sourceQuestion": "Among the given driving-point impedances, which one is a Positive Real (PR) function?"
+    },
+    {
+      "id": "YCT_V1_NT_C58_R14",
+      "subject": "Network Theory",
+      "matter": "Phase-lag compensators act as low-pass filters—they improve relative stability (phase margin) and steady-state accuracy, but decrease system bandwidth. Phase-lead compensators act as high-pass filters and increase bandwidth. Lag networks are fabricated using RC combinations with capacitors rather than bulky inductors.",
+      "exam_link": "Phase Lag = Low-pass filter (stability ↑, bandwidth ↓, built with RC). Phase Lead = High-pass filter (bandwidth ↑).",
+      "count": 3,
+      "sourceQuestion": "Statement (I): A phase-lag network is used to increase both stability and bandwidth of a system. Statement (II): A phase-lead network increases the bandwidth of a system."
+    }
+  ]
+}
