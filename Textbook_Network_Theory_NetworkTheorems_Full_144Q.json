@@ -1,0 +1,3400 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_NetworkTheorems_Full_144Q",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_NT_Q1",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "If the load is purely resistive and adjustable across an AC source of internal impedance Zg, maximum power transfer is achieved when:",
+      "options": {
+        "A": "XL = Xg and RL = Rg",
+        "B": "RL = XL",
+        "C": "RL = Rg",
+        "D": "RL = |Zg| (printed ZL = Zg in exam)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "A purely resistive load has XL = 0, so XL cannot equal Xg.",
+        "B": "For a purely resistive load, XL = 0.",
+        "C": "RL = Rg holds only when Xg = 0 (purely resistive source).",
+        "D": "For a purely resistive variable load RL across an AC source impedance Zg = Rg + jXg, maximum power occurs when RL = |Zg| = √(Rg² + Xg²) (CIL MT 2020 keyed D)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q2",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown (4 V with 2 Ω and 4 A upward current source feeding variable load R), what is the maximum power transferred to R?",
+      "options": {
+        "A": "36 W",
+        "B": "18 W",
+        "C": "9 W",
+        "D": "12 W"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "36 W divides by 2 instead of 4.",
+        "B": "Rth = 2 Ω. Open-circuit Vth = 4 + (2 × 4) = 12 V. Maximum power Pmax = Vth² / (4 Rth) = 12² / (4 × 2) = 144 / 8 = 18 W.",
+        "C": "9 W is half the actual Pmax.",
+        "D": "12 W is Vth, not Pmax."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">4V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2Ω</text><circle cx=\"160\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">4A↑</text><rect x=\"268\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"290\" y=\"94\" font-size=\"11\" fill=\"#000\">R</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth = 12V, Rth = 2Ω ⇒ Pmax = 12²/(4×2) = 18 W</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q3",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "Find the Thevenin voltage Vab in the network shown (UPPCL AE 2019: -30 V with 15 Ω, 10 Ω shunt, and +16 V with 10 Ω):",
+      "options": {
+        "A": "1.2 V",
+        "B": "12 V",
+        "C": "-12 V",
+        "D": "-1.5 V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "1.2 V is incorrect.",
+        "B": "12 V is incorrect.",
+        "C": "-12 V is incorrect.",
+        "D": "Applying nodal KCL: (V + 30)/15 + V/10 + (V - 16)/10 = 0 → V/15 + 2 + V/10 + V/10 - 1.6 = 0 → (4/15)V = -0.4 → V = -1.5 V."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q4",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In a Norton equivalent circuit between terminals A and B, the Norton current IN and resistance RN are obtained by:",
+      "options": {
+        "A": "Open-circuiting AB for IN and keeping sources active for RN",
+        "B": "Short-circuiting AB for IN and placing RN in parallel with IN",
+        "C": "Short-circuiting AB for IN and placing RN in series with IN",
+        "D": "Open-circuiting AB for IN and placing RN in parallel"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Open-circuit voltage gives Vth, not IN.",
+        "B": "Norton's equivalent consists of short-circuit current IN (flowing through shorted AB) in PARALLEL with equivalent resistance RN (all independent sources deactivated).",
+        "C": "Series resistance is Thevenin's equivalent, not Norton's.",
+        "D": "IN is the short-circuit current, not open-circuit."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q5",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem can be applied ONLY to circuits having:",
+      "options": {
+        "A": "Non-linear elements",
+        "B": "Passive elements only",
+        "C": "Linear bilateral elements",
+        "D": "Resistive elements only"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Non-linear elements violate additivity and homogeneity.",
+        "B": "It also works with linear active/dependent elements, not just passive ones.",
+        "C": "Superposition theorem strictly requires linear bilateral circuit elements.",
+        "D": "It applies to linear R, L, and C circuits, not just resistive ones."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q6",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Two identical 3 V, 1 Ω batteries are connected in parallel with like polarity. The Norton equivalent of the combination is:",
+      "options": {
+        "A": "3 A, 0.5 Ω",
+        "B": "6 A, 1 Ω",
+        "C": "3 A, 1 Ω",
+        "D": "6 A, 0.5 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "3 A is the Norton current of ONE battery alone.",
+        "B": "1 Ω forgets that the two 1 Ω resistances are in parallel.",
+        "C": "Both IN and RN are for a single battery.",
+        "D": "Each battery transforms to 3 A || 1 Ω. In parallel, currents add (IN = 3 + 3 = 6 A) and resistances combine in parallel (RN = 1 || 1 = 0.5 Ω)."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"105\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">3V</text><rect x=\"48\" y=\"55\" width=\"14\" height=\"28\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"42\" y=\"73\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1Ω</text><circle cx=\"160\" cy=\"105\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"109\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">3V</text><rect x=\"153\" y=\"55\" width=\"14\" height=\"28\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"73\" font-size=\"10\" fill=\"#000\">1Ω</text><circle cx=\"265\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"276\" y=\"44\" font-size=\"11\" fill=\"#000\">A</text><circle cx=\"265\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"276\" y=\"144\" font-size=\"11\" fill=\"#000\">B</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">RN = 1||1 = 0.5Ω, IN = 3/1 + 3/1 = 6 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q7",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown (Vth = 3 V, Rth = 6 Ω across load RL), the value of RL for maximum power transfer and the maximum power are respectively:",
+      "options": {
+        "A": "2 Ω; 3.75 W",
+        "B": "9 Ω; 0.573 W",
+        "C": "6 Ω; 0.375 W",
+        "D": "18 Ω; 0.0375 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 Ω ≠ Rth.",
+        "B": "9 Ω ≠ Rth.",
+        "C": "For maximum power transfer, RL = Rth = 6 Ω. Pmax = Vth² / (4 Rth) = 3² / (4 × 6) = 9 / 24 = 0.375 W.",
+        "D": "18 Ω ≠ Rth."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q8",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The principle of Duality in network theory directly relates:",
+      "options": {
+        "A": "Voltage and current sources (and dual pairs like R↔G, L↔C, series↔parallel)",
+        "B": "Transient analysis only",
+        "C": "Laplace transforms only",
+        "D": "Maximum power transfer only"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Duality maps voltage sources ↔ current sources, KVL ↔ KCL, mesh ↔ node, R ↔ G, L ↔ C, and series ↔ parallel.",
+        "B": "Duality applies to both steady-state and transient networks.",
+        "C": "Not limited to Laplace transforms.",
+        "D": "Not limited to power transfer."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q9",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Maximum average power transfer in a general AC network takes place when:",
+      "options": {
+        "A": "Load impedance equals source impedance (ZL = Zs)",
+        "B": "Load impedance is the complex conjugate of source impedance (ZL = Zs*)",
+        "C": "Load impedance equals Thevenin resistance only",
+        "D": "Load impedance equals reciprocal of Norton admittance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "ZL = Zs only cancels reactance when Xs = 0 (DC resistive case).",
+        "B": "For maximum AC power transfer, RL = Rs and XL = -Xs, i.e., ZL = Zs* (complex conjugate of Thevenin/source impedance). (Note: WBPSC 2003 keyed C for DC-like wording, but B is the exact universal AC theorem.)",
+        "C": "Omits reactance cancellation.",
+        "D": "1/YN = Zth (not conjugate)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q10",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Thevenin's theorem can be applied to calculate the current in:",
+      "options": {
+        "A": "A passive load only",
+        "B": "A linear load only",
+        "C": "A bilateral load only",
+        "D": "Any load (linear or non-linear, provided the rest of the network is linear)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "The load can even be active (contain a source).",
+        "B": "The NETWORK being replaced must be linear, NOT the load (note: WBPSC 2003 keyed B, though theoretically D is exact).",
+        "C": "The load can be unilateral (like a diode).",
+        "D": "As long as the circuit to the left of the terminals is linear, Thevenin's equivalent accurately predicts current in ANY connected load—linear or non-linear."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q11",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "An ideal voltage source V and an ideal current source I are connected in series. Seen from the external terminals, this combination has:",
+      "options": {
+        "A": "Both Thevenin and Norton equivalents",
+        "B": "Norton equivalent, but NOT a Thevenin equivalent",
+        "C": "Neither Thevenin nor Norton equivalent",
+        "D": "Thevenin equivalent, but NOT a Norton equivalent"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Since an ideal current source in series fixes current at I regardless of terminal voltage, Voc = ∞ and Rth = ∞, so no finite Thevenin equivalent exists (note: UPPCL 2013 mistakenly keyed A).",
+        "B": "A voltage source in series with an ideal current source behaves purely as an ideal current source I (RN = ∞)—which IS a Norton equivalent, with no Thevenin equivalent.",
+        "C": "It has a valid Norton equivalent (ideal current source I).",
+        "D": "Reversed: a parallel combination has a Thevenin equivalent, not a series one."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q12",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the resistive network shown (BPSC Poly. Lect. 2016, Rth = 6 Ω), what should be the value of load resistance R to absorb maximum power from the source?",
+      "options": {
+        "A": "25 Ω",
+        "B": "18 Ω",
+        "C": "9 Ω",
+        "D": "6 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "25 Ω ≠ Rth.",
+        "B": "18 Ω ≠ Rth.",
+        "C": "9 Ω ≠ Rth.",
+        "D": "By the Maximum Power Transfer Theorem, maximum power is absorbed when load resistance equals Thevenin equivalent resistance: R = Rth = 6 Ω."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q13",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which of the following theorems can be applied to ANY lumped network—linear or non-linear, active or passive, time-variant or time-invariant?",
+      "options": {
+        "A": "Thevenin's theorem",
+        "B": "Norton's theorem",
+        "C": "Tellegen's theorem",
+        "D": "Superposition theorem"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Thevenin's theorem requires linearity.",
+        "B": "Norton's theorem requires linearity.",
+        "C": "Tellegen's theorem (Σ vk·ik = 0) depends solely on KCL and KVL (network topology), so it applies to ALL lumped networks regardless of element linearity or time-variance.",
+        "D": "Superposition requires linearity."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q14",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a symmetric balanced bridge or source-free passive network (TNPSC AE 2018), the Thevenin voltage Vab across terminals a–b is:",
+      "options": {
+        "A": "1 V",
+        "B": "2 V",
+        "C": "0 V",
+        "D": "∞"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1 V is incorrect.",
+        "B": "2 V is incorrect.",
+        "C": "When a network has no independent sources (or is a balanced bridge with Va = Vb), the open-circuit Thevenin voltage Vab = 0 V.",
+        "D": "Infinite voltage does not occur in finite passive networks."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q15",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "For the circuit shown (6 A upward source, 1 Ω shunt, 2 Ω series carrying I rightward, and 3 V source on right), the current I is:",
+      "options": {
+        "A": "3 A",
+        "B": "2 A",
+        "C": "1 A",
+        "D": "0 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "3 A adds 2 + 1 instead of subtracting.",
+        "B": "2 A is the contribution of the 6 A source alone.",
+        "C": "By superposition: 6 A source alone gives I1 = 6 × 1/(1+2) = 2 A rightward; 3 V source alone gives I2 = 3/(1+2) = 1 A leftward. Net I = 2 - 1 = 1 A.",
+        "D": "0 A is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">6A↑</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"148\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1Ω</text><rect x=\"200\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"216\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2Ω (I→)</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">3V</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Superposition: I = I1(6A) - I2(3V) = 2 - 1 = 1 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q16",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Norton's theorem reduces any linear two-terminal network to:",
+      "options": {
+        "A": "A voltage source with an impedance in parallel",
+        "B": "A current source with an impedance in parallel",
+        "C": "A voltage source alone",
+        "D": "A current source alone"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect combination.",
+        "B": "Norton's equivalent circuit consists of a single current source IN in parallel with an equivalent impedance ZN.",
+        "C": "Omits internal impedance.",
+        "D": "Omits internal impedance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q17",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Match List I (Theorems) with List II (Key Property):\n(A) Reciprocity  (B) Tellegen's  (C) Superposition  (D) Maximum power transfer\n1. Impedance matching  2. Bilateral  3. Σ Vk·Ik = 0  4. Linear",
+      "options": {
+        "A": "A-3, B-2, C-1, D-4",
+        "B": "A-2, B-3, C-1, D-4",
+        "C": "A-1, B-2, C-3, D-5",
+        "D": "A-2, B-3, C-4, D-1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect pairing.",
+        "B": "Swaps C and D.",
+        "C": "Incorrect pairing.",
+        "D": "Reciprocity → Bilateral (2); Tellegen's → Σ Vk·Ik = 0 (3); Superposition → Linear (4); Maximum power transfer → Impedance matching (1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q18",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the given network (TNPSC AE 2018), deactivating all independent voltage sources (short) and current sources (open) yields a Thevenin equivalent resistance Rth of:",
+      "options": {
+        "A": "1 Ω",
+        "B": "2 Ω",
+        "C": "4 Ω",
+        "D": "Infinity"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 Ω is incorrect.",
+        "B": "After shorting voltage sources and opening current sources, the equivalent resistance seen across the output terminals simplifies to Rth = 2 Ω.",
+        "C": "4 Ω is twice Rth.",
+        "D": "Finite resistors yield finite Rth."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q19",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the value of RL for maximum power transfer in the circuit shown (voltage source, 6 Ω series, 12 Ω shunt, 5 Ω series, feeding RL):",
+      "options": {
+        "A": "2 Ω",
+        "B": "5 Ω",
+        "C": "31 Ω",
+        "D": "9 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "2 Ω is incorrect.",
+        "B": "5 Ω ignores 6 Ω || 12 Ω.",
+        "C": "31 Ω is incorrect.",
+        "D": "Shorting the voltage source gives Rth = (6 || 12) + 5 = 4 + 5 = 9 Ω. For maximum power transfer, RL = Rth = 9 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V</text><rect x=\"78\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"94\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6Ω</text><rect x=\"143\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"136\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">12Ω</text><rect x=\"195\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"211\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><rect x=\"273\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"292\" y=\"94\" font-size=\"10\" fill=\"#000\">RL</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">RL = Rth = (6 || 12) + 5 = 4 + 5 = 9 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q20",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The value of load resistance R required for maximum power transfer in the network shown (25 V with 5 Ω, 20 Ω shunt, 3 A source, and 4 Ω series feeding R) is:",
+      "options": {
+        "A": "2 Ω",
+        "B": "4 Ω",
+        "C": "8 Ω",
+        "D": "16 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 Ω is incorrect.",
+        "B": "4 Ω is only (5 || 20), forgetting the series 4 Ω resistor.",
+        "C": "Shorting 25 V and opening 3 A gives Rth = (5 || 20) + 4 = 4 + 4 = 8 Ω. Hence R = Rth = 8 Ω.",
+        "D": "16 Ω is twice Rth."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"145\" y1=\"40\" x2=\"145\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">25V</text><rect x=\"75\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><rect x=\"138\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"132\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">20Ω</text><rect x=\"195\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"211\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"273\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"292\" y=\"94\" font-size=\"10\" fill=\"#000\">R</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R = Rth = (5 || 20) + 4 = 4 + 4 = 8 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q21",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Consider the circuit shown (6 V with 6 Ω, 6 Ω shunt, and 1 A upward source across terminals a–b). The Thevenin voltage and resistance across a–b are respectively:",
+      "options": {
+        "A": "3 V, 3 Ω",
+        "B": "3 V, 6 Ω",
+        "C": "6 V, 3 Ω",
+        "D": "6 V, 6 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "3 V ignores the 1 A current source.",
+        "B": "Both Vth and Rth are wrong.",
+        "C": "Rth = 6 || 6 = 3 Ω. By KCL at node a: (V - 6)/6 + V/6 = 1 → 2V = 12 → Vth = 6 V.",
+        "D": "Rth is 3 Ω, not 6 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"148\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">6Ω</text><circle cx=\"220\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"220\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">1A↑</text><circle cx=\"275\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"44\" font-size=\"10\" fill=\"#000\">a</text><circle cx=\"275\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"144\" font-size=\"10\" fill=\"#000\">b</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth = 6V, Rth = 6 || 6 = 3 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q22",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a balanced Wheatstone bridge, if the positions of the detector and the source are interchanged, the bridge remains balanced. This is explained by:",
+      "options": {
+        "A": "Thevenin's theorem",
+        "B": "Norton's theorem",
+        "C": "Superposition theorem",
+        "D": "Reciprocity theorem"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Thevenin's theorem simplifies a network to Vth and Rth.",
+        "B": "Norton's theorem simplifies to IN and RN.",
+        "C": "Superposition handles multiple independent sources.",
+        "D": "Reciprocity theorem states that interchanging the source and zero-impedance detector leaves the response-to-excitation ratio unchanged (0/V remains 0/V, so balance is preserved)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q23",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In any linear resistive network, the voltage across or current through any element may be calculated by algebraically summing the individual responses caused by each independent source acting alone (with other independent sources deactivated). This is:",
+      "options": {
+        "A": "Maximum power transfer theorem",
+        "B": "Superposition theorem",
+        "C": "Maxwell's theorem",
+        "D": "Source transformation theorem"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "MPT deals with load matching for max power.",
+        "B": "This is the exact definition of the Superposition Theorem (note: voltage sources are shorted and current sources are opened when deactivated).",
+        "C": "Maxwell's loop theorem refers to mesh analysis.",
+        "D": "Source transformation converts V-series-R to I-parallel-R."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q24",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which theorem is applicable to any lumped network—linear or non-linear, active or passive, time-varying or time-invariant—as long as Kirchhoff's laws are satisfied?",
+      "options": {
+        "A": "Tellegen's theorem",
+        "B": "Reciprocity theorem",
+        "C": "Maximum power transfer theorem",
+        "D": "Superposition theorem"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Tellegen's theorem (Σ Pk = 0) relies strictly on KCL and KVL, making it valid for all lumped networks regardless of element nature.",
+        "B": "Reciprocity requires linear bilateral passive single-source networks.",
+        "C": "MPT requires linear networks.",
+        "D": "Superposition requires linear networks."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q25",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "At the terminals of a network, Rth = 20 Ω and Vth = 80 V. The maximum possible power supplied to a matched load is:",
+      "options": {
+        "A": "40 W",
+        "B": "160 W",
+        "C": "80 W",
+        "D": "4 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "40 W is half Pmax.",
+        "B": "160 W divides by 2Rth instead of 4Rth (that is total source power).",
+        "C": "Pmax = Vth² / (4 Rth) = 80² / (4 × 20) = 6400 / 80 = 80 W.",
+        "D": "4 W is Isc = Vth/Rth = 4 A, not power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q26",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A linear system:",
+      "options": {
+        "A": "Satisfies superposition but not homogeneity",
+        "B": "Satisfies both superposition (additivity) and homogeneity (scaling)",
+        "C": "Satisfies homogeneity but not superposition",
+        "D": "Satisfies neither"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Linearity requires BOTH properties.",
+        "B": "A system is linear if and only if it satisfies both additivity [F(x1+x2)=F(x1)+F(x2)] and homogeneity [F(ax)=aF(x)].",
+        "C": "Homogeneity alone is insufficient.",
+        "D": "Linear systems satisfy both."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q27",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Determine the Thevenin equivalent resistance of a resistive divider having 50 Ω and 200 Ω in parallel after deactivating independent sources:",
+      "options": {
+        "A": "0.25 Ω",
+        "B": "250 Ω",
+        "C": "400 Ω",
+        "D": "40 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.25 Ω is incorrect.",
+        "B": "250 Ω adds 50 + 200 in series.",
+        "C": "400 Ω is incorrect.",
+        "D": "Rth = 50 || 200 = (50 × 200) / (50 + 200) = 10000 / 250 = 40 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q28",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Two identical 2 A, 4 Ω Norton equivalent circuits are connected in parallel with like polarity. The combined Norton equivalent circuit is:",
+      "options": {
+        "A": "3 A, 4 Ω",
+        "B": "2 A, 4 Ω",
+        "C": "4 A, 6 Ω",
+        "D": "4 A, 2 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong current and resistance.",
+        "B": "For one circuit alone.",
+        "C": "Resistances combine in parallel, not series.",
+        "D": "In parallel with like polarity: IN = 2 A + 2 A = 4 A, and RN = 4 Ω || 4 Ω = 2 Ω."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q29",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Tellegen's theorem can be applied to which of the following networks?\n1. Linear/non-linear\n2. Active\n3. Time-invariant",
+      "options": {
+        "A": "Only 1",
+        "B": "2 and 3",
+        "C": "1, 2 and 3",
+        "D": "Only 3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Also applies to 2 and 3.",
+        "B": "Also applies to 1.",
+        "C": "Tellegen's theorem applies to all lumped networks satisfying KCL and KVL—including linear/non-linear, active/passive, and time-varying/time-invariant.",
+        "D": "Applies to all three."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q30",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which theorem states that in a linear bilateral single-source circuit, the ratio of excitation to response remains constant when the positions of excitation and response are interchanged?",
+      "options": {
+        "A": "Reciprocity theorem",
+        "B": "Compensation theorem",
+        "C": "Superposition theorem",
+        "D": "Norton's theorem"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "This is the exact statement of the Reciprocity Theorem (V1/I2 = V2/I1).",
+        "B": "Compensation theorem models a change ΔZ in a branch as a compensating voltage source.",
+        "C": "Superposition sums responses from multiple sources.",
+        "D": "Norton's theorem replaces a network with IN || RN."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q31",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Thevenin impedance across terminals AB of a network reducing to 4 Ω in parallel with 2 Ω is:",
+      "options": {
+        "A": "10/3 Ω",
+        "B": "4/3 Ω",
+        "C": "13/4 Ω",
+        "D": "11/5 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "10/3 Ω is incorrect.",
+        "B": "Rth = 4 || 2 = (4 × 2)/(4 + 2) = 8/6 = 4/3 Ω.",
+        "C": "13/4 Ω is incorrect.",
+        "D": "11/5 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q32",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "If all elements in a network are linear, the superposition theorem holds when the excitation is:",
+      "options": {
+        "A": "AC only",
+        "B": "DC only",
+        "C": "An impulse only",
+        "D": "Either AC or DC (or any arbitrary waveform)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "It also holds for DC and arbitrary signals.",
+        "B": "It also holds for AC and transient signals.",
+        "C": "Not restricted to impulses.",
+        "D": "Superposition holds for any excitation—AC, DC, mixed AC+DC, or arbitrary time-varying waveforms."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q33",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "If source impedance is Zs = Rs + jXs and load impedance is ZL = RL + jXL, maximum power is transferred when:",
+      "options": {
+        "A": "|ZL| = |Zs| if ZL and phase angle are varied",
+        "B": "XL = -Xs (printed XL = Xs in book) when only XL is varied",
+        "C": "XL = Xs if only ZL is varied",
+        "D": "XL = Xs if only Xs is varied"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "When both RL and XL can be varied, conjugate matching (RL=Rs, XL=-Xs) beats magnitude matching.",
+        "B": "When only load reactance XL is varied, power P = V²RL / [(Rs+RL)² + (Xs+XL)²] is maximized when total reactance vanishes (XL = -Xs, keyed B in UPPCL AE 2016).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q34",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Thevenin equivalent of a 12 V source feeding a 6 Ω–6 Ω resistive voltage divider (taken across the lower 6 Ω resistor) is:",
+      "options": {
+        "A": "6 V in series with 3 Ω",
+        "B": "12 V in series with 3 Ω",
+        "C": "6 V in series with 6 Ω",
+        "D": "6 V in series with 12 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Vth = 12 × 6/(6+6) = 6 V; Rth = 6 || 6 = 3 Ω → 6 V in series with 3 Ω.",
+        "B": "Vth is 6 V, not 12 V.",
+        "C": "Rth is 3 Ω, not 6 Ω.",
+        "D": "Rth is 3 Ω, not 12 Ω."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">12V</text><rect x=\"98\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"114\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6Ω</text><rect x=\"168\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"162\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">6Ω</text><circle cx=\"265\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"276\" y=\"44\" font-size=\"10\" fill=\"#000\">A</text><circle cx=\"265\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"276\" y=\"144\" font-size=\"10\" fill=\"#000\">B</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth = 12×(6/12) = 6V, Rth = 6||6 = 3Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q35",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a circuit whose Thevenin equivalent is Vth = 6 V and Rth = 4 Ω, the maximum power absorbed by a variable load RL is:",
+      "options": {
+        "A": "1.5 W",
+        "B": "2.25 W",
+        "C": "2.5 W",
+        "D": "5 W"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1.5 W is Vth / Rth = 1.5 A, not power.",
+        "B": "Pmax = Vth² / (4 Rth) = 6² / (4 × 4) = 36 / 16 = 2.25 W.",
+        "C": "2.5 W is incorrect.",
+        "D": "5 W is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q36",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A linear AC network delivers maximum power to a load when the load impedance ZL is:",
+      "options": {
+        "A": "Zero",
+        "B": "Infinite",
+        "C": "Equal to the complex conjugate of the Thevenin impedance Zth",
+        "D": "Reciprocal of the complex conjugate of Zth"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Zero load impedance absorbs zero power (I²·0 = 0).",
+        "B": "Infinite load impedance draws zero current (0 W).",
+        "C": "Maximum AC power transfer occurs when ZL = Zth* (RL = Rth and XL = -Xth).",
+        "D": "Reciprocal is admittance, not impedance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q37",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Consider an AC source with internal impedance connected to a load with variable resistance and variable reactance. Maximum power is transferred when:",
+      "options": {
+        "A": "Load impedance > source impedance",
+        "B": "Load impedance < source impedance",
+        "C": "Load impedance equals the complex conjugate of source impedance",
+        "D": "Load resistance equals source resistance only"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Inequality does not maximize power.",
+        "B": "Inequality does not maximize power.",
+        "C": "When both RL and XL are independently adjustable, maximum power transfer requires ZL = Zs*.",
+        "D": "Omits reactance cancellation (XL = -Xs)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q38",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "An AC source v = Em cos(10t) with internal resistance 10 Ω and inductance 1 H feeds a purely resistive variable load R. What value of R maximizes power in R?",
+      "options": {
+        "A": "10 Ω",
+        "B": "28.28 Ω",
+        "C": "200 Ω",
+        "D": "14.14 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "10 Ω ignores the inductive reactance XL = ωL = 10 Ω.",
+        "B": "28.28 Ω is twice the required value.",
+        "C": "200 Ω is |Zs|² instead of |Zs|.",
+        "D": "At ω = 10 rad/s, Zs = 10 + j(10×1) = 10 + j10 Ω. For a purely resistive load, R = |Zs| = √(10² + 10²) = √200 = 14.14 Ω."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"15\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"8\" text-anchor=\"middle\" fill=\"#000\">ω=10</text><rect x=\"92\" y=\"38\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"108\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><path d=\"M155,45 Q163,33 171,45 Q179,33 187,45 Q195,33 203,45\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"179\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">1H (j10Ω)</text><rect x=\"258\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280\" y=\"94\" font-size=\"11\" fill=\"#000\">R</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Purely resistive load: R = |Zs| = √(10²+10²) = 14.14 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q39",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The maximum possible mutual inductance when two coils having self-inductances of 9 mH and 36 mH are mutually coupled is:",
+      "options": {
+        "A": "324 mH",
+        "B": "45 mH",
+        "C": "27 mH",
+        "D": "18 mH"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "324 is L1 × L2 before taking the square root.",
+        "B": "45 mH is L1 + L2.",
+        "C": "27 mH is L2 - L1.",
+        "D": "M = k√(L1 L2). Maximum mutual inductance occurs at k = 1: M_max = √(9 × 36) = √324 = 18 mH."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q40",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which principle(s) does a linear system obey?",
+      "options": {
+        "A": "Superposition only",
+        "B": "Homogeneity only",
+        "C": "Both Superposition and Homogeneity",
+        "D": "Neither"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Must also obey homogeneity.",
+        "B": "Must also obey superposition.",
+        "C": "A system is linear if and only if it satisfies both superposition (additivity) and homogeneity (scaling).",
+        "D": "Obeys both."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q41",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The superposition principle CANNOT be applied directly for:",
+      "options": {
+        "A": "Voltage computation",
+        "B": "Current computation",
+        "C": "Power computation",
+        "D": "Bilateral linear components"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Voltage is linear and obeys superposition.",
+        "B": "Current is linear and obeys superposition.",
+        "C": "Power (P = I²R = V²/R) is a quadratic (non-linear) function of current/voltage, so superposition cannot be applied directly to power.",
+        "D": "Linear bilateral components obey superposition."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q42",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem may be applied ONLY to circuit elements which are:",
+      "options": {
+        "A": "Passive",
+        "B": "Non-linear",
+        "C": "Linear bilateral",
+        "D": "Unilateral"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Works with linear active sources too, not just passive.",
+        "B": "Fails for non-linear elements.",
+        "C": "Requires linear bilateral elements obeying additivity and homogeneity.",
+        "D": "Fails for unilateral elements like diodes."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q43",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The principles of homogeneity and superposition are satisfied for:",
+      "options": {
+        "A": "Non-linear systems",
+        "B": "Non-linear time-variant systems",
+        "C": "Linear time-invariant (LTI) systems",
+        "D": "Saturation systems"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Non-linear systems violate both.",
+        "B": "Non-linear systems violate both.",
+        "C": "Linear (including LTI) systems satisfy both homogeneity and superposition.",
+        "D": "Saturation is non-linear."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q44",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem is NOT applicable for:",
+      "options": {
+        "A": "Bilateral elements",
+        "B": "Power calculation",
+        "C": "Passive elements",
+        "D": "Voltage calculation"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Applicable to linear bilateral elements.",
+        "B": "Power (P = I²R) is non-linear, so superposition cannot sum individual powers directly.",
+        "C": "Applicable to passive linear elements.",
+        "D": "Applicable to voltage calculation."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q45",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "When a source is delivering maximum power to a matched load (RL = Rth), the efficiency of power transfer is always:",
+      "options": {
+        "A": "75%",
+        "B": "50%",
+        "C": "100%",
+        "D": "85%"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "75% occurs when RL = 3 Rth.",
+        "B": "Efficiency η = RL / (RL + Rth). At maximum power transfer (RL = Rth), η = Rth / (2 Rth) = 0.5 = 50%.",
+        "C": "100% requires Rth = 0.",
+        "D": "85% is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q46",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The superposition theorem is applicable to:",
+      "options": {
+        "A": "Linear and non-linear responses",
+        "B": "Linear and non-linear resistors only",
+        "C": "Linear responses only",
+        "D": "None of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Not valid for non-linear responses.",
+        "B": "Not valid for non-linear resistors.",
+        "C": "Superposition applies strictly to linear responses (voltage and current in linear circuits).",
+        "D": "Option C is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q47",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "When a voltage source with internal resistance delivers maximum power to a load, the efficiency is:",
+      "options": {
+        "A": "Maximum (100%)",
+        "B": "Below 50%",
+        "C": "Above 59%",
+        "D": "50%"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Maximum efficiency approaches 100% as RL → ∞ (zero power transferred), NOT at maximum power transfer.",
+        "B": "At RL = Rth, efficiency is exactly 50%.",
+        "C": "Above 50% occurs only when RL > Rth.",
+        "D": "Half the power is dissipated in Rth and half in RL, giving exactly 50% efficiency."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q48",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Replacing a linear two-terminal network containing one or more voltage/current sources by a single voltage source in series with an internal resistance is the statement of:",
+      "options": {
+        "A": "Norton's theorem",
+        "B": "Reciprocity theorem",
+        "C": "Thevenin's theorem",
+        "D": "Superposition theorem"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Norton's theorem uses a current source in parallel with R.",
+        "B": "Reciprocity interchanges excitation and response.",
+        "C": "Thevenin's theorem replaces any linear two-terminal network by Vth in series with Rth.",
+        "D": "Superposition sums individual source effects."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q49",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "The maximum power that can be transmitted through a transmission line of resistance r and reactance X (for variable X) occurs when:",
+      "options": {
+        "A": "X = r",
+        "B": "X = √2 r",
+        "C": "X = √3 r",
+        "D": "X = 3r"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "X = r maximizes sending-end power or short-circuit condition, not receiving-end steady-state power limit.",
+        "B": "√2 r is incorrect.",
+        "C": "Differentiating receiving-end max power P_max = (Vs Vr / Z) - (Vr² r / Z²) with respect to X yields X = √3 r.",
+        "D": "3r is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q50",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a balanced bridge, if the positions of detector and source are interchanged, the bridge remains balanced. This is explained by:",
+      "options": {
+        "A": "Reciprocity theorem",
+        "B": "Thevenin's theorem",
+        "C": "Norton's theorem",
+        "D": "None of the above"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "By the Reciprocity theorem, swapping excitation and detector preserves the zero-response balance condition.",
+        "B": "Not explained by Thevenin's theorem.",
+        "C": "Not explained by Norton's theorem.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q51",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem is NOT applicable in networks containing:",
+      "options": {
+        "A": "Non-linear elements",
+        "B": "Linear dependent voltage sources",
+        "C": "Linear dependent current sources",
+        "D": "Linear transformers"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Non-linear elements violate additivity and homogeneity, so superposition fails.",
+        "B": "Linear dependent voltage sources ARE allowed (they stay active in every step).",
+        "C": "Linear dependent current sources ARE allowed (they stay active in every step).",
+        "D": "Linear transformers obey superposition."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q52",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which of the following theorems is applicable to BOTH linear and non-linear circuits?",
+      "options": {
+        "A": "Superposition",
+        "B": "Thevenin's",
+        "C": "Norton's",
+        "D": "None of these (Tellegen's theorem is applicable)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Superposition requires linearity.",
+        "B": "Thevenin's theorem requires linearity.",
+        "C": "Norton's theorem requires linearity.",
+        "D": "None of the three listed theorems works for non-linear circuits (Tellegen's theorem is the one that works for both)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q53",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The theorem that enables a number of parallel voltage sources (with series impedances) to be combined directly into a single equivalent voltage source is:",
+      "options": {
+        "A": "Compensation theorem",
+        "B": "Reciprocity theorem",
+        "C": "Millman's theorem",
+        "D": "Maxwell's theorem"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Compensation deals with branch impedance changes.",
+        "B": "Reciprocity deals with swapping source and response.",
+        "C": "Millman's theorem combines parallel voltage-source branches directly into V_eq = (Σ Vi/Ri) / (Σ 1/Ri).",
+        "D": "Maxwell's theorem refers to mesh current method."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q54",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "Applying Norton's theorem to the circuit shown (24 V with 4 Ω, 4 A upward source, 4 Ω top resistor, and 8 Ω shunt across terminals a–b), find IN and RN:",
+      "options": {
+        "A": "5 A, 4 Ω",
+        "B": "4 A, 6 Ω",
+        "C": "9 A, 1.6 Ω",
+        "D": "4 A, 3 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Deactivating sources gives RN = (4 + 4) || 8 = 8 || 8 = 4 Ω. Nodal analysis gives Vth = 20 V, so IN = Vth / RN = 20 / 4 = 5 A.",
+        "B": "Wrong values.",
+        "C": "Wrong values.",
+        "D": "Wrong values."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">24V</text><rect x=\"75\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"91\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><circle cx=\"140\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"140\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">4A↑</text><rect x=\"165\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"181\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"213\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"206\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">8Ω</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">RN = 8||8 = 4Ω, Vth = 20V ⇒ IN = 5 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q55",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The superposition theorem can be applied to solve linear networks when the network contains:",
+      "options": {
+        "A": "Two or more voltage sources and no current source only",
+        "B": "Two or more current sources and no voltage source only",
+        "C": "Only one source",
+        "D": "Two or more independent sources of either or both types"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Too restrictive—it works with current sources too.",
+        "B": "Too restrictive—it works with voltage sources too.",
+        "C": "With only one source, superposition is unnecessary.",
+        "D": "Superposition applies to any linear network containing two or more independent voltage sources, current sources, or any mix of both."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q56",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "What is the Thevenin resistance seen from terminals AB of the circuit shown (RPSC AE 2018: reducing to (12/5) Ω in parallel with 12 Ω)?",
+      "options": {
+        "A": "2 Ω",
+        "B": "4 Ω",
+        "C": "8 Ω",
+        "D": "12 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Req = (12/5) || 12 = [(12/5) × 12] / [(12/5) + 12] = (144/5) / (72/5) = 2 Ω.",
+        "B": "4 Ω is twice Rth.",
+        "C": "8 Ω is incorrect.",
+        "D": "12 Ω is one branch alone."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q57",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Thevenin resistance across terminals AB of a network reducing to (2 Ω + 2 Ω) in parallel with 2 Ω is:",
+      "options": {
+        "A": "10/3 Ω",
+        "B": "20/3 Ω",
+        "C": "13/4 Ω",
+        "D": "4/3 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "10/3 Ω is incorrect.",
+        "B": "20/3 Ω is incorrect.",
+        "C": "13/4 Ω is incorrect.",
+        "D": "Rth = (2 + 2) || 2 = 4 || 2 = (4 × 2)/(4 + 2) = 8/6 = 4/3 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q58",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (25 V with 2 Ω on left, RL in middle, 5 V with 2 Ω on right), Norton's equivalent current IN and resistance RN across RL are:",
+      "options": {
+        "A": "10 A and 1 Ω",
+        "B": "15 A and 1 Ω",
+        "C": "15 A and 4 Ω",
+        "D": "10 A and 4 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "10 A subtracts 12.5 - 2.5 instead of adding.",
+        "B": "Shorting RL gives IN = 25/2 + 5/2 = 12.5 + 2.5 = 15 A. Deactivating sources gives RN = 2 || 2 = 1 Ω.",
+        "C": "RN is 1 Ω, not 4 Ω.",
+        "D": "Both values are wrong."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">25V</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2Ω</text><rect x=\"200\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"216\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"10\" fill=\"#000\">RL</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">IN = 25/2 + 5/2 = 15A, RN = 2||2 = 1Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q59",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Thevenin's theorem CANNOT be applied to networks that contain elements which are:",
+      "options": {
+        "A": "Active",
+        "B": "Passive",
+        "C": "Linear",
+        "D": "Non-linear"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Thevenin's theorem applies to active linear networks.",
+        "B": "It applies to passive linear networks.",
+        "C": "Linearity is the exact requirement.",
+        "D": "Thevenin's theorem relies on linearity and fails if the network being simplified contains non-linear elements."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q60",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The open-circuit terminal voltage of a DC source is 24 V, and it drops by 0.6 V when supplying a load current of 1 A. Its Thevenin equivalent is:",
+      "options": {
+        "A": "Vth = 24 V, Rth = 0.6 Ω",
+        "B": "Vth = 23.4 V, Rth = 0.6 Ω",
+        "C": "Vth = 24 V, Rth = 24 Ω",
+        "D": "Vth = 23.4 V, Rth = 23.4 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Open-circuit voltage is Vth = 24 V. Voltage drop ΔV = I·Rth → Rth = 0.6 V / 1 A = 0.6 Ω.",
+        "B": "23.4 V is the loaded terminal voltage, not Vth.",
+        "C": "24 Ω is incorrect.",
+        "D": "23.4 Ω is the load resistance RL, not Rth."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q61",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the resistive ladder shown (PTCUL AE 2012: [(6 || 6) + 5] || 8 + 4 + 2 after shorting the 10 V source), the Thevenin equivalent resistance across a–b is:",
+      "options": {
+        "A": "9.26 Ω",
+        "B": "10 Ω",
+        "C": "10.235 Ω",
+        "D": "11.26 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "9.26 Ω is incorrect.",
+        "B": "6 || 6 = 3 Ω; 3 + 5 = 8 Ω; 8 || 8 = 4 Ω; adding series 4 Ω and 2 Ω gives Rab = 4 + 4 + 2 = 10 Ω.",
+        "C": "10.235 Ω is incorrect.",
+        "D": "11.26 Ω is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q62",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a Thevenin equivalent circuit with Vth = 20 V and Rth = 5 Ω connected to a positive load resistance RL > 0, the current through RL is:",
+      "options": {
+        "A": "Equal to 4 A",
+        "B": "More than 4 A",
+        "C": "Less than 4 A",
+        "D": "0 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "4 A (= 20/5) is the short-circuit current when RL = 0.",
+        "B": "Current can never exceed the short-circuit current of 4 A.",
+        "C": "I = 20 / (5 + RL). For any RL > 0, denominator > 5, so I is strictly less than 4 A.",
+        "D": "Current is non-zero for finite RL."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q63",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "\"In any linear bilateral network, if an EMF E in one branch produces current I in another branch, then the same EMF E placed in the second branch produces the exact same current I in the first branch.\" This is:",
+      "options": {
+        "A": "Compensation theorem",
+        "B": "Superposition theorem",
+        "C": "Reciprocity theorem",
+        "D": "Millman's theorem"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Compensation deals with ΔZ.",
+        "B": "Superposition deals with multiple sources.",
+        "C": "This is the classical statement of the Reciprocity Theorem.",
+        "D": "Millman's theorem combines parallel sources."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q64",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In Thevenin's theorem, to find Zth of a network with only independent sources:",
+      "options": {
+        "A": "Independent current sources are shorted and voltage sources are opened",
+        "B": "All independent voltage and current sources are opened",
+        "C": "All independent voltage and current sources are shorted",
+        "D": "All independent voltage sources are shorted and all independent current sources are opened"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Reverses the deactivation rules.",
+        "B": "Voltage sources must be shorted (0 V), not opened.",
+        "C": "Current sources must be opened (0 A), not shorted.",
+        "D": "Deactivating independent sources sets V = 0 (short circuit) and I = 0 (open circuit)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q65",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a DC circuit, the Thevenin voltage across a load is 15 V and the Norton current is 3 A. The maximum power that can be transferred to the load is:",
+      "options": {
+        "A": "30.25 W",
+        "B": "45 W",
+        "C": "11.25 W",
+        "D": "22.5 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "30.25 W is incorrect.",
+        "B": "45 W (= Vth × IN) omits dividing by 4.",
+        "C": "Rth = Vth / IN = 15 / 3 = 5 Ω. Pmax = Vth² / (4 Rth) = (Vth × IN) / 4 = (15 × 3) / 4 = 11.25 W.",
+        "D": "22.5 W divides by 2 instead of 4."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q66",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "For the AC network shown (UPPCL AE 2015: Zth = (3 + 5) || (2 - j4) Ω, with 20 V and 10∠45° V sources), the Thevenin equivalent across AB is:",
+      "options": {
+        "A": "9.45∠-56° Ω, 20.54∠-124° V",
+        "B": "9.45∠-56° Ω, 20.54∠124° V",
+        "C": "5.526∠-16.16° Ω, 16.879∠171.08° V",
+        "D": "5.526∠-16.16° Ω, 16.879∠-171.08° V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong Zth and Vth.",
+        "B": "Wrong Zth and Vth.",
+        "C": "Wrong phase sign on Vth.",
+        "D": "Zth = 8 || (2 - j4) = 8(2 - j4)/(10 - j4) = 5.526∠-16.16° Ω, and nodal analysis gives Vth = Va - 10∠45° = 16.88∠-171.08° V."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q67",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "If two single-source resistive networks are reciprocal (10 V produces 2 A short-circuit current in circuit 1, so 30 V produces 6 A Norton current with RN = 5 Ω in circuit 2), feeding a parallel 2 Ω and 4 Ω load gives current I through 4 Ω as:",
+      "options": {
+        "A": "7.5 A",
+        "B": "2 A",
+        "C": "Cannot be determined",
+        "D": "7 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "7.5 A is incorrect.",
+        "B": "By reciprocity, IN = 2 × (30/10) = 6 A with RN = 5 Ω. Current division in UPPCL AE 2015 gives I = 6 × (2 / 6) = 2 A.",
+        "C": "It can be uniquely determined by reciprocity.",
+        "D": "7 A is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q68",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a linear two-source circuit solved by superposition (UPPCL AE 2015: source 1 alone gives I1 and source 2 alone gives I2), combining both sources yields current I equal to:",
+      "options": {
+        "A": "2 A",
+        "B": "-2 A",
+        "C": "6 A",
+        "D": "-6 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong sign.",
+        "B": "By superposition, adding the signed individual branch currents from the two independent sources gives I = -2 A.",
+        "C": "Wrong magnitude.",
+        "D": "Wrong magnitude."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q69",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a circuit where an ideal current source is connected directly in series with an open-circuit/unconstrained branch (UPPCL AE 2015), the voltage 'V' across the ideal current source:",
+      "options": {
+        "A": "5 V",
+        "B": "1 V",
+        "C": "9 V",
+        "D": "Cannot be calculated (indeterminate)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "An ideal current source's voltage is set by the external circuit, not fixed internally.",
+        "B": "Cannot be determined without a closed external path.",
+        "C": "Cannot be determined.",
+        "D": "The voltage across an ideal current source can take ANY value demanded by the external circuit; without a defined external impedance path, V cannot be calculated."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q70",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the Thevenin equivalent resistance Rth of a network reducing to (10 Ω || 6 Ω) in series with 3 Ω:",
+      "options": {
+        "A": "6 Ω",
+        "B": "6.25 Ω",
+        "C": "6.75 Ω",
+        "D": "7 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "6 Ω is incorrect.",
+        "B": "6.25 Ω is incorrect.",
+        "C": "Rth = (10 || 6) + 3 = (60 / 16) + 3 = 3.75 + 3 = 6.75 Ω.",
+        "D": "7 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q71",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In a series circuit with a 10 V DC source, a VARIABLE source resistor R, and a FIXED load resistor RL = 3 Ω, what value of R transfers maximum power to RL, and what is that maximum power?",
+      "options": {
+        "A": "6 Ω and 8.33 W",
+        "B": "6 Ω and 16.67 W",
+        "C": "0 Ω and 33.33 W",
+        "D": "0 Ω and 16.67 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Setting R = RL applies ONLY when RL is variable, NOT when source resistance R is variable!",
+        "B": "Wrong R and power.",
+        "C": "Since P_L = [10 / (R + 3)]² × 3 decreases monotonically as R increases, maximum power in fixed RL occurs at minimum R = 0 Ω: P_max = (10/3)² × 3 = 100/3 = 33.33 W.",
+        "D": "16.67 W is half the actual maximum power."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">10V</text><rect x=\"140\" y=\"38\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R (variable)</text><rect x=\"258\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280\" y=\"94\" font-size=\"10\" fill=\"#000\">RL=3Ω</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Variable source R → max power in fixed RL at R = 0Ω (33.33W)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q72",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Determine the Norton equivalent current IN across a load fed by two parallel branches: 20 V with 10 Ω and 10 V with 5 Ω:",
+      "options": {
+        "A": "2 A",
+        "B": "3 A",
+        "C": "4 A",
+        "D": "5 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 A is one branch alone.",
+        "B": "3 A is incorrect.",
+        "C": "Shorting the output terminals gives IN = 20/10 + 10/5 = 2 A + 2 A = 4 A.",
+        "D": "5 A is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q73",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which of the following statements is TRUE about Tellegen's Theorem?",
+      "options": {
+        "A": "It is valid only for linear lumped networks",
+        "B": "Algebraic sum of instantaneous powers in all branches is non-zero",
+        "C": "Algebraic sum of powers delivered by all sources equals algebraic sum of powers absorbed by all elements",
+        "D": "It is not based on Kirchhoff's laws"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "It is valid for non-linear networks too.",
+        "B": "The sum of instantaneous branch powers is strictly ZERO (Σ vk·ik = 0).",
+        "C": "Since Σ vk·ik = 0 at every instant, total power delivered by sources identically equals total power absorbed by elements.",
+        "D": "It is derived directly from KCL and KVL."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q74",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which of the following statements are correct about Norton's Theorem?\n(A) The Norton current source value equals the short-circuit current between the two output terminals.\n(B) Norton resistance is the equivalent resistance between the terminals with all independent sources replaced by their internal resistances.",
+      "options": {
+        "A": "Only A is correct",
+        "B": "Only B is correct",
+        "C": "Both A and B are correct",
+        "D": "Both A and B are incorrect"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Statement B is also correct.",
+        "B": "Statement A is also correct.",
+        "C": "Both (A) and (B) are the exact definitions of Norton's equivalent current IN and resistance RN.",
+        "D": "Both are true."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q75",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the Thevenin equivalent (Vth and Rth) across the 120 Ω resistor of a 100 V source feeding 68 Ω + 100 Ω = 168 Ω in series with 120 Ω:",
+      "options": {
+        "A": "4.16 V, 120 Ω",
+        "B": "41.6 V, 120 Ω",
+        "C": "4.16 V, 70 Ω",
+        "D": "41.67 V, 70 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong Vth and Rth.",
+        "B": "Rth is 70 Ω, not 120 Ω.",
+        "C": "Vth is 41.67 V, not 4.16 V.",
+        "D": "Rth = 168 || 120 = (168 × 120)/288 = 70 Ω. Vth = 100 × (120 / 288) = 41.67 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100V</text><rect x=\"78\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"94\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">68Ω</text><rect x=\"130\" y=\"33\" width=\"34\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"147\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">100Ω</text><rect x=\"183\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"204\" y=\"94\" font-size=\"10\" fill=\"#000\">120Ω</text><circle cx=\"275\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"44\" font-size=\"10\" fill=\"#000\">A</text><circle cx=\"275\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"144\" font-size=\"10\" fill=\"#000\">B</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth = 41.67V, Rth = 168||120 = 70Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q76",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "Two AC sources 110∠0° V (with 6 + j8 Ω) and 90∠0° V (with 6 + j8 Ω) feed a common variable purely resistive load R. Under maximum power transfer, the power absorbed by R is:",
+      "options": {
+        "A": "2200 W",
+        "B": "1250 W",
+        "C": "1000 W",
+        "D": "625 W"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "2200 W is too high.",
+        "B": "1250 W is too high.",
+        "C": "1000 W is too high.",
+        "D": "Zth = (6 + j8) || (6 + j8) = 3 + j4 Ω (|Zth| = 5 Ω). By symmetry, Vth = (110 + 90)/2 = 100 V. For pure R load, R = |Zth| = 5 Ω. Total Z = (3 + 5) + j4 = 8 + j4 Ω (|Z|² = 80). P = (100² / 80) × 5 = 625 W."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"8\" text-anchor=\"middle\" fill=\"#000\">110∠0°</text><circle cx=\"280\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280\" y=\"94\" font-size=\"8\" text-anchor=\"middle\" fill=\"#000\">90∠0°</text><rect x=\"82\" y=\"33\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"102\" y=\"25\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6+j8 Ω</text><rect x=\"198\" y=\"33\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"218\" y=\"25\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">6+j8 Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"10\" fill=\"#000\">R</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth=100V, Zth=3+j4Ω ⇒ R=5Ω, Pmax=625W</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q77",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Thevenin impedance Zth of a network reducing to 6 Ω in parallel with 5 Ω after deactivating independent sources is:",
+      "options": {
+        "A": "30/11 Ω",
+        "B": "30 Ω",
+        "C": "11 Ω",
+        "D": "11/30 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Zth = 6 || 5 = (6 × 5)/(6 + 5) = 30/11 Ω.",
+        "B": "30 Ω omits dividing by 11.",
+        "C": "11 Ω adds 6 + 5 in series.",
+        "D": "11/30 is admittance, not impedance."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q78",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "If more than two point charges exist in electrostatics, which principle is used to determine the net force on a particular charge?",
+      "options": {
+        "A": "Volume charge distribution",
+        "B": "Superposition principle",
+        "C": "Both of the above",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Volume charge distribution applies to continuous charge densities, not discrete point charges.",
+        "B": "By the principle of superposition, the net electrostatic force on a charge is the vector sum of individual Coulomb forces exerted by each other charge independently.",
+        "C": "Only superposition applies to discrete point charges.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q79",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Thevenin resistance at port AB of a circuit reducing to three 4 Ω resistors in parallel is:",
+      "options": {
+        "A": "1 Ω",
+        "B": "1.33 Ω",
+        "C": "1.2 Ω",
+        "D": "1.5 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 Ω would require four 4 Ω resistors in parallel.",
+        "B": "Rth = 4 || 4 || 4 = 4 / 3 = 1.333 Ω ≈ 1.33 Ω.",
+        "C": "1.2 Ω is incorrect.",
+        "D": "1.5 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q80",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A non-ideal AC voltage source Vs has internal impedance Zs. If a purely resistive load RL is chosen to maximize power transferred to it, its value must be:",
+      "options": {
+        "A": "0",
+        "B": "Real part of Zs",
+        "C": "Magnitude of Zs (|Zs|)",
+        "D": "Complex conjugate of Zs"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "RL = 0 absorbs zero power.",
+        "B": "RL = Rs is optimal ONLY if XL can also cancel Xs.",
+        "C": "For a purely resistive load (XL = 0) across complex Zs = Rs + jXs, maximum power occurs when RL = |Zs| = √(Rs² + Xs²).",
+        "D": "A purely resistive load cannot have an imaginary part."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q81",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Thevenin's and Norton's equivalents of a linear network can be found:",
+      "options": {
+        "A": "Only if it contains voltage sources",
+        "B": "Only if it contains current sources",
+        "C": "Only if it contains independent sources without dependent sources",
+        "D": "Even if it contains independent voltage/current sources AND/OR linear dependent sources"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Works with current sources too.",
+        "B": "Works with voltage sources too.",
+        "C": "Linear dependent sources are fully supported (using test source or Voc/Isc).",
+        "D": "Both Thevenin's and Norton's theorems apply to any linear network containing independent and/or linear dependent sources."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q82",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In an AC circuit with source impedance Zs = 20 Ω || j10 Ω, the purely resistive load RL that absorbs maximum power is:",
+      "options": {
+        "A": "4 Ω",
+        "B": "8 Ω",
+        "C": "12 Ω",
+        "D": "8.9 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "4 Ω is only the real part Rs.",
+        "B": "8 Ω is only the imaginary part Xs.",
+        "C": "12 Ω adds 4 + 8 algebraically.",
+        "D": "Zs = (20 × j10)/(20 + j10) = 4 + j8 Ω. For a purely resistive load, RL = |Zs| = √(4² + 8²) = √80 = 8.94 Ω ≈ 8.9 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q83",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "For the circuit shown (28 V with 4 Ω on left, 2 Ω load RL in middle, 7 V with 1 Ω on right), find Norton's current IN across the 2 Ω load:",
+      "options": {
+        "A": "5 A",
+        "B": "1 A",
+        "C": "7 A",
+        "D": "14 A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5 A is incorrect.",
+        "B": "1 A is incorrect.",
+        "C": "7 A is the current from ONE side alone.",
+        "D": "Shorting the 2 Ω load terminals gives IN = 28/4 + 7/1 = 7 A + 7 A = 14 A."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">28V</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">7V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"200\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"216\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">1Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"10\" fill=\"#000\">2Ω(RL)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">IN = 28/4 + 7/1 = 7 + 7 = 14 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q84",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A source with angular frequency ω = 1 rad/s has an internal impedance of 1 Ω in series with 1 H. For maximum power transfer, the load impedance should be:",
+      "options": {
+        "A": "1 Ω in parallel with 1 H",
+        "B": "1 Ω in parallel with 1 F",
+        "C": "1 Ω in series with 1 F",
+        "D": "1 Ω alone"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Inductive load adds to reactance instead of cancelling it.",
+        "B": "1 Ω || 1 F at ω = 1 gives (1 - j1)/2 = 0.5 - j0.5 Ω ≠ 1 - j1 Ω.",
+        "C": "Zs = 1 + j(1×1) = 1 + j1 Ω. Conjugate load ZL = Zs* = 1 - j1 Ω, which at ω = 1 rad/s is 1 Ω in series with C = 1 F (XC = 1/ωC = 1 Ω).",
+        "D": "Pure 1 Ω does not cancel j1 Ω."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q85",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The maximum power that can be transferred to a load RL from a 10 V DC source with 100 Ω internal resistance is:",
+      "options": {
+        "A": "10 W",
+        "B": "0.5 W",
+        "C": "1 W",
+        "D": "0.25 W"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "10 W is too high.",
+        "B": "0.5 W divides by 200 instead of 400.",
+        "C": "1 W is V²/Rth (short-circuit power), not Pmax.",
+        "D": "Pmax = Vth² / (4 Rth) = 10² / (4 × 100) = 100 / 400 = 0.25 W."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q86",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which theorem states that the common voltage across parallel branches with voltage sources V1, V2, V3 and resistances R1, R2, R3 is V = (V1/R1 + V2/R2 + V3/R3) / (1/R1 + 1/R2 + 1/R3)?",
+      "options": {
+        "A": "Millman's theorem",
+        "B": "Rodin's theorem",
+        "C": "Voltage temperance theorem",
+        "D": "Voltage aggregation theorem"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Millman's theorem directly computes the common open-circuit voltage of parallel voltage-source branches as Σ(Vk/Rk) / Σ(1/Rk).",
+        "B": "Not a circuit theorem.",
+        "C": "Not a circuit theorem.",
+        "D": "Not a circuit theorem."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q87",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem can be applied to:",
+      "options": {
+        "A": "Linear bilateral networks only",
+        "B": "Linear unilateral networks only",
+        "C": "Non-linear bilateral networks only",
+        "D": "Non-linear unilateral networks only"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Superposition strictly requires linear bilateral networks.",
+        "B": "Unilateral elements (like diodes) are non-linear.",
+        "C": "Non-linear networks violate superposition.",
+        "D": "Non-linear networks violate superposition."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q88",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "For a transmission line of resistance R and variable reactance X feeding a constant-voltage receiving end, the maximum power transferred is maximized when:",
+      "options": {
+        "A": "X = R",
+        "B": "X = 2R",
+        "C": "X = √3 R",
+        "D": "X = √2 R"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "X = R is incorrect.",
+        "B": "X = 2R is incorrect.",
+        "C": "Maximizing P_max = (V1 V2 / Z) - (V2² R / Z²) with respect to X gives dP/dX = 0 → R² + X² = 4R² → X = √3 R.",
+        "D": "X = √2 R is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q89",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the Thevenin equivalent (Eth and Rth) to the left of terminals A–B for a 12 V source feeding 10 Ω + 10 Ω in series with a 10 Ω shunt resistor across A–B:",
+      "options": {
+        "A": "Eth = 6 V, Rth = 5 Ω",
+        "B": "Eth = 3.5 V, Rth = 4.5 Ω",
+        "C": "Eth = 4 V, Rth = 6.67 Ω",
+        "D": "Eth = 8 V, Rth = 4 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "6 V, 5 Ω ignores one 10 Ω resistor.",
+        "B": "Incorrect.",
+        "C": "Eth = 12 × 10 / (10 + 10 + 10) = 4 V. Rth = (10 + 10) || 10 = 20 || 10 = 20/3 = 6.67 Ω.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"185\" y1=\"40\" x2=\"185\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">12V</text><rect x=\"78\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"94\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><rect x=\"130\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"146\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><rect x=\"178\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"200\" y=\"94\" font-size=\"10\" fill=\"#000\">10Ω</text><circle cx=\"275\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"44\" font-size=\"10\" fill=\"#000\">A</text><circle cx=\"275\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"286\" y=\"144\" font-size=\"10\" fill=\"#000\">B</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Eth = 12×(10/30) = 4V, Rth = 20||10 = 6.67Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q90",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In which of the following systems is it NOT desired to operate at the maximum power transfer condition (50% efficiency)?",
+      "options": {
+        "A": "Electronic communication receivers",
+        "B": "RF/Communication circuits",
+        "C": "Small-signal audio matching circuits",
+        "D": "Electric power systems / bulk electric circuits"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Communication receivers need maximum signal power extraction.",
+        "B": "Impedance matching is essential in RF/communication circuits.",
+        "C": "Small-signal electronics prioritize signal transfer over efficiency.",
+        "D": "In bulk electric power systems, 50% efficiency (losing half the generated power as heat in generators/lines) is unacceptable; power systems operate at >95% efficiency (RL ≫ Rs)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q91",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (BPSC Asstt. Prof. 2015: Rth = 4 kΩ), the value of load resistance R across terminals A–B that absorbs maximum power is:",
+      "options": {
+        "A": "4 kΩ",
+        "B": "4.11 kΩ",
+        "C": "8 kΩ",
+        "D": "9 kΩ"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "By Maximum Power Transfer Theorem, RL = Rth = 4 kΩ.",
+        "B": "4.11 kΩ is incorrect.",
+        "C": "8 kΩ is twice Rth.",
+        "D": "9 kΩ is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q92",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "If the source resistance is 4 Ω, the load resistance connected between terminals P and Q for maximum power transfer is:",
+      "options": {
+        "A": "0 Ω",
+        "B": "2 Ω",
+        "C": "4 Ω",
+        "D": "∞ Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "0 Ω absorbs zero power.",
+        "B": "2 Ω ≠ 4 Ω.",
+        "C": "For maximum power transfer, RL = Rs = 4 Ω.",
+        "D": "∞ Ω draws zero current."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q93",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem requires as many separate sub-circuits to be solved as there are:",
+      "options": {
+        "A": "Independent sources",
+        "B": "Nodes",
+        "C": "Sources + nodes",
+        "D": "Sources + nodes + meshes"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Each independent source is considered one at a time while deactivating all others, requiring N sub-circuits for N independent sources.",
+        "B": "Number of nodes determines nodal equations, not superposition steps.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q94",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A complex non-series-parallel resistive bridge/star-delta network can be easily reduced using:",
+      "options": {
+        "A": "Simple series-parallel rules only",
+        "B": "Star-delta (Star-mesh) transformation",
+        "C": "Maximum power theorem",
+        "D": "Reciprocity theorem"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Non-series-parallel bridges cannot be reduced by series-parallel rules alone.",
+        "B": "Star-delta (generalized Star-mesh) transformation converts bridged/delta sections into reducible series-parallel equivalents.",
+        "C": "MPT is for finding max power, not simplifying general bridges.",
+        "D": "Reciprocity does not simplify bridge resistance."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q95",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Tellegen's theorem is applicable to:",
+      "options": {
+        "A": "Linear networks only",
+        "B": "Non-linear networks only",
+        "C": "Linear and non-linear passive networks only",
+        "D": "Linear, non-linear, passive or active, and time-varying/time-invariant lumped networks"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Also applies to non-linear networks.",
+        "B": "Also applies to linear networks.",
+        "C": "Also applies to active networks.",
+        "D": "Tellegen's theorem holds for EVERY lumped network satisfying KCL and KVL."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q96",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A source vs(t) = cos(100πt) has internal impedance (4 + j3) Ω. To extract maximum power, a purely resistive load RL must have the value:",
+      "options": {
+        "A": "3 Ω",
+        "B": "5 Ω",
+        "C": "4 Ω",
+        "D": "7 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "3 Ω is Xs alone.",
+        "B": "For a purely resistive load across Zs = 4 + j3 Ω, RL = |Zs| = √(4² + 3²) = 5 Ω.",
+        "C": "4 Ω is Rs alone.",
+        "D": "7 Ω adds 4 + 3 algebraically."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q97",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a series circuit with a fixed 3 Ω load resistor and a variable source resistor R, the value of R required to transfer maximum power to the 3 Ω load is:",
+      "options": {
+        "A": "0 Ω",
+        "B": "1 Ω",
+        "C": "2 Ω",
+        "D": "4 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Minimizing series source resistance to R = 0 Ω maximizes current I = V / (R + 3) and therefore maximizes power I²(3) in the fixed 3 Ω load.",
+        "B": "Any R > 0 reduces load current and load power.",
+        "C": "Any R > 0 reduces load power.",
+        "D": "Any R > 0 reduces load power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q98",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (30 V with 1 kΩ resistor, 20 mA downward current source, feeding output terminals A–B), the Norton short-circuit current between A and B is:",
+      "options": {
+        "A": "12 mA",
+        "B": "5 mA",
+        "C": "1 mA",
+        "D": "10 mA"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "12 mA is incorrect.",
+        "B": "5 mA is incorrect.",
+        "C": "1 mA is incorrect.",
+        "D": "Shorting A–B puts 30 V directly across 1 kΩ, supplying 30 mA into the node. Since 20 mA leaves downward through the current source, Isc = 30 mA - 20 mA = 10 mA."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q99",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A system is linear if and only if it satisfies:",
+      "options": {
+        "A": "Principle of superposition only",
+        "B": "Principle of homogeneity only",
+        "C": "Both superposition and homogeneity",
+        "D": "Neither"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Both are required.",
+        "B": "Both are required.",
+        "C": "Linearity is strictly defined by satisfying both additivity (superposition) and scaling (homogeneity).",
+        "D": "Both are required."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q100",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The Norton resistance RN of a circuit reducing to (4 Ω || 12 Ω) in series with 1 Ω is:",
+      "options": {
+        "A": "17 Ω",
+        "B": "3 Ω",
+        "C": "4 Ω",
+        "D": "0.9 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "17 Ω adds 4 + 12 + 1 in series.",
+        "B": "3 Ω is (4 || 12) alone, forgetting the series 1 Ω.",
+        "C": "RN = Rth = (4 || 12) + 1 = (48/16) + 1 = 3 + 1 = 4 Ω.",
+        "D": "0.9 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q101",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Maximum power transfer theorem states that an AC source with Thevenin impedance Zth delivers maximum average power to load impedance ZL when:",
+      "options": {
+        "A": "Zth = ZL",
+        "B": "Zth ≠ ZL",
+        "C": "ZL = Zth*",
+        "D": "Zth = 2 ZL"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Zth = ZL does not cancel reactance.",
+        "B": "Inequality does not guarantee conjugate match.",
+        "C": "Maximum average AC power transfer requires complex conjugate matching: ZL = Zth*.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q102",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a sinusoidal steady-state AC system, maximum average power is delivered to load ZL when:",
+      "options": {
+        "A": "ZL = Z_Thevenin",
+        "B": "ZL = Z*_Thevenin",
+        "C": "ZL is unrelated to Z_Thevenin",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Reactances add instead of cancelling.",
+        "B": "Complex conjugate matching (ZL = Z*_Thevenin) cancels net reactance and matches real parts.",
+        "C": "ZL directly depends on Z_Thevenin.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q103",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "At ω = 5 rad/s, a circuit's Thevenin impedance is Zth = (2.38 - j0.667) Ω. Its minimal physical realization consists of a:",
+      "options": {
+        "A": "Resistor and capacitor",
+        "B": "Resistor, capacitor, and inductor",
+        "C": "Resistor and inductor",
+        "D": "Capacitor and inductor"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A positive real part (2.38 Ω) represents a resistor and a negative imaginary part (-j0.667 Ω) represents a capacitor.",
+        "B": "Three elements are not minimal.",
+        "C": "An inductor has a POSITIVE imaginary part (+jXL).",
+        "D": "Missing the resistive part (2.38 Ω)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q104",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "Pmax is the maximum power transferable through a lossless transmission line. If a series capacitor with degree of compensation k = 1/3 is inserted, the new maximum power transfer is:",
+      "options": {
+        "A": "1.5 Pmax",
+        "B": "3 Pmax",
+        "C": "(2/3) Pmax",
+        "D": "(1/3) Pmax"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Series compensation reduces net reactance to X_new = X(1 - k). Since Pmax = VsVr/X, P_new = Pmax / (1 - k) = Pmax / (1 - 1/3) = (3/2) Pmax = 1.5 Pmax.",
+        "B": "3 Pmax would require k = 2/3.",
+        "C": "(2/3) Pmax multiplies by (1 - k) instead of dividing.",
+        "D": "(1/3) Pmax is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q105",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "A black box containing linear resistors and independent sources delivers I = 1.5 A when load R = 0 Ω, and I = 0.75 A when R = 2 Ω. What is the current I when R = 1 Ω?",
+      "options": {
+        "A": "1 A",
+        "B": "2 A",
+        "C": "3 A",
+        "D": "4 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At R = 0: Isc = Vth/Rth = 1.5 A. At R = 2: Vth/(Rth + 2) = 0.75 A (half of Isc), so Rth + 2 = 2 Rth → Rth = 2 Ω and Vth = 3 V. At R = 1 Ω: I = 3 / (2 + 1) = 1 A.",
+        "B": "2 A exceeds Isc = 1.5 A.",
+        "C": "3 A exceeds Isc.",
+        "D": "4 A exceeds Isc."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q106",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown (HPPSC AE 2019: Rth = [(30 || 60) + 10] || 30 Ω), find the value of RL for maximum power transfer:",
+      "options": {
+        "A": "15 Ω",
+        "B": "20 Ω",
+        "C": "25 Ω",
+        "D": "22 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "30 || 60 = 20 Ω; 20 + 10 = 30 Ω; 30 || 30 = 15 Ω. Thus RL = Rth = 15 Ω.",
+        "B": "20 Ω is 30 || 60 alone.",
+        "C": "25 Ω is incorrect.",
+        "D": "22 Ω is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q107",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a circuit with a 30 V source feeding a 20 Ω–5 Ω voltage divider (and a disconnected/redundant 4 A source having no return path to the output port), Vth across the 5 Ω resistor is:",
+      "options": {
+        "A": "25 V",
+        "B": "6 V",
+        "C": "10 V",
+        "D": "23 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "25 V is the drop across the 20 Ω resistor.",
+        "B": "Since the 4 A source forms no closed loop with the output port, Vth = 30 × 5 / (20 + 5) = 150 / 25 = 6 V.",
+        "C": "10 V is incorrect.",
+        "D": "23 V is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q108",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "The condition(s) required for the superposition principle to be applicable is/are:",
+      "options": {
+        "A": "Linearity (additivity)",
+        "B": "Homogeneity",
+        "C": "Both A and B",
+        "D": "None of these"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Homogeneity is also needed.",
+        "B": "Additivity is also needed.",
+        "C": "Both linearity (additivity) and homogeneity are required for superposition.",
+        "D": "Both apply."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q109",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the Norton resistance RN at terminals a–b for the circuit shown (V = 10 V, R1 = 9 Ω, R2 = 18 Ω shunt, R3 = 4 Ω series):",
+      "options": {
+        "A": "50 Ω",
+        "B": "25 Ω",
+        "C": "10 Ω",
+        "D": "20 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "50 Ω is incorrect.",
+        "B": "25 Ω is incorrect.",
+        "C": "Shorting V gives RN = (9 || 18) + 4 = (162/27) + 4 = 6 + 4 = 10 Ω.",
+        "D": "20 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">10V</text><rect x=\"78\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"94\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R1=9Ω</text><rect x=\"143\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"136\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">R2=18Ω</text><rect x=\"195\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"211\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R3=4Ω</text><circle cx=\"280\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"290\" y=\"44\" font-size=\"10\" fill=\"#000\">a</text><circle cx=\"280\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"290\" y=\"144\" font-size=\"10\" fill=\"#000\">b</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">RN = (9 || 18) + 4 = 6 + 4 = 10 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q110",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A 10 V DC source with internal resistance 10 Ω is delivering maximum power to a matched load resistor (RL = 10 Ω). What is the power LOST in the internal resistance?",
+      "options": {
+        "A": "5 W",
+        "B": "2.5 W",
+        "C": "20 W",
+        "D": "10 W"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "5 W is the TOTAL power generated by the 10 V source (10 × 0.5 A).",
+        "B": "At RL = Rs = 10 Ω, I = 10 / 20 = 0.5 A. Power lost in Rs = I² Rs = 0.5² × 10 = 2.5 W (equal to Pmax delivered to RL).",
+        "C": "20 W is incorrect.",
+        "D": "10 W is the short-circuit loss."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q111",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which of the following statements is INCORRECT?",
+      "options": {
+        "A": "Superposition theorem is useful for both linear and non-linear circuit analysis",
+        "B": "Thevenin's equivalent consists of one voltage source in series with an impedance",
+        "C": "Norton's equivalent consists of one current source in parallel with an impedance",
+        "D": "For purely resistive source and load, maximum power occurs when RL = Rs"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "INCORRECT statement: Superposition theorem applies ONLY to linear circuits and NEVER to non-linear circuits.",
+        "B": "True statement.",
+        "C": "True statement.",
+        "D": "True statement."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q112",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Maximum power is delivered from an AC source to a purely resistive load when the magnitude of the source impedance |Zs| is equal to:",
+      "options": {
+        "A": "Half of the load resistance",
+        "B": "Double the load resistance",
+        "C": "The load resistance RL",
+        "D": "Zero"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Half is incorrect.",
+        "B": "Double is incorrect.",
+        "C": "For a purely resistive variable load RL, maximum power occurs when RL = |Zs|.",
+        "D": "Zero applies only if Zs itself is variable (not RL)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q113",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Norton's theorem when applied to a DC circuit results in:",
+      "options": {
+        "A": "A current source alone",
+        "B": "A voltage source alone",
+        "C": "A current source with a resistance in parallel",
+        "D": "A voltage source with a resistance in series"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Omits parallel resistance.",
+        "B": "That is an ideal voltage source.",
+        "C": "Norton's equivalent is a single current source IN in parallel with resistance RN.",
+        "D": "That is Thevenin's equivalent."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q114",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Superposition theorem is valid for:",
+      "options": {
+        "A": "Linear circuits",
+        "B": "Non-linear circuits",
+        "C": "Both linear and non-linear circuits",
+        "D": "Non-linear active circuits"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Superposition theorem is strictly valid for linear bilateral circuits.",
+        "B": "Fails for non-linear circuits.",
+        "C": "Fails for non-linear circuits.",
+        "D": "Fails for non-linear circuits."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q115",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "In the bridged resistive network shown (BHEL ET 2019: converting the delta loop into star yields Req ≈ 3.27 Ω), the value of load resistance R for maximum power transfer is:",
+      "options": {
+        "A": "1.73 Ω",
+        "B": "3.27 Ω",
+        "C": "3.64 Ω",
+        "D": "1.21 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1.73 Ω is incorrect.",
+        "B": "Applying delta-star transformation to the inner bridge loop yields Rth = 3.27 Ω, so R = 3.27 Ω for maximum power transfer.",
+        "C": "3.64 Ω is incorrect.",
+        "D": "1.21 Ω is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q116",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "If Pm is the total power supplied by the source at maximum power transfer (DMRC AM 2016 convention), the power loss in the internal source resistance is:",
+      "options": {
+        "A": "Pm / 4",
+        "B": "Pm / 2",
+        "C": "3Pm / 4",
+        "D": "Pm / 8"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Pm/4 is incorrect.",
+        "B": "At maximum power transfer, efficiency is 50%, meaning half of total source power (Pm/2) is lost internally and half is delivered to the load. (Note: if Pm denotes load power, internal loss equals Pm.)",
+        "C": "3Pm/4 is incorrect.",
+        "D": "Pm/8 is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q117",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the two-branch circuit shown (UPPCL AE 2019: Rth = 5 || 5 = 2.5 Ω, Vth = 5.5 V), find the maximum power transferred to variable load R:",
+      "options": {
+        "A": "3.025 W",
+        "B": "3.25 W",
+        "C": "2.151 W",
+        "D": "5.203 W"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Pmax = Vth² / (4 Rth) = (5.5)² / (4 × 2.5) = 30.25 / 10 = 3.025 W.",
+        "B": "3.25 W is incorrect.",
+        "C": "2.151 W is incorrect.",
+        "D": "5.203 W is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q118",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "In the dependent-source network shown (UPPCL AE 2019: 2 A source, 20i dependent source, and 2 Ω output resistor giving I2 = 42/25 A), determine Vth across AB:",
+      "options": {
+        "A": "33.6 V",
+        "B": "63.3 V",
+        "C": "3.36 V",
+        "D": "6.33 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "33.6 V is off by 10.",
+        "B": "63.3 V is incorrect.",
+        "C": "Solving the mesh/KVL equations yields I2 = 42/25 A = 1.68 A, so Vth = 2 Ω × 1.68 A = 3.36 V.",
+        "D": "6.33 V is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q119",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "\"Any two-terminal linear bilateral DC network can be replaced by an equivalent circuit consisting of a current source and a parallel resistor.\" This is the statement of:",
+      "options": {
+        "A": "Norton's theorem",
+        "B": "Thevenin's theorem",
+        "C": "Millman's theorem",
+        "D": "Superposition theorem"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Norton's theorem replaces a linear two-terminal network with IN in parallel with RN.",
+        "B": "Thevenin's theorem uses Vth in series with Rth.",
+        "C": "Millman's theorem combines parallel branches.",
+        "D": "Superposition sums individual source effects."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q120",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a circuit with a 6 mA current source, R1 = 6 kΩ, R2 = 6 kΩ, and a 9 V battery, using superposition the total current I2 through R2 is:",
+      "options": {
+        "A": "2.25 mA",
+        "B": "3.75 μA",
+        "C": "2.25 μA",
+        "D": "3.75 mA"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "2.25 mA subtracts 3 - 0.75 instead of adding.",
+        "B": "Units are mA, not μA.",
+        "C": "Units and value are wrong.",
+        "D": "6 mA source alone gives I2' = 6 mA × 6k/(6k+6k) = 3 mA; 9 V source alone gives I2'' = 9 / 12k = 0.75 mA in the same direction. Total I2 = 3 + 0.75 = 3.75 mA."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q121",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown (UPPCL AE 2019: RN = (8 + 4 + 8) || 5 = 4 Ω, and total source current 5 A dividing through 4/(4+8+8)), find RN and iN at terminals a–b:",
+      "options": {
+        "A": "RN = 3.53 Ω, iN = 0.71 A",
+        "B": "RN = 4 Ω, iN = 1 A",
+        "C": "RN = 12 Ω, iN = 2 A",
+        "D": "RN = 5 Ω, iN = 2 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Deactivating independent sources gives RN = 20 || 5 = 4 Ω. Shorting a–b gives iN = 5 A × (4 / 20) = 1 A.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q122",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "Find Vth and Rth to the left of terminals a–b for the circuit shown (32 V with 4 Ω, 12 Ω shunt with 2 A upward source, and 1 Ω series resistor):",
+      "options": {
+        "A": "Rth = 12 Ω, Vth = 32 V",
+        "B": "Rth = 13 Ω, Vth = 24 V",
+        "C": "Rth = 4 Ω, Vth = 30 V",
+        "D": "Rth = 4 Ω, Vth = 32 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Wrong values.",
+        "B": "Wrong values.",
+        "C": "Rth = 1 + (4 || 12) = 1 + 3 = 4 Ω. Converting 2 A || 12 Ω to 24 V + 12 Ω: loop current I = (32 - 24)/(4 + 12) = 0.5 A → Vth = 24 + 12(0.5) = 30 V.",
+        "D": "Vth is 30 V, not 32 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">32V</text><rect x=\"78\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"94\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"143\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"136\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">12Ω</text><rect x=\"195\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"211\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">1Ω</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">With 2A↑ across 12Ω: Rth = 1 + (4||12) = 4Ω, Vth = 30V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q123",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "In a dependent-source network across terminals x–y (after shorting the 20 V independent source, a 1 A test current enters node with dependent source 5ia giving ia = -1/4 A and V = 2ia = -1/2 V), find Rth:",
+      "options": {
+        "A": "+1/2 Ω",
+        "B": "-1/2 Ω",
+        "C": "1 Ω",
+        "D": "2 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Misses the negative sign caused by the dependent source.",
+        "B": "With 1 A test current, KCL gives 1 + 5ia = ia → ia = -1/4 A, and V = 2ia = -1/2 V. Hence Rth = V / I = -1/2 Ω (negative resistance is possible with dependent sources).",
+        "C": "1 Ω is incorrect.",
+        "D": "2 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q124",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In a resistive network reducing to (10 Ω || 10 Ω) in series with 10 Ω, maximum power will be transferred when load RL equals:",
+      "options": {
+        "A": "5 Ω",
+        "B": "15 Ω",
+        "C": "20 Ω",
+        "D": "25 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "5 Ω is (10 || 10) alone, omitting the series 10 Ω.",
+        "B": "Rth = (10 || 10) + 10 = 5 + 10 = 15 Ω. Thus RL = 15 Ω.",
+        "C": "20 Ω is incorrect.",
+        "D": "25 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q125",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Which network theorem finds the voltage and current in a restricted portion of a linear network by replacing the rest of the network with a single equivalent voltage source in series with an impedance?",
+      "options": {
+        "A": "Compensation theorem",
+        "B": "Norton's theorem",
+        "C": "Substitution theorem",
+        "D": "Thevenin's theorem"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Compensation deals with impedance changes.",
+        "B": "Norton's theorem uses a current source in parallel.",
+        "C": "Substitution replaces a branch with an equivalent source of its known V or I.",
+        "D": "Thevenin's theorem replaces any linear active network at a terminal pair with a single equivalent voltage source Vth in series with Zth."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q126",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A network is said to be linear if and only if:",
+      "options": {
+        "A": "The response is proportional to excitation only",
+        "B": "The principle of superposition applies only",
+        "C": "The principle of homogeneity applies only",
+        "D": "Both principles of superposition and homogeneity apply"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Proportionality alone is homogeneity; additivity is also needed.",
+        "B": "Homogeneity is also required.",
+        "C": "Superposition (additivity) is also required.",
+        "D": "A network is linear if and only if it satisfies BOTH superposition (additivity) and homogeneity (scaling)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q127",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Consider the following statements:\n1. Network theorems are not derivable from Kirchhoff's laws.\n2. To get Norton current, one has to short the current source.\n3. Thevenin's theorem is suitable for circuits involving voltage sources and series connections.\nWhich is/are correct?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1 only",
+        "C": "2 only",
+        "D": "3 only"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Statements 1 and 2 are false.",
+        "B": "Statement 1 is false: network theorems ARE derived from KCL, KVL, and Ohm's law.",
+        "C": "Statement 2 is false: to get IN, you short the OUTPUT LOAD terminals (not the internal current source).",
+        "D": "Only statement 3 is correct."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q128",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "What are the Thevenin equivalent Vth and Rth across the 120 Ω resistor of a 100 V source with 168 Ω in series and 120 Ω in parallel?",
+      "options": {
+        "A": "4.16 V and 120 Ω",
+        "B": "41.67 V and 120 Ω",
+        "C": "4.16 V and 70 Ω",
+        "D": "41.67 V and 70 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong values.",
+        "B": "Rth is 70 Ω, not 120 Ω.",
+        "C": "Vth is 41.67 V.",
+        "D": "Rth = 168 || 120 = 70 Ω; Vth = 100 × 120 / (168 + 120) = 41.67 V."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q129",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "What value of load resistance R allows maximum power dissipation in a circuit whose Thevenin resistance is (20 Ω || 10 Ω) + 5 Ω?",
+      "options": {
+        "A": "11.66 Ω",
+        "B": "10.33 Ω",
+        "C": "8.33 Ω",
+        "D": "7.66 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Rth = (20 || 10) + 5 = (200/30) + 5 = 6.67 + 5 = 11.67 Ω ≈ 11.66 Ω. Hence R = 11.66 Ω.",
+        "B": "10.33 Ω is incorrect.",
+        "C": "8.33 Ω is incorrect.",
+        "D": "7.66 Ω is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q130",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "For the resistive ladder shown (50 V with 5 Ω, 5 Ω shunt, 2.5 Ω series, and 5 Ω output shunt across A–B), Voc and Req at terminals A–B are respectively:",
+      "options": {
+        "A": "6.25 V and 2.5 Ω",
+        "B": "12.5 V and 5 Ω",
+        "C": "6.2 V and 5 Ω",
+        "D": "12.5 V and 2.5 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "6.25 V is half of Voc.",
+        "B": "Req is 2.5 Ω, not 5 Ω.",
+        "C": "Both values are wrong.",
+        "D": "Rth = [(5 || 5) + 2.5] || 5 = (2.5 + 2.5) || 5 = 5 || 5 = 2.5 Ω. Nodal analysis gives V1 = 75/4 = 18.75 V → Voc = 18.75 × 5/(2.5 + 5) = 12.5 V."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q131",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "Statement (I): Two ideal current sources with different currents I1 and I2 cannot be connected in series.\nStatement (II): Superposition theorem cannot be applied to calculate power.",
+      "options": {
+        "A": "Both (I) and (II) are true and (II) explains (I)",
+        "B": "Both (I) and (II) are true, but (II) does NOT explain (I)",
+        "C": "(I) is true, (II) is false",
+        "D": "(I) is false, (II) is true"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Statement (II) does not explain why two unequal ideal current sources violate KCL in series.",
+        "B": "Both statements are individually true (unequal series current sources violate KCL at their junction, and ESE 2018 keyed B), with (II) not explaining (I).",
+        "C": "ESE 2018 keyed B.",
+        "D": "Statement (I) is true."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q132",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "For the AC network shown (ESE 2018: Yth = 1 + 1/(1+j1) + 1/(1+j3) = (6 - j2)/5 S), for maximum power transfer to load ZL across X–X, ZL should be:",
+      "options": {
+        "A": "(3 - j)/4 Ω",
+        "B": "(3 + j)/4 Ω",
+        "C": "3j/4 Ω",
+        "D": "(-3 - j)/4 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Zth = 1 / Yth = 5 / (6 - j2) = (30 + j10) / 40 = (3 + j)/4 Ω. For maximum power transfer, ZL = Zth* = (3 - j)/4 Ω.",
+        "B": "(3 + j)/4 Ω is Zth itself, forgetting to take the complex conjugate.",
+        "C": "Omits the real part.",
+        "D": "Negative resistance is unphysical here."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q133",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Hard",
+      "question": "In an AC circuit (ω = 10 rad/s, RL = 5 Ω in series with L = 0.5 H, shunted by tuning capacitor C across the load), find C so the combined load becomes purely resistive for maximum power transfer:",
+      "options": {
+        "A": "0.1 μF",
+        "B": "0.01 F",
+        "C": "0.001 F",
+        "D": "0.01 μF"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.1 μF is off by 10⁵.",
+        "B": "XL = ωL = 10 × 0.5 = 5 Ω. Setting the imaginary part of Z_load = (-jXC) || (RL + jXL) to zero gives XC = (RL² + XL²)/XL = (25 + 25)/5 = 10 Ω → C = 1/(ω·XC) = 1/(10 × 10) = 0.01 F.",
+        "C": "0.001 F is off by 10.",
+        "D": "0.01 μF is off by 10⁶."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q134",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Consider the following statements for Norton's theorem:\n1. Short the branch terminals where load current is to be calculated.\n2. Obtain the short-circuit current IN through this shorted branch.\n3. Develop Norton's equivalent by connecting IN in SERIES with RN.\nWhich statements are correct?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1 and 3 only",
+        "C": "1 and 2 only",
+        "D": "2 and 3 only"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Statement 3 is false (RN is in PARALLEL with IN, not series).",
+        "B": "Statement 3 is false.",
+        "C": "Statements 1 and 2 accurately describe finding IN, while statement 3 is false because RN must be in PARALLEL with IN.",
+        "D": "Statement 3 is false."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q135",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Thevenin's equivalent circuit consists of a:",
+      "options": {
+        "A": "Current source and series impedance",
+        "B": "Voltage source and series impedance",
+        "C": "Voltage source and shunt impedance",
+        "D": "Current source and shunt impedance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Thevenin's equivalent consists of an open-circuit voltage source Vth in series with equivalent impedance Zth.",
+        "C": "Shunt impedance across an ideal voltage source is redundant.",
+        "D": "That is Norton's equivalent."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q136",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Moderate",
+      "question": "The maximum power is delivered from a voltage source to a FIXED load resistance RL when the VARIABLE source resistance Rs is:",
+      "options": {
+        "A": "Greater than the load resistance",
+        "B": "Equal to zero",
+        "C": "Less than the load resistance (non-zero)",
+        "D": "Equal to the load resistance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Higher Rs wastes more power and reduces load current.",
+        "B": "When SOURCE resistance Rs is varied (with fixed RL), P_L = V² RL / (Rs + RL)² is strictly maximized when Rs = 0 Ω!",
+        "C": "Rs = 0 beats any non-zero Rs.",
+        "D": "Rs = RL maximizes power ONLY when RL is varied (with fixed Rs), NOT when Rs is varied!"
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q137",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A linear network with fixed internal resistance delivers maximum power to a variable load resistance RL when RL is:",
+      "options": {
+        "A": "Greater than Norton resistance",
+        "B": "Equal to Thevenin's equivalent resistance of the network",
+        "C": "Less than source resistance",
+        "D": "Less than Norton resistance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Greater than RN gives lower power.",
+        "B": "By Maximum Power Transfer Theorem, when RL is varied, maximum power occurs at RL = Rth (= RN).",
+        "C": "Less than Rs gives lower power.",
+        "D": "Less than RN gives lower power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q138",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A voltage source–series resistance combination is equivalent to a current source–parallel resistance combination if and only if:\n1. Their open-circuit voltages are equal.\n2. Their short-circuit currents are equal.\n3. Their internal resistances are equal.\nWhich statements are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "1 and 3 only",
+        "C": "2 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Statement 3 is also necessary (RN = Rth).",
+        "B": "Statement 2 is also necessary (IN = Vth/Rth).",
+        "C": "Statement 1 is also necessary (Vth = IN·RN).",
+        "D": "All three conditions (1, 2, and 3) hold simultaneously for exact Thevenin–Norton equivalence."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q139",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A circuit has an ideal 15 V voltage source with three 15 Ω resistors connected in parallel across the source. What Norton resistance RN would a load see across the source terminals?",
+      "options": {
+        "A": "0 Ω",
+        "B": "45 Ω",
+        "C": "15 Ω",
+        "D": "5 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Deactivating the ideal 15 V voltage source replaces it with a 0 Ω short circuit directly across the load terminals—shorting out all three 15 Ω resistors—so RN = 0 Ω!",
+        "B": "45 Ω adds them in series.",
+        "C": "15 Ω is one resistor.",
+        "D": "5 Ω (= 15/3) forgets that the ideal voltage source becomes a short circuit across the terminals."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q140",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "A 100 V DC source is connected in series with R1 = 10 Ω, R2 = 10 Ω, and R3 = 20 Ω. A load is placed in parallel with R3. Determine the Thevenin voltage Vth seen by the load:",
+      "options": {
+        "A": "100 V",
+        "B": "50 V",
+        "C": "25 V",
+        "D": "10 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "100 V is the full source voltage.",
+        "B": "With the load removed, Vth is the voltage across R3: Vth = 100 × [20 / (10 + 10 + 20)] = 100 × (20/40) = 50 V.",
+        "C": "25 V is the drop across R1 or R2.",
+        "D": "10 V is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q141",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Norton's theorem states that a complex linear network connected to a load can be replaced by an equivalent impedance:",
+      "options": {
+        "A": "In series with a current source",
+        "B": "In parallel with a voltage source",
+        "C": "In series with a voltage source",
+        "D": "In parallel with a current source"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Series impedance with a current source is not Norton's equivalent.",
+        "B": "Parallel impedance with a voltage source is not Norton's equivalent.",
+        "C": "Series impedance with a voltage source is Thevenin's theorem.",
+        "D": "Norton's theorem replaces the network with an equivalent impedance ZN in parallel with a current source IN."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q142",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "Find the value of load resistance R (in ohms) required for maximum power transfer in the circuit with 25 V, 5 Ω, 20 Ω shunt, and 4 Ω series:",
+      "options": {
+        "A": "2 Ω",
+        "B": "4 Ω",
+        "C": "8 Ω",
+        "D": "16 Ω"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 Ω is incorrect.",
+        "B": "4 Ω is (5 || 20) alone.",
+        "C": "Rth = (5 || 20) + 4 = 4 + 4 = 8 Ω, so R = 8 Ω for maximum power transfer.",
+        "D": "16 Ω is twice Rth."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q143",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "When a linear circuit is represented by its Thevenin equivalent and its Norton equivalent:",
+      "options": {
+        "A": "Norton resistance < Thevenin resistance",
+        "B": "Norton resistance = Thevenin resistance",
+        "C": "Norton resistance > Thevenin resistance",
+        "D": "Cannot comment"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "They are strictly equal.",
+        "B": "Both equivalents represent the exact same terminal impedance seen looking back into the deactivated network, so RN = Rth always.",
+        "C": "They are strictly equal.",
+        "D": "They are always identically equal."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_NT_Q144",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "For the circuit shown (50 V with 10 Ω on left, 100 V with 15 Ω on right, open output terminals in the middle), the Thevenin equivalent parameters Rth and Vth are:",
+      "options": {
+        "A": "Rth = 3.75 Ω; Vth = 62.5 V",
+        "B": "Rth = 25 Ω; Vth = 50 V",
+        "C": "Rth = 6 Ω; Vth = 70 V",
+        "D": "Rth = 6 Ω; Vth = 50 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Wrong values.",
+        "B": "25 Ω adds 10 + 15 in series instead of parallel.",
+        "C": "Rth = 10 || 15 = 150/25 = 6 Ω. By KCL/Millman's theorem: (Vth - 50)/10 + (Vth - 100)/15 = 0 → 3Vth - 150 + 2Vth - 200 = 0 → 5Vth = 350 → Vth = 70 V.",
+        "D": "Vth is 70 V, not 50 V."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">50V</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><rect x=\"200\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"216\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">15Ω</text><circle cx=\"160\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"160\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vth = 70V, Rth = 10||15 = 6Ω</text></svg>",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_NT_R1",
+      "subject": "Network Theory",
+      "matter": "The Maximum Power Transfer Theorem has three distinct exam cases depending on what is adjustable. For a variable DC load, set RL = Rth; for a variable complex AC load, set ZL = Zth* (complex conjugate); and for a purely resistive variable load across an AC source Zs, set RL = |Zs| = √(Rs² + Xs²).",
+      "exam_link": "MPT Cases: Variable DC RL → RL = Rth; Variable AC ZL → ZL = Zth*; Purely resistive RL on AC → RL = |Zs|; Pmax = Vth²/(4 Rth).",
+      "count": 15,
+      "sourceQuestion": "A non-ideal AC voltage source Vs has internal impedance Zs. If a purely resistive load RL is chosen to maximize power transferred to it, its value must be:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R2",
+      "subject": "Network Theory",
+      "matter": "A classic PSC/ESE trap asks what value of SOURCE resistance Rs maximizes power in a FIXED load RL. Because load power P_L = V²RL / (Rs + RL)² strictly decreases as Rs grows, maximum power is achieved when source resistance Rs = 0 Ω—NOT Rs = RL!",
+      "exam_link": "TRAP ALERT: Variable RL (fixed Rs) → RL = Rs (50% efficiency). Variable Rs (fixed RL) → Rs = 0 Ω!",
+      "count": 3,
+      "sourceQuestion": "The maximum power is delivered from a voltage source to a FIXED load resistance RL when the VARIABLE source resistance Rs is:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R3",
+      "subject": "Network Theory",
+      "matter": "At the maximum power transfer condition (RL = Rth), half of the source's power is dissipated as heat inside the internal resistance Rth and only half reaches the load—giving an efficiency of exactly 50%. This is why impedance matching is used in communication/electronic circuits, but NEVER desired in bulk electric power systems.",
+      "exam_link": "Efficiency at Maximum Power Transfer = 50% (Not desired in bulk electric power systems).",
+      "count": 4,
+      "sourceQuestion": "When a source is delivering maximum power to a matched load (RL = Rth), the efficiency of power transfer is always:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R4",
+      "subject": "Network Theory",
+      "matter": "Thevenin's theorem replaces any linear two-terminal network with an open-circuit voltage source Vth in series with Zth, while Norton's theorem replaces it with a short-circuit current source IN in parallel with ZN. Both impedances are identically equal (ZN = Zth), found by shorting independent voltage sources and opening independent current sources (keeping dependent sources intact).",
+      "exam_link": "Thevenin: Vth in SERIES with Zth. Norton: IN in PARALLEL with ZN. ZN = Zth; Vth = IN·RN; Pmax = (Vth·IN)/4.",
+      "count": 16,
+      "sourceQuestion": "A voltage source–series resistance combination is equivalent to a current source–parallel resistance combination if and only if:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R5",
+      "subject": "Network Theory",
+      "matter": "Superposition theorem applies exclusively to linear bilateral networks (obeying both additivity and homogeneity) with two or more independent sources, requiring one sub-circuit per independent source. It works for AC, DC, voltage, and current, but CANNOT be applied directly to power because power (I²R) is non-linear.",
+      "exam_link": "Superposition = Linear bilateral ONLY (Additivity + Homogeneity). NEVER for Power! Works for AC & DC.",
+      "count": 12,
+      "sourceQuestion": "The superposition principle CANNOT be applied directly for:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R6",
+      "subject": "Network Theory",
+      "matter": "Tellegen's theorem states that at any instant, the algebraic sum of powers across all branches of any lumped network is zero (Σ vk·ik = 0), meaning total power delivered equals total power absorbed. Because it depends solely on KCL and KVL, it is the ONLY theorem valid for linear, non-linear, active, passive, time-varying, and time-invariant networks alike.",
+      "exam_link": "Tellegen's Theorem (Σ vk·ik = 0): Valid for ALL lumped networks (linear/non-linear, active/passive, time-varying/invariant).",
+      "count": 5,
+      "sourceQuestion": "Which of the following theorems can be applied to ANY lumped network—linear or non-linear, active or passive, time-variant or time-invariant?"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R7",
+      "subject": "Network Theory",
+      "matter": "Reciprocity theorem states that in a single-source linear bilateral passive network, interchanging the positions of the excitation source and zero-impedance detector leaves the ratio of excitation to response unchanged (V1/I2 = V2/I1). This directly explains why swapping the battery and galvanometer in a balanced Wheatstone bridge keeps it balanced.",
+      "exam_link": "Reciprocity Theorem: Linear bilateral single-source network → swap source & detector → V/I ratio unchanged (balanced bridge stays balanced).",
+      "count": 4,
+      "sourceQuestion": "In a balanced Wheatstone bridge, if the positions of the detector and the source are interchanged, the bridge remains balanced. This is explained by:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R8",
+      "subject": "Network Theory",
+      "matter": "Millman's theorem provides a fast shortcut to combine any number of parallel voltage-source branches (Vk in series with Rk) into a single equivalent voltage source Veq in series with Req = 1 / Σ(1/Rk).",
+      "exam_link": "Millman's Theorem: Veq = (V1/R1 + V2/R2 + ... + Vn/Rn) / (1/R1 + 1/R2 + ... + 1/Rn).",
+      "count": 2,
+      "sourceQuestion": "Which theorem states that the common voltage across parallel branches with voltage sources V1, V2, V3 and resistances R1, R2, R3 is V = (V1/R1 + V2/R2 + V3/R3) / (1/R1 + 1/R2 + 1/R3)?"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R9",
+      "subject": "Network Theory",
+      "matter": "For an AC transmission line of resistance R and variable reactance X, the maximum receiving-end power is maximized when X = √3 R. Adding series capacitive compensation with degree k reduces net reactance to X(1 - k), boosting maximum transferable power by a factor of 1 / (1 - k).",
+      "exam_link": "Transmission line max power: Optimal X = √3 R. With series compensation k: P_new = Pmax / (1 - k).",
+      "count": 3,
+      "sourceQuestion": "For a transmission line of resistance R and variable reactance X feeding a constant-voltage receiving end, the maximum power transferred is maximized when:"
+    },
+    {
+      "id": "YCT_V1_NT_NT_R10",
+      "subject": "Network Theory",
+      "matter": "When an ideal voltage source is connected directly in parallel with resistors across the output terminals, deactivating the ideal voltage source replaces it with a 0 Ω short circuit—shorting out all parallel resistors so the Norton/Thevenin resistance seen by any load is strictly 0 Ω.",
+      "exam_link": "Ideal V-source directly across output terminals → Rth = RN = 0 Ω (regardless of resistors in parallel with it).",
+      "count": 2,
+      "sourceQuestion": "A circuit has an ideal 15 V voltage source with three 15 Ω resistors connected in parallel across the source. What Norton resistance RN would a load see across the source terminals?"
+    }
+  ]
+}
