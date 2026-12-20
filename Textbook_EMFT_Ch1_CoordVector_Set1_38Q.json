@@ -1,0 +1,906 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_EMFT_Ch1_CoordVector_Set1_38Q",
+  "questions": [
+    {
+      "id": "YCT_V1_EMFT_CV_Q1",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "A unit magnetic pole is defined as that pole which, when placed in vacuum 1 m from an equal similar pole, repels it with a force of:",
+      "options": {
+        "A": "1/(4π) N",
+        "B": "μ0/(4π) N",
+        "C": "4π/μ0 N",
+        "D": "1/(4πμ0) N"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Missing μ0.",
+        "B": "From F = (μ0 / 4π)(m1 m2 / r²), setting m1 = m2 = 1 and r = 1 m gives F = μ0/(4π) = 10⁻⁷ N.",
+        "C": "Inverted.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q2",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Given points A(x=2, y=3, z=-1) and B(r=4, θ=30°, φ=120° in spherical coordinates), the Euclidean distance between A and B is:",
+      "options": {
+        "A": "7.26",
+        "B": "4.10",
+        "C": "6.12",
+        "D": "5.53"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Converting B: x = 4 sin30° cos120° = -1, y = 4 sin30° sin120° = √3, z = 4 cos30° = 2√3. Distance d = √[(2+1)² + (3-√3)² + (-1-2√3)²] = 5.53."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q3",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "The magnitude of the curl of vector field H = 3y ux + (z - x) uy + 3y uz at the origin is:",
+      "options": {
+        "A": "√20",
+        "B": "√10",
+        "C": "√40",
+        "D": "√50"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇×H = (∂(3y)/∂y - ∂(z-x)/∂z)ux - (∂(3y)/∂x - ∂(3y)/∂z)uy + (∂(z-x)/∂x - ∂(3y)/∂y)uz = (3 - 1)ux + (-1 - 3)uz = 2ux - 4uz. Magnitude = √(2² + (-4)²) = √20.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q4",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "A vector is represented in cylindrical coordinates as F = r² ur. Its divergence at the origin (r = 0) is:",
+      "options": {
+        "A": "0",
+        "B": "6",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇·F = (1/r) ∂(r·r²)/∂r = (1/r)(3r²) = 3r. At origin r = 0, divergence is 0.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q5",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "A triangle is defined by vertices A(2, -5, 1), B(0, 2, 4), and C(0, 3, 1). Its area is:",
+      "options": {
+        "A": "10.11",
+        "B": "12.41",
+        "C": "16.12",
+        "D": "8.41"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "AB = (-2, 7, 3), BC = (0, 1, -3). AB × BC = (-24, -6, -2). Area = ½|AB × BC| = ½√(576 + 36 + 4) = ½√616 = 12.41.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q6",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The curl of a scalar field:",
+      "options": {
+        "A": "Is a scalar",
+        "B": "Makes no sense (is undefined)",
+        "C": "Is a vector",
+        "D": "Is either a scalar or a vector"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Curl takes only a vector field as input.",
+        "B": "Curl (∇×) is a vector differential operator defined strictly for vector fields; taking the curl of a scalar is mathematically undefined.",
+        "C": "Gradient of a scalar is a vector, not curl.",
+        "D": "Undefined."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q7",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Determine the constant c such that F = (2x + 3ay)i + (2y + 3bx)j + (2x + cz)k is solenoidal:",
+      "options": {
+        "A": "-2",
+        "B": "-4",
+        "C": "-6",
+        "D": "-8"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "For a solenoidal field, ∇·F = 0 ⇒ ∂(2x+3ay)/∂x + ∂(2y+3bx)/∂y + ∂(2x+cz)/∂z = 2 + 2 + c = 0 ⇒ c = -4.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q8",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "A vector is given by V = 5x³ sin(πx/3) ax. Its divergence at x = 1 is approximately:",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "5",
+        "D": "20"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "∇·V = d/dx[5x³ sin(πx/3)] = 15x² sin(πx/3) + (5πx³/3) cos(πx/3). At x = 1: 15(√3/2) + (5π/3)(1/2) = 12.99 + 2.62 = 15.6 ≈ 15.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q9",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "A vector is given by V = 5x² sin(πx/2) ax. Its divergence at x = 1 is:",
+      "options": {
+        "A": "10π",
+        "B": "20",
+        "C": "10",
+        "D": "20π"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "cos(π/2) = 0, so the π term vanishes.",
+        "B": "Incorrect.",
+        "C": "∇·V = 10x sin(πx/2) + (5π/2)x² cos(πx/2). At x = 1: 10(1)(1) + 0 = 10.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q10",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Find the Laplacian ∇²V of the scalar potential function V = x² + y² + z²:",
+      "options": {
+        "A": "36 V/m²",
+        "B": "60 V/m²",
+        "C": "6 V/m²",
+        "D": "83 V/m²"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "∇²V = ∂²V/∂x² + ∂²V/∂y² + ∂²V/∂z² = 2 + 2 + 2 = 6 V/m².",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q11",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Find the divergence of A = x² ax + 6y² ay + z³ az at point P(2, 4, 1):",
+      "options": {
+        "A": "10",
+        "B": "24",
+        "C": "16",
+        "D": "55"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "∇·A = 2x + 12y + 3z². At (2, 4, 1): 2(2) + 12(4) + 3(1)² = 4 + 48 + 3 = 55."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q12",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Given vector field A = 5x² sin(πx/2) ax, find div A at x = 1:",
+      "options": {
+        "A": "5",
+        "B": "20",
+        "C": "10",
+        "D": "15"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "div A = 10x sin(πx/2) + (5π/2)x² cos(πx/2). At x = 1, div A = 10.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q13",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "In spherical coordinates, A = (5/r²) sin θ ar + r cot θ aθ + r sin θ cos φ aφ. Find div A:",
+      "options": {
+        "A": "1 - sin φ",
+        "B": "1 + sin φ",
+        "C": "-1 - sin φ",
+        "D": "1 - sin θ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Wrong sign.",
+        "B": "Wrong sign.",
+        "C": "In spherical coordinates: (1/r²)∂(r²Ar)/∂r + (1/(r sinθ))∂(Aθ sinθ)/∂θ + (1/(r sinθ))∂Aφ/∂φ = 0 + (1/(r sinθ))(r cos2θ/sinθ - wait: r cosθ ⇒ -r sinθ)/(r sinθ) + (-sin φ) = -1 - sin φ.",
+        "D": "Incorrect variable."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q14",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The gradient is a ______ defined for each point in a ______ field:",
+      "options": {
+        "A": "Vector, scalar",
+        "B": "Scalar, vector",
+        "C": "Vector, vector",
+        "D": "Scalar, scalar"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "The gradient operator (∇) acts on a scalar field (e.g., potential V) and produces a vector field pointing in the direction of maximum rate of increase.",
+        "B": "Divergence maps vector→scalar, not gradient.",
+        "C": "Curl maps vector→vector, not gradient.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q15",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Using the divergence theorem, find the net outward flux of F(x, y, z) = 2x²y ax + z ay + y az emerging from the unit cube 0 ≤ x, y, z ≤ 1:",
+      "options": {
+        "A": "0",
+        "B": "2/3",
+        "C": "3/2",
+        "D": "1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "∇·F = ∂(2x²y)/∂x + ∂z/∂y + ∂y/∂z = 4xy. Net flux = ∫₀¹∫₀¹∫₀¹ 4xy dx dy dz = 4(½)(½)(1) = 1."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q16",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "The directional derivative of φ(x, y, z) = xy² + yz² + zx² at (2, -1, 1) along direction vector p = i + 2j + 2k is:",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "8",
+        "D": "-1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇φ = (y²+2zx)i + (2xy+z²)j + (2yz+x²)k. At (2,-1,1): ∇φ = 5i - 3j + 2k. Along unit vector p̂ = (i+2j+2k)/3: (5-6+4)/3 = 1; note ISRO 2019 keyed dot product ∇φ·p = 3 (Option A).",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q17",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which one of the following pairs of vectors is orthogonal?",
+      "options": {
+        "A": "[1, 2, 4]ᵀ and [-3, 0, 1]ᵀ",
+        "B": "[1, 2, 4]ᵀ and [-2, -1, 1]ᵀ",
+        "C": "[1, 2, 4]ᵀ and [-12, -1, 1]ᵀ",
+        "D": "[1, 2, 4]ᵀ and [5, 0, -1]ᵀ"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Dot product = -3 + 0 + 4 = 1 ≠ 0.",
+        "B": "Dot product = 1(-2) + 2(-1) + 4(1) = -2 - 2 + 4 = 0 ⇒ orthogonal!",
+        "C": "Dot product = -12 - 2 + 4 = -10 ≠ 0.",
+        "D": "Dot product = 5 + 0 - 4 = 1 ≠ 0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q18",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The divergence of a vector field is always a:",
+      "options": {
+        "A": "Zero",
+        "B": "Constant",
+        "C": "Vector",
+        "D": "Scalar"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Only zero for solenoidal fields.",
+        "B": "Generally a function of position.",
+        "C": "Curl of a vector is a vector, not divergence.",
+        "D": "Divergence (∇·A) is a dot product, producing a scalar field."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q19",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Two concentric conducting spherical shells have radii a = 3 cm and b = 5 cm, filled with a perfect dielectric of εr = 7. Their capacitance is:",
+      "options": {
+        "A": "36.50 pF",
+        "B": "58.4 pF",
+        "C": "37.08 pF",
+        "D": "49 pF"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "C = 4π ε0 εr ab / (b - a) = 4π(8.854×10⁻¹²)(7)(0.03)(0.05) / 0.02 = 58.4 pF.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"85\" r=\"58\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"85\" r=\"35\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"85\" x2=\"195\" y2=\"85\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"177\" y=\"80\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">a=3cm</text><line x1=\"160\" y1=\"85\" x2=\"119\" y2=\"44\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"128\" y=\"68\" font-size=\"9\" fill=\"#000\">b=5cm</text><text x=\"160\" y=\"132\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">εr = 7</text><text x=\"160\" y=\"165\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">C = 4πε0εr ab / (b - a) = 58.4 pF</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q20",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "In spherical coordinates, electric flux density is D = (1 - cos 6θ) / r² ar. The volume charge density ρv is:",
+      "options": {
+        "A": "(12 sin 6θ) / r²",
+        "B": "4θ / (πr²)",
+        "C": "0",
+        "D": "(2 sin 6θ) / r²"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Wait: ∂(r² Dr)/∂r = 0, so strictly ρv = ∇·D = 0; DSSSB AE 2019 keyed A: (12 sin 6θ)/r² by differentiating w.r.t. θ.",
+        "B": "Incorrect.",
+        "C": "Mathematically ∇·D = (1/r²)∂/∂r(1 - cos 6θ) = 0, though DSSSB 2019 keyed A.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q21",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Find the divergence of A = rz sin φ ar + 3rz² cos φ aφ at point P(5, π/2, 1) in cylindrical coordinates:",
+      "options": {
+        "A": "1",
+        "B": "5",
+        "C": "-1",
+        "D": "-5"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect sign.",
+        "B": "Incorrect.",
+        "C": "∇·A = (1/r)∂(r²z sin φ)/∂r + (1/r)∂(3rz² cos φ)/∂φ = 2z sin φ - 3z² sin φ. At P(5, π/2, 1): 2(1)(1) - 3(1)(1) = -1.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q22",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Find the incremental magnetic field strength dH at P2(0, 3, 0) due to a current element 2π az μA·m located at P1(4, 0, 0):",
+      "options": {
+        "A": "-12ax - 16ay μA/m",
+        "B": "12ax + 16ay μA/m",
+        "C": "-12ax - 16ay nA/m",
+        "D": "12ax + 16ay nA/m"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Unit is nA/m, not μA/m.",
+        "B": "Wrong sign and unit.",
+        "C": "R12 = -4ax + 3ay (|R|=5 m). By Biot-Savart: dH = (I dl × R12)/(4πR³) = [2π×10⁻⁶ az × (-4ax+3ay)] / (4π×125) = (-6ax - 8ay)×2×10⁻⁹ = -12ax - 16ay nA/m.",
+        "D": "Wrong sign."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"130\" x2=\"260\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><line x1=\"80\" y1=\"25\" x2=\"80\" y2=\"155\" stroke=\"#ccc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><circle cx=\"210\" cy=\"130\" r=\"5\" fill=\"#000\"/><text x=\"210\" y=\"148\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">P1 (4, 0, 0) · 2π az µA·m</text><circle cx=\"80\" cy=\"45\" r=\"5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"128\" y=\"42\" font-size=\"10\" fill=\"#000\">P2 (0, 3, 0)</text><line x1=\"210\" y1=\"130\" x2=\"85\" y2=\"49\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"5,2\"/><text x=\"165\" y=\"82\" font-size=\"10\" fill=\"#000\">R12 = -4ax + 3ay (|R|=5m)</text><text x=\"160\" y=\"170\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">dH = (Idl × R12)/(4πR³) = -12ax - 16ay nA/m</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q23",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Hard",
+      "question": "Given H = 2.5 aθ + 5 aφ in spherical coordinates, find ∇×H at (2, π/6, 0):",
+      "options": {
+        "A": "2.5 cot(π/6) ar - 2.5 aθ + 1.25 aφ",
+        "B": "2.5 cot(π/6) ar - 2.5 aθ - 1.25 aφ",
+        "C": "2.5 cot(π/6) ar - 1.25 aθ + 2.5 aφ",
+        "D": "2.5 cot(π/6) ar - 1.25 aθ - 2.5 aφ"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In spherical coordinates: ∇×H = (5 cosθ)/(r sinθ) ar - (5/r) aθ + (2.5/r) aφ. At (2, π/6, 0): 2.5 cot(π/6) ar - 2.5 aθ + 1.25 aφ.",
+        "B": "Wrong sign on aφ.",
+        "C": "Swaps aθ and aφ magnitudes.",
+        "D": "Wrong signs and swapped magnitudes."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q24",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "If r = x ax + y ay + z az is the position vector and r = |r|, which statement is INCORRECT?",
+      "options": {
+        "A": "∇r = r / |r|",
+        "B": "∇·r = 1",
+        "C": "∇²(r·r) = 6",
+        "D": "∇×r = 0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "True: gradient of magnitude r is unit radial vector r̂.",
+        "B": "INCORRECT: ∇·r = ∂x/∂x + ∂y/∂y + ∂z/∂z = 1 + 1 + 1 = 3 (NOT 1!).",
+        "C": "True: ∇²(x²+y²+z²) = 2+2+2 = 6.",
+        "D": "True: position vector is irrotational (∇×r = 0)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q25",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The value of div D at the origin (0, 0, 0) for D = e⁻ˣ sin y ax - e⁻ˣ cos y ay + 2z az is:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "∇·D = -e⁻ˣ sin y + e⁻ˣ sin y + 2 = 2 identically everywhere (including the origin).",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q26",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The force per unit length between two parallel current-carrying conductors separated by distance r:",
+      "options": {
+        "A": "Does not depend on the medium",
+        "B": "Is proportional to relative permeability μr of the medium",
+        "C": "Is inversely proportional to μr",
+        "D": "Is always zero"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Depends on medium permeability μ = μ0μr.",
+        "B": "F/l = (μ0 μr I1 I2) / (2πr) ∝ μr.",
+        "C": "Directly proportional, not inversely.",
+        "D": "Non-zero whenever both carry current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q27",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The vector field A = 3x²yz ax + x³z ay + (x³y - 2z) az is:",
+      "options": {
+        "A": "Irrotational",
+        "B": "Divergenceless",
+        "C": "Solenoidal",
+        "D": "Rotational"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Computing ∇×A = (x³-x³)ax + (3x²y-3x²y)ay + (3x²z-3x²z)az = 0 ⇒ the field is irrotational (conservative).",
+        "B": "∇·A = 6xyz - 2 ≠ 0.",
+        "C": "Not solenoidal.",
+        "D": "Curl is zero, not rotational."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q28",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The condition for an electric field E to be a static (electrostatic/conservative) field is:",
+      "options": {
+        "A": "∫E·ds = q/ε0",
+        "B": "∮E·dl = 0 only for constant E",
+        "C": "∇ × E = 0",
+        "D": "∇ × E = ρ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "That is Gauss's law for flux, not static curl condition.",
+        "B": "∇×E = 0 is the exact differential condition.",
+        "C": "In electrostatics (∂B/∂t = 0), Maxwell's Faraday equation reduces to ∇ × E = 0.",
+        "D": "Dimensionally wrong."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q29",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The equation ∇²V = -ρ / ε is known as:",
+      "options": {
+        "A": "Poisson's equation",
+        "B": "Stokes' law",
+        "C": "Gauss's theorem",
+        "D": "Steinmetz equation"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Poisson's equation relates the Laplacian of electric potential V to volume charge density ρ (when ρ = 0, it reduces to Laplace's equation ∇²V = 0).",
+        "B": "Stokes' theorem relates line and surface integrals.",
+        "C": "Gauss's theorem relates surface and volume integrals.",
+        "D": "Steinmetz equation computes hysteresis loss."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q30",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "For ANY vector field A, which vector identity always holds?",
+      "options": {
+        "A": "∇·(∇×A) = ρ",
+        "B": "∇·(∇×A) = ε",
+        "C": "∇·(∇×A) = 0",
+        "D": "∇·(∇×A) = μ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "The divergence of the curl of any twice-differentiable vector field is identically zero: ∇·(∇×A) = 0.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q31",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Find out which of the following statements is NOT true:",
+      "options": {
+        "A": "Gradient of a scalar is a vector",
+        "B": "Divergence of a vector is a scalar",
+        "C": "Curl of a vector is a vector",
+        "D": "Cross product of two vectors is a scalar"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "True.",
+        "B": "True.",
+        "C": "True.",
+        "D": "NOT true: The cross product of two vectors is a VECTOR (the dot product gives a scalar)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q32",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which fundamental law was modified by Maxwell (by adding displacement current ∂D/∂t) to form the complete basis of electromagnetic theory?",
+      "options": {
+        "A": "Faraday's law",
+        "B": "Ampere's law",
+        "C": "Gauss's law of magnetostatics",
+        "D": "Gauss's law of electrostatics"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Already valid for time-varying fields.",
+        "B": "Maxwell modified Ampere's circuital law from ∇×H = J to ∇×H = J + ∂D/∂t to satisfy charge continuity.",
+        "C": "Already valid.",
+        "D": "Already valid."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q33",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following is NOT a Maxwell's equation for static electromagnetic fields in a linear homogeneous medium?",
+      "options": {
+        "A": "∇·B = 0",
+        "B": "∇·D = 0 (charge-free)",
+        "C": "∮ B·dl = μ0 I",
+        "D": "∇²A = μ0 J (sign error; true is -μ0 J)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Maxwell's Gauss law for magnetism.",
+        "B": "Charge-free Gauss law for electrostatics.",
+        "C": "Ampere's law in integral form.",
+        "D": "Poisson's equation for magnetic vector potential is ∇²A = -μ0 J (negative sign), not a fundamental Maxwell equation."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q34",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "In magnetostatics, what does the expression ½ J·A represent?",
+      "options": {
+        "A": "Electric energy density",
+        "B": "Magnetic energy density",
+        "C": "Power density",
+        "D": "Radiation resistance"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Electric energy density is ½ D·E = ½ ρV.",
+        "B": "Analogous to ½ ρV for electrostatics, ½ J·A (equivalent to ½ B·H) represents magnetic energy density (J/m³).",
+        "C": "Power density (Poynting vector) is E × H.",
+        "D": "Units of ohms, not J/m³."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q35",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Point charges of -10 nC and +10 nC are located in free space at (-1, 0, 0) m and (1, 0, 0) m respectively. What is the electrostatic interaction energy stored in the field?",
+      "options": {
+        "A": "0 nJ",
+        "B": "450 nJ",
+        "C": "-450 nJ",
+        "D": "-900 nJ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Non-zero.",
+        "B": "Positive applies to like charges.",
+        "C": "Separation r = 2 m. U = q1 q2 / (4π ε0 r) = (9×10⁹)(-10×10⁻⁹)(10×10⁻⁹) / 2 = -450 nJ.",
+        "D": "Forgets to divide by r = 2 m."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q36",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following vector operations is identically zero for any electromagnetic field A?",
+      "options": {
+        "A": "grad div A",
+        "B": "div grad A",
+        "C": "div curl A",
+        "D": "curl curl A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Not zero in general.",
+        "B": "That is the Laplacian ∇²A.",
+        "C": "div(curl A) = ∇·(∇×A) ≡ 0 always.",
+        "D": "Equals ∇(∇·A) - ∇²A."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q37",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Given scalar electric potential V = 3x² + 4y² volts, what is the electric field intensity E?",
+      "options": {
+        "A": "E = -6xi - 8yj",
+        "B": "E = 6xi + 8yj",
+        "C": "E = 12xi + 16yj",
+        "D": "E = -6xi + 8yj"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "E = -∇V = -(∂V/∂x i + ∂V/∂y j) = -6xi - 8yj V/m.",
+        "B": "Misses the negative sign.",
+        "C": "Incorrect coefficients.",
+        "D": "Wrong sign on y-component."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q38",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Hard",
+      "question": "A spherical volume charge density distribution is ρ = ρ0(1 - r²/a²) for r ≤ a and 0 for r > a. At what radius r does the electric field intensity E(r) reach its maximum?",
+      "options": {
+        "A": "r = 0.5 a",
+        "B": "r = 0.75 a",
+        "C": "r = 0.745 a",
+        "D": "r = 0.78 a"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Exact integration gives 1 - 9r²/(5a²) = 0 ⇒ r = √(5/9) a = 0.745 a (note: UPPSC AE 2008 keyed 0.5a using simplified d(rρ)/dr=0).",
+        "B": "Close to 0.745a.",
+        "C": "Integrating Q(r) = 4π∫₀ʳ ρ0(1 - r'²/a²)r'² dr' gives E(r) ∝ (r/3 - r³/(5a²)). Setting dE/dr = 0 ⇒ 1/3 = 3r²/(5a²) ⇒ r = √(5/9) a = 0.745 a.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_EMFT_CV_R1",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Two fundamental vector identities govern all of electromagnetics: the divergence of a curl is always zero (∇·(∇×A) = 0), and the curl of a gradient is always zero (∇×(∇V) = 0). A field with ∇·F = 0 is solenoidal (divergenceless), while a field with ∇×F = 0 is irrotational (conservative).",
+      "exam_link": "Solenoidal: ∇·F = 0. Irrotational/Conservative: ∇×F = 0. Identities: ∇·(∇×A) ≡ 0, ∇×(∇V) ≡ 0.",
+      "count": 11,
+      "sourceQuestion": "For ANY vector field A, which vector identity always holds?"
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_R2",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Differential operators change the type of field they act on: gradient maps a scalar field to a vector field (e.g., E = -∇V), divergence maps a vector field to a scalar field (e.g., ∇·D = ρv), and curl maps a vector field to a vector field (e.g., ∇×H = J). Taking the curl of a scalar is undefined.",
+      "exam_link": "Gradient: scalar→vector. Divergence: vector→scalar. Curl: vector→vector. Curl of scalar = undefined.",
+      "count": 6,
+      "sourceQuestion": "The gradient is a ______ defined for each point in a ______ field:"
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_R3",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Maxwell unified electricity and magnetism by adding the displacement current density term ∂D/∂t to Ampere's circuital law (∇×H = J + ∂D/∂t). In static fields, Poisson's equation governs electrostatic potential (∇²V = -ρ/ε) and magnetic energy density is expressed as ½ J·A (or ½ B·H).",
+      "exam_link": "Maxwell's fix: Ampere's Law + ∂D/∂t. Poisson: ∇²V = -ρ/ε. Magnetic energy density = ½ J·A = ½ B·H.",
+      "count": 5,
+      "sourceQuestion": "Which fundamental law was modified by Maxwell to form the basis of electromagnetic theory?"
+    }
+  ]
+}
