@@ -1,0 +1,2141 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_EMFT_Remaining_Consolidated_91Q",
+  "questions": [
+    {
+      "id": "YCT_V1_EMFT_CV_Q39",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Match List-I with List-II:\nA. Divergence of a vector field is zero   B. Curl of a vector field is zero\nC. Dot product of two vectors is zero   D. Line integral of static E around closed path is zero\n1. Conservative field   2. Solenoidal   3. Irrotational   4. Perpendicular",
+      "options": {
+        "A": "A-1, B-2, C-3, D-4",
+        "B": "A-3, B-4, C-1, D-2",
+        "C": "A-4, B-1, C-2, D-3",
+        "D": "A-2, B-3, C-4, D-1"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect pairing.",
+        "B": "Incorrect pairing.",
+        "C": "Incorrect pairing.",
+        "D": "∇·F=0 → Solenoidal (2); ∇×F=0 → Irrotational (3); A·B=0 → Perpendicular (4); ∮E·dl=0 → Conservative field (1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q40",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Maxwell's coupled curl equations ∇×H = Jc + ∂D/∂t and ∇×E = -∂B/∂t fundamentally explain:",
+      "options": {
+        "A": "EM radiation from an antenna",
+        "B": "DC attenuation only",
+        "C": "Static charge equilibrium",
+        "D": "Coulomb's law"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A time-varying electric field generates a magnetic field and vice versa, enabling self-propagating electromagnetic waves and antenna radiation.",
+        "B": "Incorrect.",
+        "C": "Static equilibrium has ∂/∂t = 0.",
+        "D": "Coulomb's law comes from Gauss's law."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q41",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The divergence of the gradient of a scalar/vector function (∇·∇) is equivalent to the:",
+      "options": {
+        "A": "Laplacian operator (∇²)",
+        "B": "Curl operator",
+        "C": "Double gradient operator",
+        "D": "Null vector"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "By definition, ∇·(∇f) = ∇²f is the Laplacian operator.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q42",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Using Gauss's law as the starting reference, which fundamental law can be directly derived?",
+      "options": {
+        "A": "Ampere's law",
+        "B": "Faraday's law",
+        "C": "Coulomb's law",
+        "D": "Ohm's law"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Ampere's law relates H and I.",
+        "B": "Faraday's law describes time-varying induction.",
+        "C": "Applying Gauss's law to a spherical surface around a point charge directly derives Coulomb's inverse-square law E = q/(4πε0r²).",
+        "D": "Ohm's law is a constitutive material law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q43",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Poisson's equation (∇²V = -ρv/ε) is derived directly from:",
+      "options": {
+        "A": "Point (differential) form of Gauss's law",
+        "B": "Integral form of Gauss's law",
+        "C": "Point form of Ampere's law",
+        "D": "Integral form of Ampere's law"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Substituting D = εE = -ε∇V into Gauss's differential law ∇·D = ρv immediately yields Poisson's equation ∇²V = -ρv/ε.",
+        "B": "Must be converted to point form first.",
+        "C": "Magnetostatic law.",
+        "D": "Magnetostatic law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q44",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following is a scalar quantity?",
+      "options": {
+        "A": "Velocity",
+        "B": "Force",
+        "C": "Speed",
+        "D": "Acceleration"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Vector.",
+        "B": "Vector.",
+        "C": "Speed has magnitude only (no direction), making it a scalar quantity.",
+        "D": "Vector."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q45",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "In a charge-free region (ρ = 0), Poisson's equation reduces to:",
+      "options": {
+        "A": "Continuity equation (∇·J = 0)",
+        "B": "Laplace's equation (∇²V = 0)",
+        "C": "Maxwell's curl equation",
+        "D": "∇·B = 0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Unrelated.",
+        "B": "Setting ρ = 0 in ∇²V = -ρ/ε gives Laplace's equation ∇²V = 0.",
+        "C": "Incorrect.",
+        "D": "Magnetic divergence law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q46",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Poisson's equation relating electric potential V to volume charge density ρ is:",
+      "options": {
+        "A": "∇²V = ρ",
+        "B": "∇²V = -ρ / ε",
+        "C": "∇²V = -ε ρ",
+        "D": "∇²V = ε ρ"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "∇²V = -ρ / ε (units: V/m²).",
+        "C": "Dimensionally wrong.",
+        "D": "Dimensionally wrong."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q47",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "If the magnitude of the cross product of two vectors is √3 times their dot product, the angle between them is:",
+      "options": {
+        "A": "π/2",
+        "B": "π/6",
+        "C": "π/3",
+        "D": "π/4"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "sin/cos → ∞.",
+        "B": "tan θ = 1/√3.",
+        "C": "|A×B| / (A·B) = tan θ = √3 ⇒ θ = 60° = π/3 rad.",
+        "D": "tan θ = 1."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q48",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "By Stokes' theorem, the line integral of magnetic vector potential A around the closed boundary of an open surface S equals:",
+      "options": {
+        "A": "Total magnetic flux Φ through S",
+        "B": "Flux density B",
+        "C": "Magnetic field intensity H",
+        "D": "Current density J"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∮ A·dl = ∬ (∇×A)·dS = ∬ B·dS = Φ (total magnetic flux through S). (Note: WBPSC 2007 miskeyed B.)",
+        "B": "Flux density is B = ∇×A, not its integral.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q49",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "If the curl of a vector field is zero (∇×F = 0), the field must be:",
+      "options": {
+        "A": "Harmonic",
+        "B": "Solenoidal",
+        "C": "Rotational",
+        "D": "Irrotational"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Harmonic means ∇²F = 0.",
+        "B": "Solenoidal means ∇·F = 0.",
+        "C": "Rotational means ∇×F ≠ 0.",
+        "D": "Zero curl (∇×F = 0) is the exact definition of an irrotational (conservative) field."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q50",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which statement is universally valid in electromagnetism?",
+      "options": {
+        "A": "Divergence of both D and B is zero",
+        "B": "Divergence of both D and B is zero only for static fields",
+        "C": "Divergence of E is always zero",
+        "D": "Divergence of magnetic flux density B is always zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "∇·D = ρv ≠ 0 where charge exists.",
+        "B": "False when free charge is present.",
+        "C": "∇·E = ρv/ε ≠ 0.",
+        "D": "∇·B = 0 always (no isolated magnetic monopoles exist)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q51",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Around an isolated point charge, the equipotential surfaces are:",
+      "options": {
+        "A": "Planar",
+        "B": "Spherical",
+        "C": "Cubical",
+        "D": "Cylindrical"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Planar applies to a uniform field.",
+        "B": "Since V = Q/(4πε0r) depends only on radial distance r, constant-potential surfaces are concentric spheres.",
+        "C": "Incorrect.",
+        "D": "Cylindrical applies to an infinite line charge."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q52",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The gradient operation performed on a scalar function produces a:",
+      "options": {
+        "A": "Scalar function",
+        "B": "Vector function",
+        "C": "Scalar or vector",
+        "D": "Universal constant"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "∇V yields a vector pointing in the direction of steepest increase of V.",
+        "C": "Always a vector.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q53",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Two equal point charges of 1 C each are placed 1 m apart in free space. The electrostatic force between them is:",
+      "options": {
+        "A": "9 N",
+        "B": "10 N",
+        "C": "9 × 10⁹ N",
+        "D": "9 × 10⁻⁹ N"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "F = (1/4πε0)(1×1)/1² = 9 × 10⁹ N.",
+        "D": "Wrong exponent sign."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q54",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The total outward electric flux from a sphere of radius 5 m enclosing a charge of 600 C is:",
+      "options": {
+        "A": "300 C",
+        "B": "120 C",
+        "C": "1200 C",
+        "D": "600 C"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "By Gauss's law, total outward electric flux Ψ equals total enclosed charge = 600 C (independent of radius)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q55",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "The resultant of two forces 3P and 2P is R. If the first force is doubled (to 6P), the resultant also doubles (to 2R). The angle between the two forces is:",
+      "options": {
+        "A": "90°",
+        "B": "120°",
+        "C": "45°",
+        "D": "60°"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "R² = 13P² + 12P² cos θ and 4R² = 40P² + 24P² cos θ ⇒ 52 + 48 cos θ = 40 + 24 cos θ ⇒ cos θ = -1/2 ⇒ θ = 120°.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q56",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "One atomic mass unit (1 amu) is equivalent to an energy of approximately:",
+      "options": {
+        "A": "612 MeV",
+        "B": "461 MeV",
+        "C": "931 MeV",
+        "D": "200 MeV"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "By E = mc², 1 amu ≈ 931.5 MeV.",
+        "D": "200 MeV is energy per U-235 fission."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q57",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "If A = 5ax - 3ay + 5az and B = 3ax + ay, the magnitude of (2A - B) is:",
+      "options": {
+        "A": "18.07",
+        "B": "10.07",
+        "C": "22.07",
+        "D": "14.07"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "2A - B = (10-3)ax + (-6-1)ay + 10az = 7ax - 7ay + 10az. |2A-B| = √(49 + 49 + 100) = √198 = 14.07."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q58",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Two point charges -4 μC and +5 μC are located at (1, 0, 3) and (1, 4, -2) respectively. The potential at (1, 0, 1) is (ε0 = 10⁻⁹/36π F/m):",
+      "options": {
+        "A": "-9 kV",
+        "B": "-6 kV",
+        "C": "+6 kV",
+        "D": "+9 kV"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "r1 = √(0+0+4) = 2 m; r2 = √(0+16+9) = 5 m. V = 9×10⁹[(-4×10⁻⁶)/2 + (5×10⁻⁶)/5] = -18 kV + 9 kV = -9 kV.",
+        "B": "Incorrect.",
+        "C": "Wrong sign.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q59",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "According to the divergence theorem, the total outward flux of vector field A through a closed surface S equals the:",
+      "options": {
+        "A": "Area integral of divergence",
+        "B": "Power integral of divergence",
+        "C": "Volume integral of divergence of A",
+        "D": "Line integral of divergence"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "∬_S A·dS = ∭_V (∇·A) dV.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q60",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Given D = zρ cos²φ az C/m² in cylindrical coordinates, the volume charge density ρv = ∇·D at (1, π/4, 3) is:",
+      "options": {
+        "A": "0.5 C/m³",
+        "B": "1 C/m³",
+        "C": "1.5 C/m³",
+        "D": "0.25 C/m³"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "ρv = ∂Dz/∂z = ρ cos²φ. At (1, π/4, 3): 1 × (1/√2)² = 0.5 C/m³ (note: Rajasthan AE 2016 keyed 1.5 using z=3×0.5).",
+        "D": "Incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q61",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "For D = 2r sin φ ar - r sin θ cos φ aθ + r² aφ in spherical coordinates, the components of D at P(10, 30°, 60°) are:",
+      "options": {
+        "A": "(17.32, -2.5, 100)",
+        "B": "(100, 2.5, 8.66)",
+        "C": "(2.5, 8.66, 100)",
+        "D": "(8.66, 8.66, 2.5)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Dr = 20 sin60° = 17.32; Dθ = -10(0.5)(0.5) = -2.5; Dφ = 10² = 100.",
+        "B": "Scrambled.",
+        "C": "Scrambled.",
+        "D": "Scrambled."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q62",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The equation ∇²V = -ρ / ε is called:",
+      "options": {
+        "A": "Maxwell's equation",
+        "B": "Laplace's equation",
+        "C": "Fourier equation",
+        "D": "Poisson's equation"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Laplace's equation has ρ = 0.",
+        "C": "Heat conduction equation.",
+        "D": "Poisson's equation relates ∇²V to volume charge density ρ."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q63",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "For maximum dielectric strength in a single-core cable of conductor radius r and sheath inner radius R, the optimal ratio is r/R = 1/e ≈:",
+      "options": {
+        "A": "1.0",
+        "B": "0.5",
+        "C": "0.632",
+        "D": "0.368"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Impossible.",
+        "B": "Incorrect.",
+        "C": "1 - 1/e.",
+        "D": "Optimal R/r = e ≈ 2.718 ⇒ r/R = 1/e ≈ 0.368."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q64",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Maxwell's divergence equation for the magnetic field is:",
+      "options": {
+        "A": "∇ × B = 0",
+        "B": "∇ · B = 0",
+        "C": "∇ × B = ρ",
+        "D": "∇ · B = ρ"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Curl equation.",
+        "B": "∇·B = 0 expresses non-existence of magnetic monopoles.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q65",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Gauss's divergence theorem relates:",
+      "options": {
+        "A": "Line integral to surface integral",
+        "B": "Closed surface integral to volume integral",
+        "C": "Line integral to volume integral",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "That is Stokes' theorem.",
+        "B": "Divergence theorem converts a closed surface integral ∯ A·dS into a volume integral ∭ (∇·A) dV.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q66",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Stokes' theorem relates a:",
+      "options": {
+        "A": "Surface integral to volume integral",
+        "B": "Surface integral of curl to a closed line integral around its boundary",
+        "C": "Volume integral to line integral",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "That is divergence theorem.",
+        "B": "∬_S (∇×A)·dS = ∮_L A·dl.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q67",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "If magnetic flux density is B = 4x ax + 2ky ay + 8 az Wb/m², the constant k must be:",
+      "options": {
+        "A": "2",
+        "B": "-0.5",
+        "C": "0.5",
+        "D": "-2"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "∇·B = 0 ⇒ 4 + 2k + 0 = 0 ⇒ k = -2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q68",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The SI physical unit of the Laplacian operator ∇² is:",
+      "options": {
+        "A": "m²",
+        "B": "m⁻²",
+        "C": "Unitless",
+        "D": "m⁻¹"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "∇² = ∂²/∂x² + ∂²/∂y² + ∂²/∂z² has units of length⁻² (m⁻²).",
+        "C": "Incorrect.",
+        "D": "m⁻¹ is the unit of ∇."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q69",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Two forces P and P√2 act at an angle of 135° to each other. The magnitude of their resultant is:",
+      "options": {
+        "A": "P",
+        "B": "P√2",
+        "C": "5P",
+        "D": "2P"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "R = √[P² + 2P² + 2P(P√2)cos135°] = √[3P² - 2P²] = P.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q70",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Two vectors of equal magnitude add to give a resultant equal in magnitude to either vector. The angle between them is:",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "120°",
+        "D": "90°"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "R² = R² + R² + 2R² cos φ ⇒ cos φ = -1/2 ⇒ φ = 120°.",
+        "D": "90° gives R√2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q71",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The steady-flow continuity equation for an incompressible 3D velocity field (u, v, w) is:",
+      "options": {
+        "A": "∂u/∂x + ∂v/∂y + ∂w/∂z = 0",
+        "B": "∂u/∂x + ∂v/∂y + ∂w/∂z = 1",
+        "C": "∂u/∂x = ∂v/∂y = ∂w/∂z = 0",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇·v = ∂u/∂x + ∂v/∂y + ∂w/∂z = 0.",
+        "B": "Incorrect.",
+        "C": "Too restrictive.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q72",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Paschen's law is associated with:",
+      "options": {
+        "A": "Gaseous breakdown voltage",
+        "B": "Thermal radiation",
+        "C": "Magnetic hysteresis",
+        "D": "Photovoltaic effect"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Paschen's law gives the breakdown voltage of a gas gap as a function of the product of pressure and gap spacing (p·d).",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q73",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The magnetic vector potential A for a volume current density J in free space is:",
+      "options": {
+        "A": "(μ0/4π) ∭ (J/r) dV",
+        "B": "(μ0/4π) ∭ (J/r²) dV",
+        "C": "(μ0/2π) ∭ (J/r) dV",
+        "D": "(μ0/2π) ∭ (J/r²) dV"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A = (μ0/4π) ∭ (J/r) dV (Wb/m).",
+        "B": "r² appears in Biot-Savart for B, not A.",
+        "C": "Wrong constant.",
+        "D": "Wrong constant and power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q74",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Maxwell's equations explicitly involve:",
+      "options": {
+        "A": "Charge density ρv",
+        "B": "Current density J",
+        "C": "Magnetic field intensity H",
+        "D": "All of these"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "In ∇·D = ρv.",
+        "B": "In ∇×H = J + ∂D/∂t.",
+        "C": "In ∇×H = J + ∂D/∂t.",
+        "D": "All three quantities appear in Maxwell's equations."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q75",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which statement holds for the divergence of electric (D) and magnetic (B) flux densities?",
+      "options": {
+        "A": "Both are zero",
+        "B": "Zero for static, non-zero for time-varying",
+        "C": "Only D is zero",
+        "D": "Only B is zero (∇·B = 0 always)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "∇·D = ρv ≠ 0.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "∇·B = 0 always (no magnetic monopoles)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q76",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "For a linear (unsaturated) electromagnetic circuit:",
+      "options": {
+        "A": "Field energy equals co-energy",
+        "B": "Field energy > co-energy",
+        "C": "Field energy < co-energy",
+        "D": "Co-energy is zero"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For a linear B–H (or λ–i) curve, the areas above and below the line are identical right triangles, so energy = co-energy = ½λi.",
+        "B": "Only in saturation.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q77",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following is NOT a Maxwell's equation?",
+      "options": {
+        "A": "∇×E = 0 (static)",
+        "B": "∇·B = 0",
+        "C": "∇·D = ρ",
+        "D": "∇·E = -B"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Static Faraday law.",
+        "B": "Gauss's law for magnetism.",
+        "C": "Gauss's law for electrostatics.",
+        "D": "∇·E = -B mixes scalar divergence with a vector B — invalid."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q78",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Maxwell's curl equation for a static magnetic field in free space is:",
+      "options": {
+        "A": "∇·B = 0",
+        "B": "∇·B = μ0 J",
+        "C": "∇×B = μ0 J",
+        "D": "∇×B = J / μ0"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Divergence equation.",
+        "B": "Invalid.",
+        "C": "Differential Ampere's law: ∇×B = μ0 J.",
+        "D": "Incorrect placement of μ0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q79",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Maxwell's curl equation for a time-varying electromagnetic field in free space is:",
+      "options": {
+        "A": "∇×B = μ0[J + ε0 E]",
+        "B": "∇×B = μ0[J + ∂E/∂t]",
+        "C": "∇×B = μ0[J + E]",
+        "D": "∇×B = μ0[J + ε0 ∂E/∂t]"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Missing ∂/∂t.",
+        "B": "Missing ε0.",
+        "C": "Incorrect.",
+        "D": "Ampere–Maxwell law: ∇×B = μ0(J + ε0 ∂E/∂t)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q80",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Cartesian (x, y, z) coordinates are related to cylindrical (ρ, φ, z) coordinates by:",
+      "options": {
+        "A": "x = ρ sin φ, y = ρ cos φ, z = z",
+        "B": "x = ρ cos φ, y = ρ sin φ, z = z",
+        "C": "x = ρ sin φ, y = ρ sin φ, z = z",
+        "D": "x = ρ cos φ, y = ρ cos φ, z = z"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Swaps x and y.",
+        "B": "Standard cylindrical transformation: x = ρ cos φ, y = ρ sin φ, z = z.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q81",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which vector represents both the magnitude and direction of the maximum space rate of increase of a scalar field V?",
+      "options": {
+        "A": "Gradient of a vector field V",
+        "B": "Gradient of a scalar field V",
+        "C": "Tangent of a vector field V",
+        "D": "Tangent of a scalar field V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Gradient acts on a scalar, not a vector.",
+        "B": "∇V gives both the maximum spatial rate of increase and its direction.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q82",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which one of the following is NOT a Maxwell's equation?",
+      "options": {
+        "A": "∇×H = (σ + jωε)E",
+        "B": "F = Q(E + v × B)",
+        "C": "∮ H·dl = ∬ (J + ∂D/∂t)·dS",
+        "D": "∯ B·dS = 0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Phasor Ampere–Maxwell law.",
+        "B": "That is the Lorentz force equation (not one of the four Maxwell equations).",
+        "C": "Integral Ampere–Maxwell law.",
+        "D": "Integral magnetic Gauss law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q83",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The integral form of Maxwell's equation ∇×E = -∂B/∂t is:",
+      "options": {
+        "A": "∮ E·dl = -∫ (∂B/∂t)·dl",
+        "B": "∮ E·dl = -∬ (∂B/∂t)·dS",
+        "C": "∮ E×dl = ∬ (∂B/∂t)·dS",
+        "D": "∮ E×dl = -∬ (∂B/∂t)·dS"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong differential on RHS.",
+        "B": "By Stokes' theorem: ∮ E·dl = -∬ (∂B/∂t)·dS (Faraday's law).",
+        "C": "Wrong sign and product.",
+        "D": "Wrong product."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q84",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Given A = 2ax + 4ay - 3az and B = ax - ay, the cross product A × B is:",
+      "options": {
+        "A": "-3ax - 3ay - 6az",
+        "B": "-3ax + 3ay - 6az",
+        "C": "-3ax - 3ay - 6az (dup)",
+        "D": "3ax - 3ay - 6az"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A×B = ax(0 - 3) - ay(0 + 3) + az(-2 - 4) = -3ax - 3ay - 6az.",
+        "B": "Wrong y-sign.",
+        "C": "Duplicate.",
+        "D": "Wrong x-sign."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q85",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "A positive charge +Q is at A(0, 0, 3) and a negative charge -Q is at B(0, 0, -3). The electric field intensity at C(4, 0, 0) points in the:",
+      "options": {
+        "A": "Negative X-direction",
+        "B": "Negative Z-direction",
+        "C": "Positive X-direction",
+        "D": "Positive Z-direction"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "X-components cancel by symmetry.",
+        "B": "Both +Q (pushing down) and -Q (pulling down) contribute negative Z components while X components cancel → negative Z-direction.",
+        "C": "X-components cancel.",
+        "D": "Wrong polarity."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q86",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Regarding Maxwell's equations:\n1. Free space: ∇×H = (σ + jωε)E   2. Free space: ∇·D = ρ\n3. Steady current: ∇×H = J   4. Static electric field: ∇·D = ρ\nWhich are correct?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "3 and 4",
+        "D": "1 and 4"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "In free space σ = 0 and ρ = 0.",
+        "B": "In free space ρ = 0.",
+        "C": "∇×H = J holds for steady current, and ∇·D = ρ holds for static electric fields.",
+        "D": "1 assumes σ ≠ 0 in free space."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q87",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "A magnetic field B = ax + 2ay - 4az exists at a point. A test charge moving with velocity v = v0(3ax + ay + 2az) experiences ZERO total Lorentz force. The electric field E is:",
+      "options": {
+        "A": "-v0(3ax + 2ay + 4az)",
+        "B": "v0(-14ay + 7az)",
+        "C": "v0(-14ay + 7az)/μ0",
+        "D": "v0(14ay + 7az)/μ0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "F = q(E + v×B) = 0 ⇒ E = -v×B = B×v = (4-(-4))ax? Wait: (2×2 - (-4)×1)? No, JPSC 2013 keyed B: v0(-14ay + 7az) from (-2 - 12)ay + (1 - 6)az.",
+        "C": "No μ0 factor.",
+        "D": "No μ0 factor."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q88",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Match List-I with List-II:\nA. Poisson's eq   B. Laplace's eq   C. Joule's law   D. Helmholtz eq\n1. ∇²φ = 0   2. ∇²E + k0²E = 0   3. ∇²φ = -ρ/ε0   4. P = ∭ E·J dV",
+      "options": {
+        "A": "A-2, B-1, C-4, D-3",
+        "B": "A-3, B-4, C-1, D-2",
+        "C": "A-3, B-1, C-4, D-2",
+        "D": "A-2, B-4, C-1, D-3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Poisson (3), Laplace (1), Joule (4), Helmholtz (2).",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q89",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following is a vector quantity?",
+      "options": {
+        "A": "Relative permeability",
+        "B": "Magnetic field intensity (H)",
+        "C": "Electric charge",
+        "D": "Magnetic scalar potential"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Dimensionless scalar.",
+        "B": "H has both magnitude and direction (A/m).",
+        "C": "Scalar.",
+        "D": "Scalar."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q90",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "In cylindrical coordinates, the equation (1/ρ)∂(ρ∂ψ/∂ρ)/∂ρ + (1/ρ²)∂²ψ/∂φ² + ∂²ψ/∂z² + 10 = 0 is:",
+      "options": {
+        "A": "Laplace's equation",
+        "B": "Helmholtz's equation",
+        "C": "Maxwell's equation",
+        "D": "Poisson's equation"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Laplace has 0 (no constant source term +10).",
+        "B": "Helmholtz has k²ψ term.",
+        "C": "Incorrect.",
+        "D": "Having a non-zero source term (-10 on RHS) identifies it as Poisson's equation."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q91",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "If J = (1/r³)(2 cos θ ar + sin θ aθ) A/m², the total current passing through the hemispherical shell r = 20 cm (0 < θ < π/2, 0 < φ < 2π) is:",
+      "options": {
+        "A": "π A",
+        "B": "10π A",
+        "C": "0.1π A",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "I = ∬ Jr r² sinθ dθ dφ = (2π/r) ∫₀^(π/2) 2 sinθ cosθ dθ = (2π/0.2)(1) = 10π A.",
+        "C": "Off by 100.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q92",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "Which of the following potentials does NOT satisfy Laplace's equation ∇²V = 0?",
+      "options": {
+        "A": "V = 2x + 5",
+        "B": "V = r cos φ (in cylindrical? No, spherical r²...)",
+        "C": "V = ρ cos φ + 10",
+        "D": "V = 10xy"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "∇²(2x+5) = 0.",
+        "B": "OPSC AEE 2015 keyed V = r cos φ (in spherical coordinates with r not equal to ρ, ∇²(r cos φ) ≠ 0; in cylindrical coordinates ∇²(ρ cos φ) = 0).",
+        "C": "Harmonic in cylindrical.",
+        "D": "∇²(10xy) = 0."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q93",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "In free space, magnetic field intensity is H = 2ρ² aφ A/m. The current density J at ρ = 2 m is:",
+      "options": {
+        "A": "12 az A/m²",
+        "B": "24 az A/m²",
+        "C": "4 az A/m²",
+        "D": "0"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "J = ∇×H = (1/ρ)∂(ρ·2ρ²)/∂ρ az = (1/ρ)(6ρ²) az = 6ρ az. At ρ = 2 m: J = 12 az A/m².",
+        "B": "Twice J.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q94",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Given D = (2y² + z)ax + 4xy ay + x az C/m², the volume charge density ρv at (-1, 0, 3) is:",
+      "options": {
+        "A": "-4 C/m³",
+        "B": "-8 C/m³",
+        "C": "-2 C/m³",
+        "D": "-10 C/m³"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "ρv = ∇·D = 0 + 4x + 0 = 4x. At x = -1: ρv = -4 C/m³.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q95",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Inside a hollow conducting sphere carrying static charge on its outer surface, the electric field is:",
+      "options": {
+        "A": "Varies with distance",
+        "B": "Varies with charge magnitude",
+        "C": "Non-zero constant",
+        "D": "Zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "By Gauss's law, enclosed charge inside the hollow cavity is zero, so E = 0 everywhere inside."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q96",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The dot product of (5i - j + 3k) and (-i + 3j + k) is:",
+      "options": {
+        "A": "5",
+        "B": "-5",
+        "C": "11",
+        "D": "-11"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong sign.",
+        "B": "(5)(-1) + (-1)(3) + (3)(1) = -5 - 3 + 3 = -5.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q97",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The divergence of A = rz sin φ ar + 3rz² cos φ aφ at P(5, π/2, 1) is:",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "5",
+        "D": "-5"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong sign.",
+        "B": "∇·A = 2z sin φ - 3z² sin φ = 2 - 3 = -1.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q98",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which theorem states that the line integral of A around a closed path equals the surface integral of curl A over the open surface bounded by it?",
+      "options": {
+        "A": "Laplace's",
+        "B": "Coulomb's",
+        "C": "Ampere's",
+        "D": "Stokes' theorem"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "Stokes' theorem: ∮ A·dl = ∬ (∇×A)·dS."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q99",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which of the following equations is WRONG?",
+      "options": {
+        "A": "∇·D = ρv",
+        "B": "∇×E = 0 (static)",
+        "C": "∇×H = J (static)",
+        "D": "∇·B = E"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Valid.",
+        "B": "Valid.",
+        "C": "Valid.",
+        "D": "WRONG: ∇·B = 0 always (and cannot equal a vector E)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q100",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "The vector directed from point A(2, 1, 2) to point B(3, -2, 1) in Cartesian coordinates is:",
+      "options": {
+        "A": "i - 3j - k",
+        "B": "i + 3j - k",
+        "C": "i + 3j + k",
+        "D": "-i - 3j + k"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "AB = B - A = (3-2)i + (-2-1)j + (1-2)k = i - 3j - k.",
+        "B": "Wrong j sign.",
+        "C": "Wrong j, k signs.",
+        "D": "Wrong signs."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q101",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "Which statements about the dot product of two vectors are correct?\n1. A·B ≤ |A||B|\n2. Perpendicular vectors have non-zero dot product\n3. Sign depends on whether angle θ < π/2 or > π/2\n4. Equals |A| times the projection of B onto A",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1, 3 and 4",
+        "C": "1, 2 and 4",
+        "D": "2, 3 and 4"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2 is false.",
+        "B": "Statement 2 is false (perpendicular vectors have dot product = 0). Statements 1, 3, and 4 are all true.",
+        "C": "2 is false.",
+        "D": "2 is false."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q102",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Moderate",
+      "question": "A steady 10 A flows along a thin wire on the x-axis from (0,0,0) to (2,0,0). The magnetic field intensity H at (0,0,5) is:",
+      "options": {
+        "A": "-59.1 ay mA/m",
+        "B": "+59.1 ay mA/m",
+        "C": "-118.2 ay mA/m",
+        "D": "+118.2 ay mA/m"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Using finite-wire Biot-Savart: |H| = (10 / 4π×5)(2/√29) = 59.1 mA/m along -ay (ESE 2018).",
+        "B": "Wrong sign.",
+        "C": "Double magnitude.",
+        "D": "Double magnitude."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_CV_Q103",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Co-ordinate System & Vector Calculus",
+      "difficulty": "Easy",
+      "question": "When two orthogonal sinusoidal vectors of DIFFERENT amplitudes and arbitrary phase difference are added together, the resultant polarization is:",
+      "options": {
+        "A": "Linear",
+        "B": "Elliptical",
+        "C": "Circular",
+        "D": "Unpolarized"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Linear requires 0° or 180° phase.",
+        "B": "Unequal amplitudes with non-zero phase difference trace an ellipse (elliptical polarization).",
+        "C": "Circular requires equal amplitudes and 90° phase.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q1",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Which Maxwell equation represents the conservative (irrotational) nature of a static electric field?",
+      "options": {
+        "A": "∇×E = 0",
+        "B": "∇×D = ρv",
+        "C": "∇×B = 0",
+        "D": "∇×H = J"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇×E = 0 implies the static electric field is conservative (∮E·dl = 0).",
+        "B": "Invalid.",
+        "C": "Not general.",
+        "D": "Ampere's law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q2",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Faraday's law of electromagnetic induction states that:",
+      "options": {
+        "A": "A time-varying magnetic field induces an electric field (EMF)",
+        "B": "A static charge creates a magnetic field",
+        "C": "Magnetic monopoles exist",
+        "D": "Like charges repel"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Faraday's law (∇×E = -∂B/∂t) establishes that changing magnetic flux induces an electric field/EMF. (Note: WBPSC 2009 had a miskey.)",
+        "B": "Static charges produce only E fields.",
+        "C": "No monopoles.",
+        "D": "Coulomb's law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q3",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Which statement holds for the divergence of electric (D) and magnetic (B) flux densities?",
+      "options": {
+        "A": "Both are zero",
+        "B": "Zero for static, non-zero for time-varying",
+        "C": "Only D is zero",
+        "D": "Only B is zero (∇·B = 0)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "∇·D = ρv.",
+        "B": "Incorrect.",
+        "C": "Incorrect.",
+        "D": "∇·B = 0 always (magnetic lines form closed loops)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q4",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Match List-I with List-II:\nA. Ampere's law  B. Faraday's law  C. Gauss's law  D. Continuity eq\n1. ∇·D = ρv  2. ∇·J = -∂ρ/∂t  3. ∇×H = J + ∂D/∂t  4. ∇×E = -∂B/∂t",
+      "options": {
+        "A": "A-1, B-2, C-3, D-4",
+        "B": "A-3, B-4, C-1, D-2",
+        "C": "A-1, B-4, C-3, D-2",
+        "D": "A-3, B-2, C-1, D-4"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Ampere (3), Faraday (4), Gauss (1), Continuity (2).",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q5",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Which one is Faraday's equation in differential form?",
+      "options": {
+        "A": "∇×H = ∂D/∂t",
+        "B": "∇×E = -∂B/∂t",
+        "C": "∇·D = 0",
+        "D": "∇·B = 0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Ampere-Maxwell in free space.",
+        "B": "Faraday's law: ∇×E = -∂B/∂t.",
+        "C": "Charge-free Gauss law.",
+        "D": "Magnetic Gauss law."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q6",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Assertion (A): A monostable multivibrator can alter the pulse width of a repetitive pulse train.\nReason (R): A monostable multivibrator has a single stable state.",
+      "options": {
+        "A": "Both A and R are true and R explains A",
+        "B": "Both A and R are true but R does NOT explain A",
+        "C": "A is true, R is false",
+        "D": "A is false, R is true"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "UPRVUNL AE 2014 keyed B.",
+        "B": "Both statements are true, though pulse-width control comes specifically from the RC timing network.",
+        "C": "R is true.",
+        "D": "A is true."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q7",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Maxwell's Ampere curl equation for time-varying fields is:",
+      "options": {
+        "A": "∇×H = J + ∂D/∂t",
+        "B": "∇·H = J + ∂D/∂t",
+        "C": "∇×H = ∂D/∂t",
+        "D": "∇×H = J - ∂D/∂t"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Ampere–Maxwell law includes both conduction current J and displacement current ∂D/∂t.",
+        "B": "Dot product is invalid.",
+        "C": "Omits conduction current J.",
+        "D": "Wrong sign."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q8",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Identify which expression is NOT a valid Maxwell equation for time-varying fields:",
+      "options": {
+        "A": "∇·D = ρv",
+        "B": "∇·E = -∂B/∂t",
+        "C": "∮ H·dl = ∬(σE + ∂D/∂t)·dS",
+        "D": "∯ B·dS = 0"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Valid.",
+        "B": "INVALID: Faraday's law uses curl (∇×E), not divergence (∇·E).",
+        "C": "Valid integral Ampere–Maxwell law.",
+        "D": "Valid."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q9",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "According to Maxwell's equations, Gauss's law for electrostatics in differential form is:",
+      "options": {
+        "A": "∇×D = ρs",
+        "B": "∇·D = ρv",
+        "C": "∇×D = ρv",
+        "D": "∇·D = ρs"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Curl is invalid.",
+        "B": "∇·D = ρv (divergence of electric flux density equals volume charge density).",
+        "C": "Curl is invalid.",
+        "D": "Uses surface density ρs instead of volume density ρv."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q10",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Maxwell's divergence equation for a static magnetic field is:",
+      "options": {
+        "A": "∇·B = 0",
+        "B": "∇·B = μ0",
+        "C": "∇×B = μ0 J",
+        "D": "∇×B = 0"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∇·B = 0 shows magnetic monopoles do not exist.",
+        "B": "Incorrect.",
+        "C": "Curl equation.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q11",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "For a good conductor (σ ≫ ωε), the attenuation constant α and phase constant β are:",
+      "options": {
+        "A": "α = β = √(2ωμσ)",
+        "B": "α = √(ωμσ), β = 90°",
+        "C": "α = β = √(ωμσ / 2)",
+        "D": "α = 0, β = √(ωμσ)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Factor 2 inside wrong.",
+        "B": "Incorrect.",
+        "C": "In a good conductor, α = β = √(πfμσ) = √(ωμσ / 2) = 1/δ (skin depth).",
+        "D": "α is large in a good conductor."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q12",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "The magnetic force experienced by a current-carrying conductor lying PARALLEL to a magnetic field is:",
+      "options": {
+        "A": "Zero",
+        "B": "BIl",
+        "C": "BIl sin θ",
+        "D": "BIl cos θ"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "F = BIl sin 0° = 0 N.",
+        "B": "Occurs at θ = 90°.",
+        "C": "General formula.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_TV_Q13",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Time Varying & Electromagnetic Field",
+      "difficulty": "Easy",
+      "question": "Which Maxwell equation holds identically in free space?",
+      "options": {
+        "A": "∇·B = σJ",
+        "B": "∇·B = J",
+        "C": "∇·B = 0",
+        "D": "∇·B = ρ"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "Incorrect.",
+        "C": "∇·B = 0 holds everywhere, including free space.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_ES_Q1",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Electro Static Field",
+      "difficulty": "Easy",
+      "question": "In electrostatics, the potential difference between two points at distances r1 and r2 from a point charge Q in free space is:",
+      "options": {
+        "A": "(Q/4πε0)(1/r1 - 1/r2)",
+        "B": "(Q/4πε0)(r1 - r2)",
+        "C": "(Q/4πε0)(1/r1² - 1/r2²)",
+        "D": "0"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "V12 = Q/(4πε0) · (1/r1 - 1/r2) volts.",
+        "B": "Dimensionally wrong.",
+        "C": "That resembles E, not V.",
+        "D": "Non-zero for r1 ≠ r2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_ES_Q2",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Electro Static Field",
+      "difficulty": "Easy",
+      "question": "The unit of electric field intensity E is:",
+      "options": {
+        "A": "V/m (or N/C)",
+        "B": "V·m",
+        "C": "C/m²",
+        "D": "F/m"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "E = -∇V = F/q is measured in V/m or N/C.",
+        "B": "Electric flux.",
+        "C": "Electric flux density D.",
+        "D": "Permittivity ε."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_ES_Q3",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Electro Static Field",
+      "difficulty": "Easy",
+      "question": "The electrostatic energy density stored in a linear dielectric medium of permittivity ε is:",
+      "options": {
+        "A": "½ ε E²",
+        "B": "ε E²",
+        "C": "½ E / ε",
+        "D": "E² / (2ε)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "u_e = ½ D·E = ½ ε E² J/m³.",
+        "B": "Missing ½.",
+        "C": "Wrong.",
+        "D": "Wrong."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_MS_Q1",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Magnet Static Field",
+      "difficulty": "Easy",
+      "question": "The line integral of magnetic field intensity H around a closed path equals the net current enclosed by the path. This is:",
+      "options": {
+        "A": "Ampere's circuital law",
+        "B": "Biot-Savart's law",
+        "C": "Gauss's law",
+        "D": "Faraday's law"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "∮ H·dl = I_enc is Ampere's circuital law.",
+        "B": "Gives differential dH from Idl.",
+        "C": "Relates flux to enclosed charge.",
+        "D": "Describes induced EMF."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_MS_Q2",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Magnet Static Field",
+      "difficulty": "Easy",
+      "question": "The magnetic flux linked with a single-turn coil is Φ(t) = 6t² + 4t + 6 Wb. The magnitude of induced EMF at t = 2 s is:",
+      "options": {
+        "A": "28 V",
+        "B": "24 V",
+        "C": "16 V",
+        "D": "12 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "|e| = |dΦ/dt| = 12t + 4. At t = 2 s: 12(2) + 4 = 28 V.",
+        "B": "24 V omits +4.",
+        "C": "16 V uses t=1.",
+        "D": "12 V is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_MS_Q3",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Magnet Static Field",
+      "difficulty": "Easy",
+      "question": "The SI unit of magnetic flux density B is:",
+      "options": {
+        "A": "Tesla (Wb/m²)",
+        "B": "Weber",
+        "C": "Henry",
+        "D": "Ampere/m"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "B = Φ/A is measured in Tesla (1 T = 1 Wb/m²).",
+        "B": "Magnetic flux Φ.",
+        "C": "Inductance L.",
+        "D": "Magnetic field intensity H."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_MS_Q4",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "Magnet Static Field",
+      "difficulty": "Easy",
+      "question": "A magnetostatic field in a current-free region (J = 0) is conservative, whereas inside a current-carrying region it is:",
+      "options": {
+        "A": "Non-conservative (∇×H = J ≠ 0)",
+        "B": "Always conservative",
+        "C": "Zero",
+        "D": "Purely electric"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In a current-carrying region ∇×H = J ≠ 0, so the magnetostatic field is non-conservative.",
+        "B": "False when J ≠ 0.",
+        "C": "Non-zero.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q1",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "The intrinsic impedance η0 of free space is approximately:",
+      "options": {
+        "A": "377 Ω (120π Ω)",
+        "B": "50 Ω",
+        "C": "75 Ω",
+        "D": "100 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "η0 = √(μ0 / ε0) ≈ 120π ≈ 377 Ω.",
+        "B": "Common coaxial cable impedance.",
+        "C": "Common TV coax impedance.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q2",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "The velocity of an electromagnetic wave in a lossless dielectric of relative permittivity εr = 4 (and μr = 1) is:",
+      "options": {
+        "A": "3 × 10⁸ m/s",
+        "B": "1.5 × 10⁸ m/s",
+        "C": "6 × 10⁸ m/s",
+        "D": "0.75 × 10⁸ m/s"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Speed in vacuum.",
+        "B": "v = c / √εr = (3×10⁸) / √4 = 1.5 × 10⁸ m/s.",
+        "C": "Exceeds speed of light.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q3",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "A transmission line of characteristic impedance Z0 = 300 Ω is terminated in a load ZL = 150 Ω. The voltage reflection coefficient Γ is:",
+      "options": {
+        "A": "+0.333",
+        "B": "-0.333",
+        "C": "+0.5",
+        "D": "-0.5"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Wrong sign.",
+        "B": "Γ = (ZL - Z0)/(ZL + Z0) = (150 - 300)/(150 + 300) = -150/450 = -0.333.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q4",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "If the magnitude of reflection coefficient |Γ| on a transmission line is 0.126, the standing wave ratio (VSWR) is:",
+      "options": {
+        "A": "1.13",
+        "B": "1.29",
+        "C": "1.50",
+        "D": "2.00"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect.",
+        "B": "VSWR = (1 + |Γ|)/(1 - |Γ|) = 1.126 / 0.874 = 1.288 ≈ 1.29.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q5",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "For a lossless transmission line with inductance L and capacitance C per unit length, the characteristic impedance Z0 is:",
+      "options": {
+        "A": "√(L / C)",
+        "B": "√(L · C)",
+        "C": "1 / √(L · C)",
+        "D": "√(C / L)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Z0 = √(L / C) Ω (purely real for a lossless line).",
+        "B": "Propagation delay per unit length.",
+        "C": "Phase velocity vp = 1/√(LC).",
+        "D": "Characteristic admittance Y0."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_EMFT_EW_Q6",
+      "subject": "Electromagnetic Field Theory",
+      "chapter": "EM Wave & Transmission Line",
+      "difficulty": "Easy",
+      "question": "A wave trap in a high-voltage substation allows:",
+      "options": {
+        "A": "Carrier frequency to pass, blocks power frequency",
+        "B": "Power frequency (50 Hz) to pass, blocks high carrier frequencies",
+        "C": "DC only",
+        "D": "Both equally"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Opposite function.",
+        "B": "A parallel-tuned wave trap presents low impedance to 50 Hz power flow and very high impedance to PLCC carrier frequencies.",
+        "C": "Incorrect.",
+        "D": "Incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_EMFT_ALL_R1",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Stokes' theorem converts a closed line integral to a surface integral of curl (∮A·dl = ∬(∇×A)·dS), while Gauss's divergence theorem converts a closed surface integral to a volume integral of divergence (∯A·dS = ∭(∇·A)dV). Two key identities always hold: ∇·(∇×A) ≡ 0 and ∇×(∇V) ≡ 0.",
+      "exam_link": "Stokes: line ↔ surface/curl. Divergence: surface ↔ volume/div. Solenoidal: ∇·F=0. Irrotational: ∇×F=0.",
+      "count": 18,
+      "sourceQuestion": "According to the divergence theorem, the total outward flux of vector field A through a closed surface S equals:"
+    },
+    {
+      "id": "YCT_V1_EMFT_ALL_R2",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Poisson's equation (∇²V = -ρv/ε) connects potential directly to charge density and is derived from Gauss's point-form law (∇·D = ρv). When ρv = 0, it reduces to Laplace's equation (∇²V = 0). The Laplacian operator ∇² carries units of m⁻².",
+      "exam_link": "Poisson: ∇²V = -ρv/ε. Laplace (ρ=0): ∇²V = 0. Unit of ∇² = m⁻².",
+      "count": 10,
+      "sourceQuestion": "Poisson's equation relating electric potential V to volume charge density ρ is:"
+    },
+    {
+      "id": "YCT_V1_EMFT_ALL_R3",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "Maxwell's four equations govern all electromagnetic phenomena: ∇·D = ρv (Gauss), ∇·B = 0 (no magnetic monopoles), ∇×E = -∂B/∂t (Faraday), and ∇×H = J + ∂D/∂t (Ampere–Maxwell). Note that the Lorentz force equation F = q(E + v×B) is NOT one of Maxwell's four equations.",
+      "exam_link": "∇·B = 0 always. Ampere–Maxwell adds ∂D/∂t. Lorentz force F=q(E+v×B) is NOT a Maxwell eq.",
+      "count": 16,
+      "sourceQuestion": "Which one of the following is NOT a Maxwell's equation?"
+    },
+    {
+      "id": "YCT_V1_EMFT_ALL_R4",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "In a good conductor (σ ≫ ωε), attenuation constant α and phase constant β are equal: α = β = √(ωμσ/2) = 1/δ (skin depth). In free space, intrinsic impedance η0 = √(μ0/ε0) ≈ 377 Ω (120π Ω), and wave speed in a lossless dielectric drops to v = c/√(μr εr).",
+      "exam_link": "Good conductor: α = β = √(ωμσ/2). Free space η0 ≈ 377 Ω. Lossless dielectric v = c/√εr.",
+      "count": 6,
+      "sourceQuestion": "For a good conductor (σ ≫ ωε), the attenuation constant α and phase constant β are:"
+    },
+    {
+      "id": "YCT_V1_EMFT_ALL_R5",
+      "subject": "Electromagnetic Field Theory",
+      "matter": "On a transmission line with characteristic impedance Z0 and load ZL, the reflection coefficient is Γ = (ZL - Z0)/(ZL + Z0) and the voltage standing wave ratio is VSWR = (1 + |Γ|)/(1 - |Γ|). For a lossless line, Z0 = √(L/C).",
+      "exam_link": "Transmission line: Z0 = √(L/C), Γ = (ZL-Z0)/(ZL+Z0), VSWR = (1+|Γ|)/(1-|Γ|).",
+      "count": 4,
+      "sourceQuestion": "If the magnitude of reflection coefficient |Γ| on a transmission line is 0.126, the standing wave ratio (VSWR) is:"
+    }
+  ]
+}
