@@ -1,0 +1,2892 @@
+{
+  "source_type": "PYQ",
+  "paper_code": "023_2025_SetA",
+  "questions": [
+    {
+      "id": "023_2025_Q1",
+      "subject": "Network Theory",
+      "chapter": "Network Theorems",
+      "difficulty": "Easy",
+      "question": "In the circuit below (20 V DC source in series with a 5 Ω resistor and variable load resistor R_L), what is the maximum power transferred to the load?",
+      "options": {
+        "A": "10 W",
+        "B": "15 W",
+        "C": "20 W",
+        "D": "25 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "10 W is incorrect; it would result from mistakenly dividing by 8R_th instead of 4R_th.",
+        "B": "15 W does not satisfy the maximum power transfer formula P_max = V_th^2 / (4R_th).",
+        "C": "Correct. By the Maximum Power Transfer Theorem, maximum power is transferred when R_L = R_th = 5 Ω, giving P_max = V_th^2 / (4R_th) = 20^2 / (4 × 5) = 400 / 20 = 20 W.",
+        "D": "25 W is incorrect; it does not match V_th^2 / (4R_th) for V_th = 20 V and R_th = 5 Ω."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"2\" font-family=\"sans-serif\" font-size=\"13\"><polyline points=\"70,70 70,30 130,30 135,22 145,38 155,22 165,38 175,22 180,30 250,30 250,65\"/><polyline points=\"250,65 242,70 258,80 242,90 258,100 242,110 250,115 250,150 70,150 70,110\"/><circle cx=\"70\" cy=\"90\" r=\"20\"/><line x1=\"232\" y1=\"108\" x2=\"268\" y2=\"72\"/><polyline points=\"262,72 268,72 268,78\"/><text x=\"48\" y=\"65\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">+</text><text x=\"50\" y=\"122\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">-</text><text x=\"15\" y=\"95\" fill=\"#000\" stroke=\"none\">20 V</text><text x=\"145\" y=\"55\" fill=\"#000\" stroke=\"none\">5 Ω</text><text x=\"272\" y=\"95\" fill=\"#000\" stroke=\"none\">R_L</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q2",
+      "subject": "Network Theory",
+      "chapter": "DC Circuits & Star-Delta Transformation",
+      "difficulty": "Moderate",
+      "question": "Determine the current drawn by the circuit shown below (50 V source in series with a 3 Ω resistor connected to an outer 6 Ω delta network in parallel with an inner 2 Ω star network).",
+      "options": {
+        "A": "5 A",
+        "B": "10 A",
+        "C": "15 A",
+        "D": "20 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "5 A would require a total equivalent resistance of 10 Ω, which is twice the actual equivalent resistance.",
+        "B": "Correct. Converting the inner 2 Ω star to a delta gives 3 × 2 = 6 Ω per arm. Each 6 Ω arm parallels an outer 6 Ω arm to give 3 Ω per delta arm. Between the input node and ground, 3 Ω || (3 Ω + 3 Ω) = 2 Ω. Total resistance = 3 + 2 = 5 Ω, so I = 50 / 5 = 10 A.",
+        "C": "15 A would require a total resistance of 3.33 Ω, which ignores the series 3 Ω resistor or miscalculates the parallel delta.",
+        "D": "20 A would require a total resistance of 2.5 Ω, which is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" font-family=\"sans-serif\" font-size=\"11\"><circle cx=\"45\" cy=\"95\" r=\"16\"/><polyline points=\"45,79 45,30 75,30 80,24 88,36 96,24 104,36 110,30 135,30\"/><polyline points=\"45,111 45,155 280,155\"/><polyline points=\"135,30 135,68 129,73 141,81 129,89 141,97 135,102 135,155\"/><polyline points=\"135,30 185,30 190,24 198,36 206,24 214,36 220,30 280,30\"/><polyline points=\"280,30 280,68 274,73 286,81 274,89 286,97 280,102 280,155\"/><line x1=\"135\" y1=\"30\" x2=\"207\" y2=\"95\"/><line x1=\"280\" y1=\"30\" x2=\"207\" y2=\"95\"/><line x1=\"207\" y1=\"95\" x2=\"207\" y2=\"155\"/><circle cx=\"207\" cy=\"95\" r=\"3\" fill=\"#000\"/><text x=\"32\" y=\"75\" fill=\"#000\" stroke=\"none\">+</text><text x=\"34\" y=\"122\" fill=\"#000\" stroke=\"none\">-</text><text x=\"5\" y=\"99\" fill=\"#000\" stroke=\"none\">50 V</text><text x=\"84\" y=\"50\" fill=\"#000\" stroke=\"none\">3 Ω</text><text x=\"108\" y=\"95\" fill=\"#000\" stroke=\"none\">6 Ω</text><text x=\"198\" y=\"18\" fill=\"#000\" stroke=\"none\">6 Ω</text><text x=\"290\" y=\"95\" fill=\"#000\" stroke=\"none\">6 Ω</text><text x=\"155\" y=\"76\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"235\" y=\"76\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"214\" y=\"132\" fill=\"#000\" stroke=\"none\">2 Ω</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q3",
+      "subject": "Network Theory",
+      "chapter": "AC Circuits",
+      "difficulty": "Easy",
+      "question": "A voltage of v = 20 sin(314t + 30°) is applied across an RLC series circuit, where R = 5 Ω, X_L = 25 Ω and X_C = 20 Ω. The current through the circuit will be:",
+      "options": {
+        "A": "1 A",
+        "B": "1.4 A",
+        "C": "2 A",
+        "D": "2.8 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1 A is half the actual RMS current.",
+        "B": "1.4 A (√2 A) results from dividing RMS voltage by 10 Ω instead of 5√2 Ω.",
+        "C": "Correct. Z = √(R^2 + (X_L - X_C)^2) = √(5^2 + 5^2) = 5√2 Ω. With V_rms = 20/√2 V, I_rms = V_rms / Z = (20/√2) / (5√2) = 20 / 10 = 2 A.",
+        "D": "2.8 A (2√2 A) is the peak (maximum) current I_m = V_m / Z = 20 / (5√2), whereas AC current is expressed as RMS value."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q4",
+      "subject": "Network Theory",
+      "chapter": "Resonance",
+      "difficulty": "Easy",
+      "question": "Which of the following condition is true for both series and parallel resonance?",
+      "options": {
+        "A": "Impedance is minimum",
+        "B": "Current is minimum",
+        "C": "Power factor is zero",
+        "D": "Power factor is unity"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Impedance is minimum only in series resonance; in parallel resonance, impedance is maximum.",
+        "B": "Current is minimum only in parallel resonance; in series resonance, current is maximum.",
+        "C": "Zero power factor occurs in purely reactive circuits, whereas at resonance the reactive components cancel out.",
+        "D": "Correct. At both series and parallel resonance, inductive and capacitive reactances cancel out, making the circuit purely resistive with unity power factor (cos φ = 1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q5",
+      "subject": "Network Theory",
+      "chapter": "AC Fundamentals & Waveforms",
+      "difficulty": "Moderate",
+      "question": "Calculate the form factor of the half-rectified square voltage shown below (20 V from 0 to 0.1 s, 0 V from 0.1 to 0.2 s, repeating with period T = 0.2 s).",
+      "options": {
+        "A": "1.4",
+        "B": "1",
+        "C": "2.8",
+        "D": "2"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Average value V_avg = (20 × 0.1) / 0.2 = 10 V. RMS value V_rms = √((20^2 × 0.1) / 0.2) = √200 = 10√2 V. Form factor = V_rms / V_avg = 10√2 / 10 = √2 ≈ 1.414 ≈ 1.4.",
+        "B": "1 is the form factor of a full (symmetric) square wave or pure DC, not a half-rectified square wave.",
+        "C": "2.8 is twice the actual form factor (2√2).",
+        "D": "2 is the ratio of peak value to average value, not the form factor."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"40\" y1=\"145\" x2=\"300\" y2=\"145\"/><polyline points=\"294,141 300,145 294,149\"/><line x1=\"50\" y1=\"160\" x2=\"50\" y2=\"25\"/><polyline points=\"46,31 50,25 54,31\"/><polyline points=\"50,145 50,55 110,55 110,145 170,145 170,55 230,55 230,145\"/><text x=\"30\" y=\"30\" fill=\"#000\" stroke=\"none\">V</text><text x=\"56\" y=\"47\" fill=\"#000\" stroke=\"none\">20 V</text><text x=\"36\" y=\"162\" fill=\"#000\" stroke=\"none\">0</text><text x=\"100\" y=\"162\" fill=\"#000\" stroke=\"none\">0.1</text><text x=\"114\" y=\"138\" fill=\"#000\" stroke=\"none\">T/2</text><text x=\"160\" y=\"162\" fill=\"#000\" stroke=\"none\">0.2</text><text x=\"174\" y=\"138\" fill=\"#000\" stroke=\"none\">T</text><text x=\"220\" y=\"162\" fill=\"#000\" stroke=\"none\">0.3</text><text x=\"275\" y=\"165\" fill=\"#000\" stroke=\"none\">t(s)</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q6",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Inductance & Energy Storage",
+      "difficulty": "Easy",
+      "question": "How much energy is stored by a 100 mH inductance with a current of 1 A?",
+      "options": {
+        "A": "0.01 J",
+        "B": "1 J",
+        "C": "0.05 J",
+        "D": "5 J"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "0.01 J results from an error in converting millihenries or applying the 1/2 factor.",
+        "B": "1 J is incorrect; it would require an inductance of 2 H at 1 A.",
+        "C": "Correct. Energy stored in an inductor is E = (1/2) L I^2 = 0.5 × (100 × 10^-3) × 1^2 = 0.05 J.",
+        "D": "5 J is 100 times too large due to a decimal conversion error."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q7",
+      "subject": "Network Theory",
+      "chapter": "AC Circuits",
+      "difficulty": "Moderate",
+      "question": "A coil has an inductance of 0.35 H and is joined in series with a resistance of 110 Ω. When an alternating voltage of 220 V, 50 Hz is applied to it, the wattless component of current is:",
+      "options": {
+        "A": "0.5 A",
+        "B": "0.7 A",
+        "C": "0.9 A",
+        "D": "1 A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.5 A is half the actual reactive (wattless) current.",
+        "B": "0.7 A (1/√2 A) is incorrect; it corresponds to sin φ alone rather than I sin φ.",
+        "C": "0.9 A does not match the circuit impedance values.",
+        "D": "Correct. X_L = 2πfL = 2 × (22/7) × 50 × 0.35 = 110 Ω. Z = √(110^2 + 110^2) = 110√2 Ω. I = 220 / (110√2) = √2 A. Wattless current = I sin φ = √2 × (110 / 110√2) = 1 A."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q8",
+      "subject": "Network Theory",
+      "chapter": "DC Circuits & Bridge Networks",
+      "difficulty": "Easy",
+      "question": "The resistance between the terminals A and B of the circuit shown (a square of four 2 Ω resistors with a 2 Ω diagonal resistor connecting the other two opposite corners) is:",
+      "options": {
+        "A": "1 Ω",
+        "B": "2 Ω",
+        "C": "5 Ω",
+        "D": "7 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 Ω would result from four 2 Ω resistors in parallel without series combination.",
+        "B": "Correct. The circuit is a balanced Wheatstone bridge (2×2 = 2×2), so no current flows through the diagonal 2 Ω resistor. The remaining two parallel paths of (2 + 2) = 4 Ω each yield R_AB = 4 || 4 = 2 Ω.",
+        "C": "5 Ω is an incorrect summation of the branch resistances.",
+        "D": "7 Ω is incorrect; the resistors are not connected in series."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"2\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"95\" y=\"30\" width=\"130\" height=\"120\"/><line x1=\"95\" y1=\"150\" x2=\"225\" y2=\"30\"/><circle cx=\"95\" cy=\"30\" r=\"3\" fill=\"#000\"/><circle cx=\"225\" cy=\"150\" r=\"3\" fill=\"#000\"/><text x=\"76\" y=\"32\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">A</text><text x=\"233\" y=\"156\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">B</text><text x=\"150\" y=\"22\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"150\" y=\"168\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"68\" y=\"95\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"234\" y=\"95\" fill=\"#000\" stroke=\"none\">2 Ω</text><text x=\"135\" y=\"88\" fill=\"#000\" stroke=\"none\">2 Ω</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q9",
+      "subject": "Network Theory",
+      "chapter": "AC Fundamentals & Waveforms",
+      "difficulty": "Easy",
+      "question": "If form factor of a sinusoidal wave is 1.11, then the form factor of triangular wave will:",
+      "options": {
+        "A": "also be 1.11",
+        "B": "be less than 1.11",
+        "C": "be more than 1.11",
+        "D": "be equal to 1"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1.11 is specific to a pure sinusoidal waveform (π / (2√2)).",
+        "B": "A waveform with a flatter top (like a square wave) has a form factor less than 1.11, not a sharper triangular wave.",
+        "C": "Correct. For a triangular wave, V_rms = V_m/√3 and V_avg = V_m/2, so Form Factor = 2/√3 ≈ 1.155, which is more than 1.11.",
+        "D": "A form factor of 1 applies to a symmetric square wave or pure DC."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q10",
+      "subject": "Network Theory",
+      "chapter": "Magnetically Coupled Circuits",
+      "difficulty": "Easy",
+      "question": "Dot convention in coupled circuits is used to:",
+      "options": {
+        "A": "Determine the polarity of the mutually induced voltage in coils",
+        "B": "Determine the polarity of the self induced voltage in coils",
+        "C": "Measure the self inductance",
+        "D": "Measure the voltage drop in coils due to self induction"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. The dot convention indicates the relative winding sense of coupled coils so the polarity of mutually induced EMF can be determined without drawing the physical core.",
+        "B": "Self-induced voltage polarity depends only on the current direction in the same coil and Lenz's law, not dot markings.",
+        "C": "Dot convention specifies polarity, not the magnitude of self-inductance.",
+        "D": "Self-inductive voltage drop L(di/dt) does not depend on dot markings."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q11",
+      "subject": "Electromagnetic Theory",
+      "chapter": "Magnetostatics",
+      "difficulty": "Moderate",
+      "question": "Assertion [A]: Magnetic field lines can never cross each other. Reason [R]: Magnetic field lines can never form closed loop around empty space.",
+      "options": {
+        "A": "Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+        "B": "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+        "C": "[A] is true, [R] is false",
+        "D": "[A] is false, [R] is true"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. [A] is true because at any point the magnetic field has a single unique direction. [R] is also true by Ampere's law (∮B·dl = μ_0 I_enc = 0 in current-free empty space), but [R] does not explain why field lines cannot intersect.",
+        "B": "Although both statements are true, [R] is a consequence of Ampere's law, not the reason field lines cannot cross.",
+        "C": "[R] is true because a closed magnetic field line must enclose a net current (or changing electric flux).",
+        "D": "[A] is definitely true; intersecting field lines would imply two different field directions at one point."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q12",
+      "subject": "Electromagnetic Theory",
+      "chapter": "Magnetic Dipole & Potential",
+      "difficulty": "Moderate",
+      "question": "The magnetic potential due to a short dipole of the magnetic moment 2√2 A·m² at a point 2 m away from it along the axis of the dipole is:",
+      "options": {
+        "A": "10^-7 / √2 T·m",
+        "B": "10^-5 / √2 T·m",
+        "C": "10^-4 / √2 T·m",
+        "D": "10^-9 / √2 T·m"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Magnetic potential along the axis (θ = 0°) is V_m = (μ_0 / 4π) × (M cos θ / r^2) = 10^-7 × (2√2 / 2^2) = 10^-7 × (√2 / 2) = 10^-7 / √2 T·m.",
+        "B": "10^-5 / √2 T·m is off by a factor of 100 due to an incorrect value of μ_0 / 4π.",
+        "C": "10^-4 / √2 T·m is off by a factor of 1000.",
+        "D": "10^-9 / √2 T·m is off by a factor of 10^-2."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q13",
+      "subject": "Electromagnetic Theory",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "Moderate",
+      "question": "A circular loop is moving out of a uniform magnetic field region to a field-free region with a constant velocity v. The field is normal to the loop, then:",
+      "options": {
+        "A": "The induced electromotive force (emf) in the loop is constant",
+        "B": "The induced electromotive force (emf) in the loop is varying",
+        "C": "The induced electromotive force (emf) is zero",
+        "D": "The induced electromotive force (emf) cannot be determined"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A constant EMF occurs for a rectangular loop exiting at constant velocity, because the effective length cutting flux remains constant.",
+        "B": "Correct. As a circular loop exits the field, the chord length crossing the boundary continuously changes, causing the rate of change of area (dA/dt) and hence induced EMF (e = B dA/dt) to vary.",
+        "C": "EMF is zero only when the loop is completely inside or completely outside the uniform field.",
+        "D": "The EMF can be determined analytically from the geometry of the circular segment."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q14",
+      "subject": "Electromagnetic Theory",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "Moderate",
+      "question": "A current-carrying infinitely long wire is kept along the diameter of a circular wire loop without touching it. Then correct statements are: (I) The emf induced in the loop is zero if the current is constant. (II) The emf induced in the loop is finite if the current is constant. (III) The emf induced in the loop is zero if the current decreases at a steady rate. (IV) The emf induced in the loop is finite if the current is decreasing at a steady rate.",
+      "options": {
+        "A": "(I), (II)",
+        "B": "(I), (IV)",
+        "C": "(I), (III)",
+        "D": "(II), (IV)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "(II) is false because a constant current produces no change in flux, and net flux is zero anyway.",
+        "B": "(IV) is false because even when the current changes, the magnetic flux entering one half of the loop equals the flux leaving the other half.",
+        "C": "Correct. By symmetry, the magnetic field points into the plane on one side of the diameter and out of the plane on the other side, making the net magnetic flux through the loop identically zero at all times. Thus induced EMF is always zero whether current is constant or changing.",
+        "D": "Both (II) and (IV) are false since net flux linkage is always zero."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q15",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "Easy",
+      "question": "The current in a 0.5 mH coil increases by 200 mA in 0.1 second. The induced emf will be:",
+      "options": {
+        "A": "+1 V",
+        "B": "-1 V",
+        "C": "+1 mV",
+        "D": "-1 mV"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "+1 V has both the wrong magnitude (off by 1000) and wrong sign.",
+        "B": "-1 V is 1000 times too large due to overlooking milli-prefixes.",
+        "C": "+1 mV has the right magnitude but omits the negative sign from Lenz's law.",
+        "D": "Correct. By Faraday's and Lenz's laws, e = -L (ΔI / Δt) = -(0.5 × 10^-3) × (200 × 10^-3 / 0.1) = -1 × 10^-3 V = -1 mV."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q16",
+      "subject": "Electromagnetic Theory",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "Moderate",
+      "question": "Assertion [A]: A moving conductor in a magnetic field can be replaced by a battery of emf e = Blv and negative terminal is that end towards which electrons are moving due to magnetic force. Reason [R]: The dynamically induced emf will exist only when all three magnetic field B (Wb/m²), velocity v (m/s) and conductor length l (m) are mutually perpendicular.",
+      "options": {
+        "A": "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+        "B": "Both [A] and [R] are individually true but [R] is not the correct explanation of [A]",
+        "C": "[A] is true, [R] is false",
+        "D": "[A] is false, [R] is true"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "[R] is false because dynamically induced EMF exists at any non-parallel angle θ (e = Blv sin θ), not only when mutually perpendicular.",
+        "B": "[R] is not true; mutual perpendicularity gives maximum EMF, not the sole condition for EMF to exist.",
+        "C": "Correct. [A] is true because Lorentz force pushes free electrons to one end, making it negative and the other positive, acting like an EMF source. [R] is false because EMF e = Blv sin θ exists for any angle θ ≠ 0° or 180°.",
+        "D": "[A] is true and [R] is false, the opposite of this option."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q17",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Magnetic Circuits",
+      "difficulty": "Easy",
+      "question": "A constant current is maintained in a solenoid. Which of the following quantities will increase if an iron rod is inserted in the solenoid along its axis? (i) Magnetic field at the centre (ii) Magnetic flux/field linked with the solenoid (iii) Heating effect of current (iv) Rate of joule heating",
+      "options": {
+        "A": "(i), (ii)",
+        "B": "(i), (iii)",
+        "C": "(i), (iv)",
+        "D": "(ii), (iv)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Inserting a ferromagnetic iron rod greatly increases relative permeability μ_r, which increases both the magnetic field B = μ_0 μ_r n I at the centre and the total magnetic flux linked with the solenoid.",
+        "B": "Heating effect (I^2 R t) does not change because current I and wire resistance R remain constant.",
+        "C": "Rate of Joule heating (I^2 R) is unaffected by core permeability under constant DC current.",
+        "D": "(iv) is incorrect because Joule heating depends only on I^2 R."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q18",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Electromagnetic Induction",
+      "difficulty": "Easy",
+      "question": "The radius of a circular coil having 50 turns is 2 cm. Its plane is normal to the magnetic field. The magnetic field changes from 2 T to 4 T in 3.14 sec. The induced emf in the coil will be:",
+      "options": {
+        "A": "4 mV",
+        "B": "0.4 V",
+        "C": "0.12 V",
+        "D": "0.04 V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "4 mV (0.004 V) is off by a factor of 10.",
+        "B": "0.4 V is 10 times larger than the actual induced EMF.",
+        "C": "0.12 V is incorrect; it may result from using B_final + B_initial instead of ΔB.",
+        "D": "Correct. Area A = πr^2 = 3.14 × (0.02)^2 = 3.14 × 4 × 10^-4 m^2. Induced EMF e = N A (ΔB / Δt) = 50 × (3.14 × 4 × 10^-4) × (2 / 3.14) = 0.04 V."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q19",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Magnetic Circuits",
+      "difficulty": "Easy",
+      "question": "In a composite series magnetic circuit, magnetic lines of force tend to bulge out when crossing an air gap. This effect is known as:",
+      "options": {
+        "A": "Magnetic leakage",
+        "B": "Fringing",
+        "C": "M.M.F drop",
+        "D": "Leakage drop"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Magnetic leakage refers to flux that does not follow the intended useful path through the air gap.",
+        "B": "Correct. Fringing is the spreading or bulging out of magnetic flux lines at the edges of an air gap due to mutual repulsion of parallel flux lines, which increases the effective cross-sectional area of the air gap.",
+        "C": "M.M.F drop (H·l) is the magnetic potential consumed across a section of the magnetic circuit.",
+        "D": "Leakage drop is not the term used for flux bulging at an air gap."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q20",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Magnetic Circuits",
+      "difficulty": "Easy",
+      "question": "Match the similarity between magnetic and electric circuits: (a) m.m.f. (ampere-turns), (b) Magnetic intensity H = NI/l, (c) Permeance, (d) Permeability — with Column B: (i) Electric intensity E = V/d, (ii) Conductance, (iii) Conductivity, (iv) e.m.f. (volts).",
+      "options": {
+        "A": "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+        "B": "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+        "C": "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+        "D": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Incorrect; m.m.f. corresponds to e.m.f., not electric intensity.",
+        "B": "Correct. In the magnetic-electric analogy: m.m.f. ↔ e.m.f. (iv), magnetic field intensity H ↔ electric field intensity E (i), permeance (1/reluctance) ↔ conductance (1/resistance) (ii), and permeability μ ↔ conductivity σ (iii).",
+        "C": "Incorrect; m.m.f. is analogous to e.m.f., not conductance.",
+        "D": "Incorrect; magnetic intensity H matches electric intensity E (i), not conductance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q21",
+      "subject": "Electrical Machines",
+      "chapter": "DC Generators",
+      "difficulty": "Easy",
+      "question": "The magnetic field produced by the armature of a DC generator has the following effect on the main field flux:",
+      "options": {
+        "A": "Demagnetisation",
+        "B": "Cross magnetisation",
+        "C": "Field enhancement",
+        "D": "Both demagnetisation and cross magnetisation"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Demagnetisation is only one component of armature reaction when brushes are shifted.",
+        "B": "Cross magnetisation (flux distortion) is only one component of armature reaction.",
+        "C": "Armature reaction weakens rather than enhances the main field flux.",
+        "D": "Correct. Armature reaction in a DC generator produces both cross-magnetisation (distorting the main flux and shifting the MNA) and demagnetisation (weakening the net main field flux)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q22",
+      "subject": "Electrical Machines",
+      "chapter": "DC Motors",
+      "difficulty": "Easy",
+      "question": "In a DC shunt motor, what happens to the speed when the load is increased from no-load to full load?",
+      "options": {
+        "A": "Remains constant",
+        "B": "Reduces slightly",
+        "C": "Reduces drastically",
+        "D": "Increases slightly"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Speed is approximately constant, not strictly constant, because of the small I_a R_a voltage drop.",
+        "B": "Correct. In a DC shunt motor, N ∝ (V - I_a R_a) / Φ. Since Φ is nearly constant and I_a R_a is small, increasing load causes only a slight drop in speed (about 2–5%).",
+        "C": "Drastic speed reduction with load is characteristic of a DC series motor, not a shunt motor.",
+        "D": "Speed decreases rather than increases unless armature reaction is abnormally strong (differentially compounded)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q23",
+      "subject": "Electrical Machines",
+      "chapter": "DC Motors",
+      "difficulty": "Easy",
+      "question": "A 220 V DC series motor produces 40 Nm torque at an armature current of 10 A. When the armature current is 20 A, the developed torque will be:",
+      "options": {
+        "A": "56.6 Nm",
+        "B": "80 Nm",
+        "C": "120 Nm",
+        "D": "160 Nm"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "56.6 Nm (40√2) incorrectly assumes torque varies with √I_a.",
+        "B": "80 Nm assumes linear proportionality (T ∝ I_a), which applies to a DC shunt motor or a fully saturated series motor.",
+        "C": "120 Nm is incorrect; doubling current quadruples torque in the unsaturated region.",
+        "D": "Correct. In an unsaturated DC series motor, Φ ∝ I_a, so T ∝ I_a^2. Thus T_2 = 40 × (20/10)^2 = 40 × 4 = 160 Nm."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q24",
+      "subject": "Electrical Machines",
+      "chapter": "Transformers",
+      "difficulty": "Easy",
+      "question": "When the load on a single-phase transformer is increased from no-load to full load, the core loss in the transformer will:",
+      "options": {
+        "A": "Slightly reduce",
+        "B": "Slightly increase",
+        "C": "Considerably increase",
+        "D": "Remain constant"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Core loss does not decrease significantly with load under constant supply voltage and frequency.",
+        "B": "Copper loss increases with load (proportional to I^2), not core loss.",
+        "C": "Considerable increase applies to copper (I^2 R) losses, not core (iron) losses.",
+        "D": "Correct. Transformer core loss (hysteresis + eddy current loss) depends on supply voltage and frequency (mutual flux), which remain essentially constant from no-load to full load."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q25",
+      "subject": "Electrical Machines",
+      "chapter": "Three-Phase Transformers",
+      "difficulty": "Moderate",
+      "question": "In an 11 kV / 110 kV star/delta transformer, the phase transformation ratio is:",
+      "options": {
+        "A": "10",
+        "B": "10/√3",
+        "C": "10√3",
+        "D": "None of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "10 is the line-to-line voltage ratio (110 kV / 11 kV), not the phase transformation ratio.",
+        "B": "10/√3 would be the phase transformation ratio for a Delta/Star transformer, not Star/Delta.",
+        "C": "Correct. Primary (Star) phase voltage V_ph1 = 11 / √3 kV; Secondary (Delta) phase voltage V_ph2 = 110 kV. Phase transformation ratio K = V_ph2 / V_ph1 = 110 / (11/√3) = 10√3.",
+        "D": "Option C gives the exact value."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q26",
+      "subject": "Electrical Machines",
+      "chapter": "Three-Phase Transformers",
+      "difficulty": "Moderate",
+      "question": "A 4000 V / 400 V delta-star transformer has 10 A third harmonic current in all the three secondary phases. What is the magnitude of the third harmonic line current on the primary side?",
+      "options": {
+        "A": "Zero",
+        "B": "1 A",
+        "C": "0.577 A",
+        "D": "1.73 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Third harmonic currents are co-phasal (zero-sequence) in all three phases. On the primary delta side, they circulate strictly within the closed delta winding and cancel out at the line terminals, giving zero third harmonic line current.",
+        "B": "1 A is the third harmonic phase current circulating inside the delta winding, not the line current.",
+        "C": "0.577 A (1/√3 A) is incorrect; triplen harmonics cannot enter or leave a 3-wire delta line.",
+        "D": "1.73 A (√3 A) incorrectly multiplies the phase current by √3 as if it were a positive-sequence fundamental current."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q27",
+      "subject": "Electrical Machines",
+      "chapter": "Synchronous Generators",
+      "difficulty": "Easy",
+      "question": "An alternator generates 400 V, 50 Hz when excited with 4 A field current. Assuming the magnetic circuit is unsaturated, the generated voltage when operating at 40 Hz and 6 A field current is:",
+      "options": {
+        "A": "320 V",
+        "B": "480 V",
+        "C": "600 V",
+        "D": "720 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "320 V accounts only for the frequency drop (400 × 40/50) and ignores the field current increase.",
+        "B": "Correct. In an unsaturated alternator, E ∝ f · I_f. Therefore E_2 = 400 × (40/50) × (6/4) = 400 × 0.8 × 1.5 = 480 V.",
+        "C": "600 V accounts only for the field current increase (400 × 6/4) and ignores the frequency drop.",
+        "D": "720 V is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q28",
+      "subject": "Electrical Machines",
+      "chapter": "Parallel Operation of Alternators",
+      "difficulty": "Moderate",
+      "question": "Two alternators are connected in parallel and equally share the load of an inductive load connected across the pair. If the excitation of one of the alternators is increased, then:",
+      "options": {
+        "A": "Its power factor will increase",
+        "B": "Its load share will increase",
+        "C": "Its load share will decrease",
+        "D": "Both alternators will stop generating"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "For an inductive load, increasing excitation makes the alternator supply more lagging reactive power, which decreases its power factor.",
+        "B": "Correct. Increasing the excitation of one alternator increases its reactive power (kVAR) output and armature current, thereby increasing its apparent (kVA) load share while active power (kW) depends on prime-mover input.",
+        "C": "Its reactive/kVA load share increases rather than decreases when excitation is raised.",
+        "D": "Changing excitation within limits simply shifts reactive power sharing; it does not stop generation."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q29",
+      "subject": "Electrical Machines",
+      "chapter": "Induction Motors",
+      "difficulty": "Easy",
+      "question": "What happens when a set of equal low resistances is inserted in each phase of the rotor circuit of a slip ring induction motor?",
+      "options": {
+        "A": "The speed increases",
+        "B": "The power factor decreases",
+        "C": "The starting torque decreases",
+        "D": "The starting torque increases"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Adding rotor resistance increases slip, so the running speed decreases.",
+        "B": "Adding rotor resistance increases R_2/Z_2, which improves (increases) the starting power factor.",
+        "C": "Starting torque increases (up to maximum torque when R_2 = X_2), not decreases.",
+        "D": "Correct. Inserting external resistance in the rotor circuit of a slip-ring induction motor increases starting torque while simultaneously limiting starting current and improving starting power factor."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q30",
+      "subject": "Electrical Machines",
+      "chapter": "Induction Motors",
+      "difficulty": "Moderate",
+      "question": "The input power of a three-phase, 50 Hz, 1440 rpm induction motor is 22 kW. The stator copper loss and core loss are 1 kW each. Then the rotor copper loss will be:",
+      "options": {
+        "A": "800 W",
+        "B": "840 W",
+        "C": "880 W",
+        "D": "Cannot be found with given data"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. For 1440 rpm at 50 Hz, synchronous speed N_s = 1500 rpm (4 poles), so slip s = (1500 - 1440)/1500 = 0.04. Air-gap power P_g = 22 - 1 - 1 = 20 kW. Rotor copper loss = s × P_g = 0.04 × 20,000 = 800 W.",
+        "B": "840 W results from subtracting only 1 kW stator loss (0.04 × 21,000).",
+        "C": "880 W results from applying slip directly to input power (0.04 × 22,000) without subtracting stator losses.",
+        "D": "All required data is present because N_s = 1500 rpm is uniquely implied by 1440 rpm at 50 Hz."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q31",
+      "subject": "Digital Electronics",
+      "chapter": "Number Systems & Codes",
+      "difficulty": "Easy",
+      "question": "How many bits are required to represent a decimal number in the range from 0 to 999 using binary code and using BCD code respectively?",
+      "options": {
+        "A": "10, 16",
+        "B": "12, 10",
+        "C": "10, 12",
+        "D": "16, 10"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "16 bits is for 4 BCD digits (0–9999), not 3 digits.",
+        "B": "12, 10 reverses the binary and BCD bit counts.",
+        "C": "Correct. In pure binary, 2^10 = 1024 > 999, so 10 bits are needed. In BCD, each of the 3 decimal digits requires 4 bits, totaling 3 × 4 = 12 bits.",
+        "D": "16, 10 is incorrect for both binary and BCD."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q32",
+      "subject": "Digital Electronics",
+      "chapter": "Combinational Circuits",
+      "difficulty": "Easy",
+      "question": "The logic expression Y = A'B'·D_0 + A'B·D_1 + AB'·D_2 + AB·D_3 is that of a:",
+      "options": {
+        "A": "Decoder",
+        "B": "Encoder",
+        "C": "Multiplexer",
+        "D": "De-multiplexer"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "A decoder has multiple outputs (one per minterm) and no data inputs D_0–D_3.",
+        "B": "An encoder converts multiple active input lines into a binary code output.",
+        "C": "Correct. This is the standard Boolean equation of a 4:1 Multiplexer (MUX), where select lines A and B route one of the four data inputs D_0–D_3 to the single output Y.",
+        "D": "A demultiplexer has one data input and multiple output lines."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q33",
+      "subject": "Digital Electronics",
+      "chapter": "Boolean Algebra & Minimization",
+      "difficulty": "Easy",
+      "question": "Find the minterms of the following Boolean expression F(x, y, z) = xy + yz + xy'z:",
+      "options": {
+        "A": "Σ(3, 5, 6, 7)",
+        "B": "Σ(3, 4, 6, 7)",
+        "C": "Σ(3, 6, 7, 8)",
+        "D": "Σ(3, 4, 5, 6)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Expanding to canonical SOP: xy = xyz + xyz' (m_7, m_6); yz = xyz + x'yz (m_7, m_3); xy'z = m_5. Combining gives Σ(3, 5, 6, 7).",
+        "B": "m_4 (xy'z') is not present in the expression; xy'z is m_5.",
+        "C": "m_8 does not exist for a 3-variable function (valid minterms are 0 to 7).",
+        "D": "m_4 is absent and m_7 is missing from this option."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q34",
+      "subject": "Digital Electronics",
+      "chapter": "Sequential Circuits",
+      "difficulty": "Easy",
+      "question": "A square wave of 1 kHz is applied as the clock signal to the D-type flip-flop circuit where Q̄ is connected back to D. Q will be a square wave of what frequency?",
+      "options": {
+        "A": "1 kHz",
+        "B": "500 Hz",
+        "C": "250 Hz",
+        "D": "2 kHz"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 kHz is the input clock frequency; the flip-flop toggles once per clock cycle, halving the frequency.",
+        "B": "Correct. Feeding Q̄ back to D makes the D flip-flop toggle on every active clock edge (divide-by-2 counter), so f_out = f_clk / 2 = 1 kHz / 2 = 500 Hz.",
+        "C": "250 Hz would require two cascaded toggle flip-flops (divide-by-4).",
+        "D": "A flip-flop divides clock frequency; it cannot double it."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" font-family=\"sans-serif\" font-size=\"12\"><rect x=\"100\" y=\"45\" width=\"120\" height=\"105\"/><polyline points=\"100,120 112,128 100,136\"/><line x1=\"35\" y1=\"128\" x2=\"100\" y2=\"128\"/><line x1=\"220\" y1=\"75\" x2=\"290\" y2=\"75\"/><polyline points=\"220,128 245,128 245,20 75,20 75,75 100,75\"/><text x=\"106\" y=\"79\" fill=\"#000\" stroke=\"none\">D</text><text x=\"116\" y=\"132\" fill=\"#000\" stroke=\"none\">Ck</text><text x=\"155\" y=\"62\" fill=\"#000\" stroke=\"none\">S</text><text x=\"155\" y=\"142\" fill=\"#000\" stroke=\"none\">R</text><text x=\"135\" y=\"94\" fill=\"#000\" stroke=\"none\">D-type</text><text x=\"135\" y=\"110\" fill=\"#000\" stroke=\"none\">flip-flop</text><text x=\"202\" y=\"79\" fill=\"#000\" stroke=\"none\">Q</text><text x=\"200\" y=\"132\" fill=\"#000\" stroke=\"none\">Q&#x0304;</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q35",
+      "subject": "Digital Electronics",
+      "chapter": "Counters",
+      "difficulty": "Easy",
+      "question": "The minimum number of flip-flops needed for counting up to 300 is:",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "7 flip-flops can count up to 2^7 - 1 = 127 states (128 total states), which is insufficient.",
+        "B": "8 flip-flops can count up to 2^8 - 1 = 255 (256 total states), which is less than 300.",
+        "C": "Correct. Since 2^8 = 256 < 300 ≤ 512 = 2^9, a minimum of 9 flip-flops is required.",
+        "D": "10 flip-flops can count up to 1023, which is more than the minimum required."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q36",
+      "subject": "Digital Electronics",
+      "chapter": "Shift Registers",
+      "difficulty": "Easy",
+      "question": "How long will it take to shift an 8-bit number into an 8-bit serial input-parallel output (SIPO) shift register if the clock is set at 10 MHz?",
+      "options": {
+        "A": "100 ns",
+        "B": "800 ns",
+        "C": "400 ns",
+        "D": "200 ns"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "100 ns is the duration of a single clock cycle (shifts only 1 bit).",
+        "B": "Correct. Clock period T = 1 / (10 MHz) = 100 ns. Loading 8 bits serially requires 8 clock pulses, taking 8 × 100 ns = 800 ns.",
+        "C": "400 ns corresponds to 4 clock cycles (4 bits).",
+        "D": "200 ns corresponds to 2 clock cycles (2 bits)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q37",
+      "subject": "Microprocessors",
+      "chapter": "8085 Assembly Programming",
+      "difficulty": "Moderate",
+      "question": "An 8085 microprocessor accesses two memory locations (2501 H) and (2502 H) containing 27 H and B1 H respectively. The program executes: LXI H, 2501H; MVI A, 21H; INX H; ADD M; INX H; MOV M, A; HLT. At the end, memory location 2503 H contains the decimal number:",
+      "options": {
+        "A": "210",
+        "B": "216",
+        "C": "72",
+        "D": "78"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. HL starts at 2501H, A = 21H. First INX H points HL to 2502H (data B1H). ADD M computes 21H + B1H = D2H. Second INX H points HL to 2503H and stores D2H. In decimal, D2H = 13 × 16 + 2 = 210.",
+        "B": "216 (D8H) would occur if 27H were added to B1H instead of 21H.",
+        "C": "72 (48H) results from mistakenly adding 21H + 27H (ignoring the first INX H).",
+        "D": "78 (4EH) is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q38",
+      "subject": "Microprocessors",
+      "chapter": "8085 Timing & Machine Cycles",
+      "difficulty": "Easy",
+      "question": "The instruction RET in 8085 executes with the following series of machine cycles:",
+      "options": {
+        "A": "Fetch, read, write",
+        "B": "Fetch, write, write",
+        "C": "Fetch, read, read",
+        "D": "Fetch, read"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "RET pops a 16-bit return address from the stack (reads memory); it does not write to memory.",
+        "B": "Fetch, write, write corresponds to PUSH or CALL (saving to stack), not RET.",
+        "C": "Correct. Unconditional RET uses 3 machine cycles (10 T-states): Opcode Fetch (4T), Memory Read for PCL (3T), and Memory Read for PCH (3T).",
+        "D": "Two cycles (Fetch, read) can only read 1 byte, whereas a return address is 2 bytes (16 bits)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q39",
+      "subject": "Microprocessors",
+      "chapter": "8085 Architecture",
+      "difficulty": "Easy",
+      "question": "Which stack is used in 8085 microprocessors?",
+      "options": {
+        "A": "FIFO",
+        "B": "LIFO",
+        "C": "FILO",
+        "D": "LILO"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "FIFO (First In First Out) describes a queue, not a stack.",
+        "B": "Correct. The 8085 stack is a LIFO (Last In First Out) memory structure managed by the 16-bit Stack Pointer (SP).",
+        "C": "While functionally equivalent to LIFO, LIFO is the standard microprocessor terminology for stack operation.",
+        "D": "LILO is not a standard data structure term for microprocessor stacks."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q40",
+      "subject": "Microprocessors",
+      "chapter": "8085 Timing & Machine Cycles",
+      "difficulty": "Easy",
+      "question": "The clock frequency of an 8085 microprocessor is 5 MHz. If the time required to execute an instruction is 1.4 μs, then the number of T-states needed for executing this instruction is:",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "4",
+        "D": "1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. One T-state duration T = 1 / (5 MHz) = 0.2 μs. Number of T-states = 1.4 μs / 0.2 μs = 7.",
+        "B": "6 T-states would take 1.2 μs at 5 MHz.",
+        "C": "4 T-states would take 0.8 μs at 5 MHz.",
+        "D": "1 T-state takes 0.2 μs at 5 MHz."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q41",
+      "subject": "Power Systems",
+      "chapter": "Power System Stability",
+      "difficulty": "Moderate",
+      "question": "A synchronous generator has synchronous reactance X_s = 0.5 Ω, rated voltage V = 220 V, delivering power at unity power factor (with E ≈ V = 220 V). Calculate the power output of the generator at a power angle of δ = 30°:",
+      "options": {
+        "A": "48.4 kW",
+        "B": "52.6 kW",
+        "C": "46.2 kW",
+        "D": "54.8 kW"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Using the power-angle equation P = (E·V / X_s) sin δ with E = V = 220 V, P = (220 × 220 / 0.5) × sin 30° = 96,800 × 0.5 = 48,400 W = 48.4 kW.",
+        "B": "52.6 kW does not match (220^2 / 0.5) × 0.5.",
+        "C": "46.2 kW is incorrect.",
+        "D": "54.8 kW is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q42",
+      "subject": "Power Systems",
+      "chapter": "Per-Unit System",
+      "difficulty": "Moderate",
+      "question": "An alternator is rated as 150 MVA, 11 kV, X = 1.2 pu. What will be the per-unit reactance at 250 MVA and 13.2 kV?",
+      "options": {
+        "A": "1.08 pu",
+        "B": "0.08 pu",
+        "C": "3.08 pu",
+        "D": "2.08 pu"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "1.08 pu does not match the per-unit base-change formula.",
+        "B": "0.08 pu is far too small for an increase in base MVA.",
+        "C": "3.08 pu is too large because increasing base kV reduces per-unit reactance.",
+        "D": "Correct (intended PSC key). The formula is X_new = X_old × (MVA_new / MVA_old) × (kV_old / kV_new)^2. With 150 MVA this yields 1.39 pu, whereas with the standard textbook base of 100 MVA it gives 1.2 × (250/100) × (11/13.2)^2 = 2.08 pu (a known misprint in the question's old MVA value)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q43",
+      "subject": "Power Systems",
+      "chapter": "Power System Stability",
+      "difficulty": "Moderate",
+      "question": "A synchronous generator is connected to an infinite bus through a transmission line. Pre-fault power transfer is P = 0.5 pu and P_max = 1.5 pu. A fault reduces P_max to 0.3 pu. Determine if the system remains stable if the fault is cleared in time to restore P_max to 1.5 pu using the equal area criterion.",
+      "options": {
+        "A": "The system is likely unstable, depending on fault clearing time",
+        "B": "The system is likely stable, depending on fault clearing time",
+        "C": "Both (A) and (B)",
+        "D": "None"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Since post-fault P_max (1.5 pu) is well above P_m (0.5 pu), ample decelerating area exists if cleared before the critical clearing angle.",
+        "B": "Correct. By the Equal Area Criterion, when the post-fault curve restores P_max = 1.5 pu (> P_m = 0.5 pu), the system remains stable provided the fault is cleared before the critical clearing time/angle so decelerating area A_2 ≥ accelerating area A_1.",
+        "C": "A system cannot be both stable and unstable for the same clearing time.",
+        "D": "Option B correctly states the stability condition."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q44",
+      "subject": "Power Systems",
+      "chapter": "Switchgear & Protection",
+      "difficulty": "Easy",
+      "question": "A 3-phase, 11 kV oil circuit breaker is rated 600 A, 1000 MVA, 3 sec. The symmetrical breaking current is:",
+      "options": {
+        "A": "10 kA",
+        "B": "35 kA",
+        "C": "101.7 kA",
+        "D": "52.48 kA"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "10 kA is far below the 1000 MVA breaking rating at 11 kV.",
+        "B": "35 kA corresponds to approximately 667 MVA at 11 kV.",
+        "C": "101.7 kA is closer to the peak making current (2.55 × 52.48 kA ≈ 133.8 kA) or omits √3.",
+        "D": "Correct. Symmetrical breaking current I_b = MVA_rating / (√3 × kV) = 1000 / (√3 × 11) = 52.48 kA."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q45",
+      "subject": "Power Systems",
+      "chapter": "Fault Analysis",
+      "difficulty": "Moderate",
+      "question": "A single line-to-ground (LG) fault occurs at a bus with sequence impedances Z_1 = 0.3 pu, Z_2 = 0.4 pu, Z_0 = 0.2 pu and pre-fault voltage 1 pu. Calculate the fault current and voltage of the faulted phase.",
+      "options": {
+        "A": "I_f = 3.33 pu, V_f = 0 V",
+        "B": "I_f = 1.13 pu, V_f = 5 V",
+        "C": "I_f = 2.53 pu, V_f = -5 V",
+        "D": "I_f = 4.23 pu, V_f = 2.5 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. For a bolted LG fault (Z_f = 0), V_f = 0 V and I_f = 3 E / (Z_1 + Z_2 + Z_0) = 3 × 1 / (0.3 + 0.4 + 0.2) = 3 / 0.9 = 3.33 pu.",
+        "B": "1.11 pu is the sequence current I_a1, not the total fault current 3 I_a1, and V_f is zero for a solid fault.",
+        "C": "Both fault current and voltage are incorrect.",
+        "D": "Both fault current and voltage are incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q46",
+      "subject": "Power Systems",
+      "chapter": "Fault Analysis",
+      "difficulty": "Moderate",
+      "question": "A 100 MVA, 20 kV generator is subjected to a three-phase fault at its terminals. The generator has a sub-transient reactance X'' = 0.25 pu. Calculate the fault current (I_f) during the three-phase fault.",
+      "options": {
+        "A": "13.89 kA",
+        "B": "14.59 kA",
+        "C": "11.54 kA",
+        "D": "9.25 kA"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "13.89 kA is incorrect.",
+        "B": "14.59 kA is incorrect.",
+        "C": "Correct. Base current I_base = 100 MVA / (√3 × 20 kV) = 2.8868 kA. Sub-transient fault current I_f = I_base / X'' = 2.8868 / 0.25 = 11.547 kA ≈ 11.54 kA.",
+        "D": "9.25 kA is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q47",
+      "subject": "Power Systems",
+      "chapter": "Overhead Line Insulators",
+      "difficulty": "Easy",
+      "question": "In a five-unit insulator string, the voltage across the lowest unit is 17.5 kV and the string efficiency is 85.24%. The total voltage across the string will be equal to:",
+      "options": {
+        "A": "44.25 kV",
+        "B": "52.34 kV",
+        "C": "33.85 kV",
+        "D": "74.58 kV"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "44.25 kV is too low for a 5-unit string with 17.5 kV on the lowest disc.",
+        "B": "52.34 kV is incorrect (corresponds to ~3.5 units).",
+        "C": "33.85 kV is far too low.",
+        "D": "Correct. String efficiency η = V_total / (n × V_lowest), so V_total = n × V_lowest × η = 5 × 17.5 × 0.8524 = 74.585 kV ≈ 74.58 kV."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q48",
+      "subject": "Power Systems",
+      "chapter": "Power System Stability",
+      "difficulty": "Hard",
+      "question": "A 50 Hz, 4-pole synchronous generator has an inertia constant H = 5 MJ/MVA. It operates at 100 MVA and 0.8 pf lagging. If a sudden load rejection of 25 MW occurs, determine the initial rotor acceleration in electrical degrees/sec² (assuming no damping).",
+      "options": {
+        "A": "133.24°/sec²",
+        "B": "143.24°/sec²",
+        "C": "113.24°/sec²",
+        "D": "123.24°/sec²"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "133.24°/sec² is incorrect.",
+        "B": "Correct (official PSC key). Using swing equation M = G·H / (180·f) gives α = P_a · 180 · f / (G · H) = 450°/s²; however, the paper's key uses α = (P_a · f / (G · H)) × (180/π) = 2.5 × 57.296 = 143.24°/sec² (omitting π in M = GH/πf).",
+        "C": "113.24°/sec² is incorrect.",
+        "D": "123.24°/sec² is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q49",
+      "subject": "Power Systems",
+      "chapter": "Power System Stability",
+      "difficulty": "Moderate",
+      "question": "A synchronous generator has rated voltage V = 500 V, synchronous reactance X_s = 0.8 Ω, power angle δ = 60°, delivering a load at 0.8 pf lagging (with E ≈ V). Calculate the power delivered at δ = 60°.",
+      "options": {
+        "A": "270.6 kW",
+        "B": "254.3 kW",
+        "C": "305.2 kW",
+        "D": "291.5 kW"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Using P = (V^2 / X_s) sin δ = (500^2 / 0.8) × sin 60° = 312,500 × 0.866 = 270,633 W ≈ 270.6 kW.",
+        "B": "254.3 kW does not match (500^2 / 0.8) sin 60°.",
+        "C": "305.2 kW is close to maximum power (312.5 kW at 90°), not at 60°.",
+        "D": "291.5 kW is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q50",
+      "subject": "Power Systems",
+      "chapter": "Power System Stability",
+      "difficulty": "Easy",
+      "question": "A synchronous generator has rated voltage V = 400 V and synchronous reactance X_s = 1.2 Ω. Calculate the maximum power the generator can deliver (with E = V).",
+      "options": {
+        "A": "111.11 kW",
+        "B": "122.22 kW",
+        "C": "133.33 kW",
+        "D": "144.44 kW"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "111.11 kW is incorrect.",
+        "B": "122.22 kW is incorrect.",
+        "C": "Correct. Maximum power occurs at δ = 90°: P_max = V^2 / X_s = 400^2 / 1.2 = 160,000 / 1.2 = 133,333 W = 133.33 kW.",
+        "D": "144.44 kW is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q51",
+      "subject": "Control Systems",
+      "chapter": "Signal Flow Graphs",
+      "difficulty": "Moderate",
+      "question": "The transfer function C/R from the given signal flow graph (forward path G1 G2 G3 G4 with feedback loops H1 across G3-G4, -H2 across G2-G3, and -H3 across G1-G4) is:",
+      "options": {
+        "A": "G1G2G3G4 / (1 - G1G2²G3²G4²H1H2)",
+        "B": "G1G2G3G4 / (1 - G3G4H1 + G2G3H2)",
+        "C": "G1G2G3G4 / (1 - G3G4H1 + G2G3H2 + G1G2G3G4H3)",
+        "D": "G1G2G3G4 / (1 + G3G4H1 - G2G3H2 - G1G2G3G4H3)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Incorrect; there are no non-touching loops in this graph, so no product of loop gains appears in Δ.",
+        "B": "Incomplete; it omits the outer feedback loop L3 = -G1G2G3G4H3.",
+        "C": "Correct. By Mason's Gain Formula, P1 = G1G2G3G4 (Δ1 = 1), and the three touching loops are L1 = G3G4H1, L2 = -G2G3H2, and L3 = -G1G2G3G4H3. Thus Δ = 1 - (L1 + L2 + L3) = 1 - G3G4H1 + G2G3H2 + G1G2G3G4H3.",
+        "D": "All loop signs in Δ are inverted; remember Δ = 1 - Σ(loop gains)."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\" font-family=\"sans-serif\" font-size=\"11\"><line x1=\"25\" y1=\"80\" x2=\"295\" y2=\"80\"/><circle cx=\"25\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"70\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"115\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"160\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"205\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"250\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><circle cx=\"295\" cy=\"80\" r=\"2.5\" fill=\"#000\"/><path d=\"M 205,80 Q 160,20 115,80\"/><path d=\"M 250,80 Q 205,135 160,80\"/><path d=\"M 250,80 Q 160,175 70,80\"/><text x=\"14\" y=\"84\" fill=\"#000\" stroke=\"none\">R</text><text x=\"299\" y=\"84\" fill=\"#000\" stroke=\"none\">C</text><text x=\"44\" y=\"72\" fill=\"#000\" stroke=\"none\">1</text><text x=\"86\" y=\"72\" fill=\"#000\" stroke=\"none\">G1</text><text x=\"131\" y=\"72\" fill=\"#000\" stroke=\"none\">G2</text><text x=\"176\" y=\"72\" fill=\"#000\" stroke=\"none\">G3</text><text x=\"221\" y=\"72\" fill=\"#000\" stroke=\"none\">G4</text><text x=\"270\" y=\"72\" fill=\"#000\" stroke=\"none\">1</text><text x=\"150\" y=\"42\" fill=\"#000\" stroke=\"none\">-H2</text><text x=\"198\" y=\"124\" fill=\"#000\" stroke=\"none\">H1</text><text x=\"150\" y=\"166\" fill=\"#000\" stroke=\"none\">-H3</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q52",
+      "subject": "Control Systems",
+      "chapter": "Time Response Analysis",
+      "difficulty": "Easy",
+      "question": "Given Ω(s) / E_i(s) = 100 / (s² + 14s + 100), where Ω(t) represents angular velocity and e_i(t) represents a constant voltage of amplitude A volts. The steady-state response of angular velocity will be:",
+      "options": {
+        "A": "A/2",
+        "B": "A/5",
+        "C": "A",
+        "D": "2A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "A/2 would occur if the DC gain of the transfer function were 0.5.",
+        "B": "A/5 would occur if the DC gain were 0.2.",
+        "C": "Correct. For a step input E_i(s) = A/s, by the Final Value Theorem, Ω_ss = lim(s→0) s · (A/s) · [100 / (s² + 14s + 100)] = A × (100/100) = A.",
+        "D": "2A would occur if the DC gain were 2."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q53",
+      "subject": "Control Systems",
+      "chapter": "Time Response Analysis",
+      "difficulty": "Easy",
+      "question": "The damping ratio of a second-order system whose closed-loop transfer function is given by 10000 / (s² + 140s + 10000) is:",
+      "options": {
+        "A": "0.4",
+        "B": "0.5",
+        "C": "0.6",
+        "D": "0.7"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "0.4 would correspond to an s-term coefficient of 80.",
+        "B": "0.5 would correspond to an s-term coefficient of 100.",
+        "C": "0.6 would correspond to an s-term coefficient of 120.",
+        "D": "Correct. Comparing with ω_n² / (s² + 2ζω_n s + ω_n²): ω_n = √10000 = 100 rad/s, and 2ζω_n = 140, giving ζ = 140 / (2 × 100) = 0.7."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q54",
+      "subject": "Control Systems",
+      "chapter": "Steady-State Error",
+      "difficulty": "Moderate",
+      "question": "The steady-state error in the unit step response for the unity negative feedback system with forward path blocks 10, (0.3s + 1)/(0.5s + 1), and 10/(s² + 2s + 5) is:",
+      "options": {
+        "A": "1/7",
+        "B": "1/9",
+        "C": "1/11",
+        "D": "1/21"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "1/7 would correspond to K_p = 6.",
+        "B": "1/9 would correspond to K_p = 8.",
+        "C": "1/11 would correspond to K_p = 10.",
+        "D": "Correct. Position error constant K_p = lim(s→0) G(s) = 10 × (1/1) × (10/5) = 20. For a unit step input, steady-state error e_ss = 1 / (1 + K_p) = 1 / (1 + 20) = 1/21."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\" font-family=\"sans-serif\" font-size=\"10\"><line x1=\"15\" y1=\"65\" x2=\"50\" y2=\"65\"/><circle cx=\"62\" cy=\"65\" r=\"12\"/><line x1=\"54\" y1=\"57\" x2=\"70\" y2=\"73\"/><line x1=\"70\" y1=\"57\" x2=\"54\" y2=\"73\"/><line x1=\"74\" y1=\"65\" x2=\"92\" y2=\"65\"/><polygon points=\"92,45 92,85 122,65\"/><line x1=\"122\" y1=\"65\" x2=\"136\" y2=\"65\"/><rect x=\"136\" y=\"45\" width=\"60\" height=\"40\"/><line x1=\"142\" y1=\"65\" x2=\"190\" y2=\"65\"/><line x1=\"196\" y1=\"65\" x2=\"210\" y2=\"65\"/><rect x=\"210\" y=\"45\" width=\"72\" height=\"40\"/><line x1=\"216\" y1=\"65\" x2=\"276\" y2=\"65\"/><line x1=\"282\" y1=\"65\" x2=\"310\" y2=\"65\"/><polyline points=\"296,65 296,130 62,130 62,77\"/><text x=\"14\" y=\"57\" fill=\"#000\" stroke=\"none\">R(s)</text><text x=\"42\" y=\"57\" fill=\"#000\" stroke=\"none\">+</text><text x=\"51\" y=\"90\" fill=\"#000\" stroke=\"none\">-</text><text x=\"97\" y=\"69\" fill=\"#000\" stroke=\"none\">10</text><text x=\"145\" y=\"60\" fill=\"#000\" stroke=\"none\">0.3s+1</text><text x=\"145\" y=\"79\" fill=\"#000\" stroke=\"none\">0.5s+1</text><text x=\"238\" y=\"60\" fill=\"#000\" stroke=\"none\">10</text><text x=\"220\" y=\"79\" fill=\"#000\" stroke=\"none\">s^2+2s+5</text><text x=\"292\" y=\"57\" fill=\"#000\" stroke=\"none\">C(s)</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q55",
+      "subject": "Control Systems",
+      "chapter": "Time Response Analysis",
+      "difficulty": "Moderate",
+      "question": "By what factor should gain K be multiplied for the damping ratio to be increased from 0.2 to 0.8 in the closed-loop transfer function (K/T) / (s² + s/T + K/T)?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1/8",
+        "D": "1/16"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Multiplying K by 1/2 increases ζ only by √2.",
+        "B": "Multiplying K by 1/4 doubles ζ (from 0.2 to 0.4), not quadruples it.",
+        "C": "Multiplying K by 1/8 increases ζ by 2√2.",
+        "D": "Correct. Here ω_n = √(K/T) and 2ζω_n = 1/T, so ζ = 1 / (2√(KT)) ∝ 1/√K. To increase ζ by 4 times (0.2 → 0.8), K must be multiplied by (1/4)² = 1/16."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q56",
+      "subject": "Control Systems",
+      "chapter": "Time Response Analysis",
+      "difficulty": "Easy",
+      "question": "For a critically damped system, the nature of roots is:",
+      "options": {
+        "A": "Complex conjugate with real parts negative",
+        "B": "Complex conjugate lying on imaginary axis",
+        "C": "Real and distinct",
+        "D": "Real and repeated"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Complex conjugate roots with negative real parts correspond to an underdamped system (0 < ζ < 1).",
+        "B": "Purely imaginary complex conjugate roots correspond to an undamped system (ζ = 0).",
+        "C": "Real and distinct negative roots correspond to an overdamped system (ζ > 1).",
+        "D": "Correct. For a critically damped system (ζ = 1), the characteristic equation yields two real and equal (repeated) roots at s = -ω_n."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q57",
+      "subject": "Control Systems",
+      "chapter": "Frequency Response Analysis",
+      "difficulty": "Hard",
+      "question": "The open-loop transfer function with s = jω is G(jω)H(jω) = k / (-0.25ω² + jω(1 - 0.01ω²)). The value of k corresponding to a gain margin of 20 dB is:",
+      "options": {
+        "A": "1",
+        "B": "2.5",
+        "C": "5",
+        "D": "10"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "k = 1 gives a gain margin of 25 (27.96 dB), not 20 dB.",
+        "B": "Correct. At the phase crossover frequency ω_pc, the imaginary part is zero: 1 - 0.01ω² = 0 ⇒ ω_pc = 10 rad/s. Magnitude |G(j10)H(j10)| = k / (0.25 × 100) = k / 25. Gain Margin = 20 dB ⇒ GM = 10 = 25 / k ⇒ k = 2.5.",
+        "C": "k = 5 gives a gain margin of 5 (14 dB).",
+        "D": "k = 10 gives a gain margin of 2.5 (7.96 dB)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q58",
+      "subject": "Control Systems",
+      "chapter": "Time Response Analysis",
+      "difficulty": "Easy",
+      "question": "If gain k is increased from 100 to 1000 in the closed-loop transfer function k / (s² + 10s + k):",
+      "options": {
+        "A": "Damping ratio and natural frequency increase",
+        "B": "Damping ratio increases but natural frequency reduces",
+        "C": "Damping ratio reduces but natural frequency increases",
+        "D": "Damping ratio and natural frequency reduce"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Damping ratio decreases rather than increases when k rises.",
+        "B": "Natural frequency increases with k, while damping ratio decreases.",
+        "C": "Correct. Here ω_n = √k and ζ = 10 / (2√k) = 5/√k. Increasing k from 100 to 1000 increases ω_n (10 → 31.62 rad/s) and reduces ζ (0.5 → 0.158).",
+        "D": "Natural frequency increases as √k; it does not reduce."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q59",
+      "subject": "Control Systems",
+      "chapter": "Steady-State Error",
+      "difficulty": "Moderate",
+      "question": "The steady-state output corresponding to a unit step input for a system whose forward path transfer function is 20/s² and feedback path transfer function is (s + 5) is:",
+      "options": {
+        "A": "20",
+        "B": "5",
+        "C": "0.2",
+        "D": "0"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "20 is the numerator gain of G(s), not the closed-loop DC gain.",
+        "B": "5 is the DC gain of H(s); the closed-loop steady-state output is 1/H(0) = 1/5 = 0.2.",
+        "C": "Correct. Closed-loop T(s) = G / (1 + GH) = 20 / (s² + 20s + 100). For unit step R(s) = 1/s, c_ss = lim(s→0) s · (1/s) · T(s) = 20 / 100 = 0.2.",
+        "D": "0 would occur only if the closed-loop DC gain were zero."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q60",
+      "subject": "Control Systems",
+      "chapter": "Routh-Hurwitz Stability & Steady-State Error",
+      "difficulty": "Moderate",
+      "question": "The value of gain K satisfying K_v > 10 sec⁻¹ and stable closed-loop operation for a unity feedback system with G(s) = K / [s(s + 2)(s + 10)] is:",
+      "options": {
+        "A": "K > 6",
+        "B": "6 < K < 10",
+        "C": "K > 10",
+        "D": "None of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "K > 6 does not guarantee K_v > 10 (which requires K > 200) nor upper stability bound.",
+        "B": "6 < K < 10 fails K_v > 10 since K_v = K/20.",
+        "C": "K > 10 includes both values that fail K_v > 10 and unstable values (K ≥ 240).",
+        "D": "Correct. K_v = lim(s→0) s·G(s) = K/20 > 10 ⇒ K > 200. Characteristic equation s³ + 12s² + 20s + K = 0 is stable by Routh criterion for 0 < K < 12 × 20 = 240. Thus 200 < K < 240, which is not among options A–C."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q61",
+      "subject": "Power Electronics",
+      "chapter": "Power Semiconductor Devices",
+      "difficulty": "Easy",
+      "question": "Anode current of a thyristor using the two-transistor model (with current gains α1, α2, gate current I_G, and leakage currents I_co1, I_co2) is given by:",
+      "options": {
+        "A": "(α2 I_G + I_co1 + I_co2) / [1 - (α1 + α2)]",
+        "B": "(α2 I_co1 + I_co2 - I_co1) / (1 - α1 + α2)",
+        "C": "(α2 + I_G + I_co1 + I_co2) / (1 - α1 + α2)",
+        "D": "(α2 + I_co1 - I_co2) / (1 - α1 - α2)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. From the two-transistor analogy of an SCR, I_A = (α2 I_G + I_co1 + I_co2) / [1 - (α1 + α2)]. When α1 + α2 → 1, regeneration latches the SCR ON.",
+        "B": "Incorrect numerator and denominator; lacks I_G and uses wrong sign for α2.",
+        "C": "Incorrect; α2 multiplies I_G rather than adding to it, and denominator must be 1 - (α1 + α2).",
+        "D": "Incorrect; omits I_G and subtracts I_co2 instead of adding."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q62",
+      "subject": "Power Electronics",
+      "chapter": "Phase-Controlled Rectifiers",
+      "difficulty": "Moderate",
+      "question": "Displacement angle of the third harmonic in a single-phase full converter for a firing angle of 15° will be:",
+      "options": {
+        "A": "0°",
+        "B": "30°",
+        "C": "45°",
+        "D": "90°"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "0° occurs only at α = 0° (uncontrolled diode rectifier).",
+        "B": "30° corresponds to 2α (even harmonic, which is absent in a symmetric full converter).",
+        "C": "Correct. In a single-phase full converter with continuous load current, the input current is a quasi-square wave delayed by α, so the nth harmonic has a displacement angle of nα = 3 × 15° = 45°.",
+        "D": "90° would require a firing angle of 30°."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q63",
+      "subject": "Power Electronics",
+      "chapter": "Phase-Controlled Rectifiers",
+      "difficulty": "Easy",
+      "question": "Ripple frequency of a three-phase full converter operating at 60 Hz will be:",
+      "options": {
+        "A": "Zero",
+        "B": "12 Hz",
+        "C": "20 Hz",
+        "D": "360 Hz"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Zero ripple applies only to ideal pure DC, not a phase-controlled rectifier.",
+        "B": "12 Hz is incorrect.",
+        "C": "20 Hz is incorrect.",
+        "D": "Correct. A three-phase full converter is a 6-pulse converter, so its lowest output ripple frequency is 6 × f_s = 6 × 60 Hz = 360 Hz."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q64",
+      "subject": "Power Electronics",
+      "chapter": "DC-DC Converters (Choppers)",
+      "difficulty": "Moderate",
+      "question": "Effective input resistance of a step-down chopper operating with a resistive load (R Ω) will be:",
+      "options": {
+        "A": "R Ω",
+        "B": "(1/R) Ω",
+        "C": "(Duty cycle × R) Ω",
+        "D": "(R / Duty cycle) Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "R Ω is the load resistance itself, which equals input resistance only when duty cycle D = 1.",
+        "B": "1/R has units of conductance (siemens), not resistance.",
+        "C": "Duty cycle × R decreases resistance as D decreases, whereas a chopper draws less average source current at lower D, raising input resistance.",
+        "D": "Correct. For a step-down chopper with resistive load R, average source current I_s = D (V_s / R), so effective input resistance R_in = V_s / I_s = R / D = R / (Duty cycle)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q65",
+      "subject": "Power Electronics",
+      "chapter": "Inverters & PWM Techniques",
+      "difficulty": "Easy",
+      "question": "Which PWM technique has better DC bus utilisation?",
+      "options": {
+        "A": "Fixed",
+        "B": "Sine PWM",
+        "C": "SVPWM",
+        "D": "Multiple"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Fixed (single-pulse) PWM has poor harmonic performance and lower controlled fundamental utilization.",
+        "B": "Sine PWM (SPWM) achieves a maximum linear line-to-line output of (√3/2) V_dc ≈ 0.866 V_dc (78.5% of six-step).",
+        "C": "Correct. Space Vector PWM (SVPWM) achieves a maximum linear line-to-line output of V_dc / √2 (peak V_dc), providing about 15.47% better DC bus utilisation than standard Sine PWM.",
+        "D": "Multiple-pulse PWM has lower DC bus utilisation than SVPWM."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q66",
+      "subject": "Electrical Drives",
+      "chapter": "Duty Classes of Motors",
+      "difficulty": "Moderate",
+      "question": "Drives used for pressing operation can be classified as:",
+      "options": {
+        "A": "Intermittent periodic duty",
+        "B": "Short time duty",
+        "C": "Continuous duty",
+        "D": "Continuous duty with starting"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Pressing, stamping, and crane hoists operate in repeated cycles of brief load periods followed by rest/de-energised periods, classified as Intermittent Periodic Duty (S3).",
+        "B": "Short-time duty (S2) runs for one brief period followed by a long rest to cool to ambient, such as valve actuators.",
+        "C": "Continuous duty (S1) applies to constant-load machines like pumps, fans, and compressors.",
+        "D": "Continuous duty with starting/braking applies to drives that never rest completely."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q67",
+      "subject": "Electrical Drives",
+      "chapter": "DC Motor Drives",
+      "difficulty": "Moderate",
+      "question": "A DC shunt motor drives a constant load whose torque is constant. When the applied voltage is reduced to half of the rated voltage, the new armature current will be:",
+      "options": {
+        "A": "Half of the rated current",
+        "B": "10% of the rated current",
+        "C": "Twice the rated current",
+        "D": "Current will remain constant"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Halving current would reduce torque to one-quarter since both flux and current would halve.",
+        "B": "10% of rated current is completely incorrect.",
+        "C": "Correct. In a DC shunt motor, field current and flux Φ are proportional to supply voltage V. Halving V halves Φ; to maintain constant torque T = kΦI_a, armature current I_a must double.",
+        "D": "Current would remain constant only in a separately excited DC motor where field flux Φ is held constant."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q68",
+      "subject": "Electrical Drives",
+      "chapter": "DC Motor Speed Control",
+      "difficulty": "Easy",
+      "question": "In the Speed-Torque characteristics shown for a DC motor with different external armature resistances R1 (shallowest slope), R2 (middle slope), and R3 (steepest slope), find the relation between R1, R2, and R3:",
+      "options": {
+        "A": "R1 = R2 = R3",
+        "B": "R1 > R2 < R3",
+        "C": "R1 < R2 < R3",
+        "D": "R1 = R2 < R3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Equal resistances would produce identical overlapping speed-torque lines.",
+        "B": "Incorrect; the slopes increase monotonically from R1 to R3.",
+        "C": "Correct. From ω = V/(kΦ) - [(R_a + R_ext)/(kΦ)²]·T, higher external armature resistance produces a steeper downward slope. Since R3 is steepest and R1 is shallowest, R1 < R2 < R3.",
+        "D": "R1 and R2 have distinctly different slopes, so they cannot be equal."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"65\" y1=\"150\" x2=\"275\" y2=\"150\"/><polyline points=\"269,146 275,150 269,154\"/><line x1=\"65\" y1=\"150\" x2=\"65\" y2=\"20\"/><polyline points=\"61,26 65,20 69,26\"/><line x1=\"65\" y1=\"45\" x2=\"245\" y2=\"45\" stroke-dasharray=\"4,3\"/><line x1=\"65\" y1=\"45\" x2=\"240\" y2=\"85\"/><line x1=\"65\" y1=\"45\" x2=\"205\" y2=\"112\"/><line x1=\"65\" y1=\"45\" x2=\"150\" y2=\"132\"/><text x=\"18\" y=\"34\" fill=\"#000\" stroke=\"none\">Speed</text><text x=\"150\" y=\"170\" fill=\"#000\" stroke=\"none\">Torque</text><text x=\"246\" y=\"90\" fill=\"#000\" stroke=\"none\">R1</text><text x=\"210\" y=\"118\" fill=\"#000\" stroke=\"none\">R2</text><text x=\"155\" y=\"138\" fill=\"#000\" stroke=\"none\">R3</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q69",
+      "subject": "Analog Electronics",
+      "chapter": "Operational Amplifiers",
+      "difficulty": "Moderate",
+      "question": "Effective input impedance of an ideal Op-Amp will be (measured directly at the inverting terminal):",
+      "options": {
+        "A": "Zero",
+        "B": "Unity",
+        "C": "Infinity",
+        "D": "-1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. In an inverting amplifier with negative feedback, the inverting terminal is held at virtual ground (0 V), making the effective input impedance measured directly at the inverting node equal to zero (note: the open-loop input impedance of the op-amp itself is infinity).",
+        "B": "Unity (1 Ω) has no physical basis for an ideal op-amp.",
+        "C": "Infinity is the open-loop differential input impedance of an ideal op-amp, not the effective impedance at the virtual-ground inverting terminal.",
+        "D": "-1 is not a valid input impedance value."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q70",
+      "subject": "Analog Electronics",
+      "chapter": "Operational Amplifiers",
+      "difficulty": "Easy",
+      "question": "The mechanism which sets an upper limit to the rate at which the output voltage of an op-amp can change is:",
+      "options": {
+        "A": "CMRR",
+        "B": "Gain",
+        "C": "Slew rate",
+        "D": "Gain margin"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "CMRR (Common Mode Rejection Ratio) measures the ability to reject common-mode noise signals.",
+        "B": "Gain determines output amplitude relative to input, not the maximum rate of voltage change.",
+        "C": "Correct. Slew rate (SR = |dV_o/dt|_max, in V/μs) defines the maximum rate of change of an op-amp's output voltage, limited by internal compensation capacitor charging current.",
+        "D": "Gain margin is a frequency-domain stability metric."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q71",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Measuring Instruments & Loading Effect",
+      "difficulty": "Easy",
+      "question": "A practical voltmeter has a finite resistance. What is the impact of this on the measurement?",
+      "options": {
+        "A": "It results in the voltmeter displaying a voltage that is higher than the actual voltage",
+        "B": "It results in the voltmeter displaying a voltage that is less than the actual voltage",
+        "C": "It exerts no influence on the measured voltage",
+        "D": "The variation is dependent upon the internal resistance of the voltage source"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A parallel resistance always lowers the equivalent branch resistance, so the measured voltage cannot be higher.",
+        "B": "Correct. Due to the voltmeter loading effect, connecting a finite resistance in parallel reduces the effective resistance across the measured element, causing the voltmeter to read less than the true open-circuit voltage.",
+        "C": "Only an ideal voltmeter (infinite resistance) exerts zero influence.",
+        "D": "While the error magnitude depends on source/circuit resistance, the direction of error is always a lower reading."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q72",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Electromechanical Indicating Instruments",
+      "difficulty": "Easy",
+      "question": "A moving iron ammeter is used to measure the current i(t) = 1 + 4 sin(ωt). The reading of the ammeter is:",
+      "options": {
+        "A": "2 A",
+        "B": "2.82 A",
+        "C": "3 A",
+        "D": "4 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2 A is incorrect.",
+        "B": "2.82 A (4/√2) is the RMS value of only the AC component, ignoring the 1 A DC component.",
+        "C": "Correct. A moving iron ammeter measures true RMS current: I_rms = √(I_dc² + (I_m/√2)²) = √(1² + (4/√2)²) = √(1 + 8) = √9 = 3 A.",
+        "D": "4 A is only the peak value of the sinusoidal component."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q73",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Electromechanical Indicating Instruments",
+      "difficulty": "Easy",
+      "question": "The current flowing through a moving iron ammeter is reversed without changing its magnitude. Then:",
+      "options": {
+        "A": "The ammeter will read zero Ampere",
+        "B": "The ammeter pointer deflects in the opposite direction",
+        "C": "The ammeter pointer deflects in the same direction and reads the same current",
+        "D": "The pointer will oscillate"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Zero reading does not occur because deflecting torque is proportional to I², which is always positive.",
+        "B": "Opposite deflection happens in a PMMC instrument (where T_d ∝ I), not a moving iron instrument.",
+        "C": "Correct. In a moving iron instrument, T_d = (1/2) I² (dL/dθ) ∝ I². Reversing current leaves I² unchanged, so the pointer deflects in the same direction with the same reading.",
+        "D": "A steady reversed DC current produces a steady torque, not oscillation."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q74",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "PMMC Instruments",
+      "difficulty": "Easy",
+      "question": "What current would flow through a PMMC ammeter which has a coil of 100 turns, flux density of 0.1 Wb/m², area of cross-section of 50 mm² if the pointer deflecting torque is 2 × 10⁻³ Nm?",
+      "options": {
+        "A": "5 mA",
+        "B": "2 A",
+        "C": "3 A",
+        "D": "4 A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5 mA results from failing to convert mm² to m² (10⁻⁶ factor).",
+        "B": "2 A would produce a torque of only 1 × 10⁻³ Nm.",
+        "C": "3 A would produce a torque of 1.5 × 10⁻³ Nm.",
+        "D": "Correct. In a PMMC instrument, T_d = N B I A ⇒ I = T_d / (N B A) = (2 × 10⁻³) / (100 × 0.1 × 50 × 10⁻⁶) = (2 × 10⁻³) / (5 × 10⁻⁴) = 4 A."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q75",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Classification of Instruments",
+      "difficulty": "Easy",
+      "question": "Which of the following types of instrument(s) is/are used exclusively for DC measurements? (i) PMMC type (ii) Electrolytic type (iii) Dynamo type (iv) Moving iron type",
+      "options": {
+        "A": "Options (i) and (ii)",
+        "B": "Options (i) and (iii)",
+        "C": "Option (i) only",
+        "D": "Options (iii) and (iv)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Both PMMC instruments (average-responding, polarity-sensitive) and electrolytic ampere-hour meters (based on Faraday's law of electrolysis) operate exclusively on DC.",
+        "B": "Dynamometer type works on both AC and DC.",
+        "C": "Incomplete; electrolytic instruments are also strictly DC-only.",
+        "D": "Both dynamometer and moving iron instruments measure both AC and DC."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q76",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Power Measurement",
+      "difficulty": "Easy",
+      "question": "In an unbalanced three-wire system, the minimum number of wattmeters necessary to measure power is:",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three",
+        "D": "Four"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "One wattmeter can only measure power in a balanced 3-phase system.",
+        "B": "Correct. By Blondel's Theorem, an n-wire system requires a minimum of (n - 1) wattmeters regardless of load balance. For a 3-wire system, 3 - 1 = 2 wattmeters suffice.",
+        "C": "Three wattmeters are required for an unbalanced 4-wire system, not a 3-wire system.",
+        "D": "Four wattmeters are unnecessary for a 3-wire system."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q77",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Power Measurement",
+      "difficulty": "Moderate",
+      "question": "The ratio of the readings from the two wattmeters employed to measure power in a balanced three-phase load is (√3 + 1) : (√3 - 1). What is the power factor of the load?",
+      "options": {
+        "A": "Unity",
+        "B": "0.5",
+        "C": "0.707",
+        "D": "Zero"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Unity power factor gives W1 : W2 = 1 : 1.",
+        "B": "0.5 power factor gives one wattmeter reading zero (W1 : W2 = 1 : 0).",
+        "C": "Correct. tan φ = √3 (W1 - W2) / (W1 + W2) = √3 [(√3+1) - (√3-1)] / [(√3+1) + (√3-1)] = √3 (2) / (2√3) = 1 ⇒ φ = 45° ⇒ cos φ = 1/√2 = 0.707.",
+        "D": "Zero power factor gives W1 = -W2 (ratio -1 : 1)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q78",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Energy Measurement",
+      "difficulty": "Easy",
+      "question": "An induction-type energy meter with a meter constant of 500 revolutions per kWh, working at 250 V and 10 A for 4 hours, completes 2000 revolutions. The load power factor is:",
+      "options": {
+        "A": "Unity",
+        "B": "0.866",
+        "C": "0.5",
+        "D": "0.4"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Unity pf would consume 10 kWh and produce 5000 revolutions.",
+        "B": "0.866 pf would produce 4330 revolutions.",
+        "C": "0.5 pf would consume 5 kWh and produce 2500 revolutions.",
+        "D": "Correct. Energy recorded = 2000 / 500 = 4 kWh. Also Energy = (V I cos φ · t) / 1000 = (250 × 10 × cos φ × 4) / 1000 = 10 cos φ ⇒ cos φ = 4 / 10 = 0.4."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q79",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Digital Energy Meters",
+      "difficulty": "Moderate",
+      "question": "To calculate power factor using a digital energy meter, the meter constantly samples instantaneous voltage and current and then requires: (i) Average value of product of instantaneous voltage and current over period T (ii) Time at which maximum and minimum voltages occur (iii) Maximum voltage and maximum current",
+      "options": {
+        "A": "Option (i) only",
+        "B": "Options (i) and (ii)",
+        "C": "Options (i) and (iii)",
+        "D": "All the three options"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "(i) alone gives only active power P; apparent power S is also needed to find PF = P/S.",
+        "B": "(ii) is not required to compute active or apparent power.",
+        "C": "Correct. (i) gives real power P = (1/T)∫v(t)i(t)dt, and (iii) gives peak values V_m, I_m to compute apparent power S = (V_m/√2)(I_m/√2) = V_m I_m / 2, enabling PF = P/S.",
+        "D": "(ii) is unnecessary for computing power factor."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q80",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Cathode Ray Oscilloscope (CRO)",
+      "difficulty": "Easy",
+      "question": "A CRO displays a sustained sine wave with a peak-to-peak amplitude of 6 divisions. What is the peak voltage of the signal if the vertical sensitivity is 5 V/div and the horizontal time base is 10 ms/div?",
+      "options": {
+        "A": "30 mV",
+        "B": "15 V",
+        "C": "30 V",
+        "D": "0.6 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "30 mV has the wrong unit (mV instead of V) and corresponds to peak-to-peak.",
+        "B": "Correct. Peak-to-peak voltage V_pp = 6 div × 5 V/div = 30 V. Therefore, peak voltage V_p = V_pp / 2 = 15 V. (Horizontal time base is irrelevant to voltage.)",
+        "C": "30 V is the peak-to-peak voltage, not the peak voltage.",
+        "D": "0.6 V is incorrect."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q81",
+      "subject": "Signals & Systems",
+      "chapter": "Sampling & Reconstruction",
+      "difficulty": "Moderate",
+      "question": "The transfer function of a zero-order hold (ZOH) circuit for a sampling frequency of n samples/sec is given by:",
+      "options": {
+        "A": "(1 - e^(sn)) / s",
+        "B": "(1 - e^(-s/n)) / (sn)",
+        "C": "(1 - e^(sn)) / (sn)",
+        "D": "(1 - e^(-s/n)) / s"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Incorrect; delay introduces a negative exponent (-sT) with T = 1/n, not +sn.",
+        "B": "Incorrect; the denominator is s, not sn.",
+        "C": "Incorrect exponent and denominator.",
+        "D": "Correct. Standard ZOH transfer function is G_ZOH(s) = (1 - e^(-sT)) / s. With sampling frequency n samples/sec, sampling period T = 1/n, giving (1 - e^(-s/n)) / s."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q82",
+      "subject": "Signals & Systems",
+      "chapter": "Elementary Signals",
+      "difficulty": "Easy",
+      "question": "The figure represents a continuous-time rectangular pulse x(t) of amplitude 2 from t = 0 to t = 1 s. Using unit step signals u(t), x(t) can be represented as:",
+      "options": {
+        "A": "u(t) + 2u(t - 1)",
+        "B": "2u(t) - 2u(t + 1)",
+        "C": "2u(t) - 2u(t - 1)",
+        "D": "2u(t) + 2u(t + 1)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "u(t) + 2u(t - 1) steps to 1 at t = 0 and jumps to 3 at t = 1.",
+        "B": "2u(t) - 2u(t + 1) is active from t = -1 to t = 0 with amplitude -2.",
+        "C": "Correct. 2u(t) turns ON to amplitude +2 at t = 0, and -2u(t - 1) turns it back OFF to 0 at t = 1.",
+        "D": "2u(t) + 2u(t + 1) starts at t = -1 and rises to 4 for t > 0."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" font-family=\"sans-serif\" font-size=\"12\"><line x1=\"50\" y1=\"145\" x2=\"275\" y2=\"145\"/><polyline points=\"269,141 275,145 269,149\"/><line x1=\"70\" y1=\"155\" x2=\"70\" y2=\"25\"/><polyline points=\"66,31 70,25 74,31\"/><polyline points=\"70,145 70,60 155,60 155,145\"/><text x=\"38\" y=\"32\" fill=\"#000\" stroke=\"none\">x(t)</text><text x=\"53\" y=\"64\" fill=\"#000\" stroke=\"none\">2</text><text x=\"58\" y=\"162\" fill=\"#000\" stroke=\"none\">0</text><text x=\"151\" y=\"162\" fill=\"#000\" stroke=\"none\">1</text><text x=\"265\" y=\"164\" fill=\"#000\" stroke=\"none\">t</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q83",
+      "subject": "Signals & Systems",
+      "chapter": "Operations on Signals",
+      "difficulty": "Easy",
+      "question": "Figure (a) shows x(t) of amplitude 1 from t = 0 to 1, and Figure (b) shows y(t) of amplitude 2 from t = 0 to 0.5. Then y(t) in terms of x(t) is:",
+      "options": {
+        "A": "2x(2t)",
+        "B": "0.5x(2t)",
+        "C": "2x(0.5t)",
+        "D": "2x(t - 0.5)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Amplitude is scaled by 2 (1 → 2) and time is compressed by a factor of 2 (duration 1 → 0.5), represented by y(t) = 2x(2t).",
+        "B": "0.5x(2t) halves the amplitude instead of doubling it.",
+        "C": "2x(0.5t) expands time by 2 (duration 0 to 2) instead of compressing it.",
+        "D": "2x(t - 0.5) shifts the pulse right to [0.5, 1.5] without compressing its width."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\" font-family=\"sans-serif\" font-size=\"11\"><line x1=\"20\" y1=\"135\" x2=\"145\" y2=\"135\"/><line x1=\"30\" y1=\"145\" x2=\"30\" y2=\"30\"/><polyline points=\"30,135 30,85 95,85 95,135\"/><text x=\"8\" y=\"34\" fill=\"#000\" stroke=\"none\">x(t)</text><text x=\"18\" y=\"89\" fill=\"#000\" stroke=\"none\">1</text><text x=\"24\" y=\"150\" fill=\"#000\" stroke=\"none\">0</text><text x=\"92\" y=\"150\" fill=\"#000\" stroke=\"none\">1</text><text x=\"136\" y=\"150\" fill=\"#000\" stroke=\"none\">t</text><text x=\"48\" y=\"170\" fill=\"#000\" stroke=\"none\">Fig (a)</text><line x1=\"175\" y1=\"135\" x2=\"300\" y2=\"135\"/><line x1=\"185\" y1=\"145\" x2=\"185\" y2=\"30\"/><polyline points=\"185,135 185,45 225,45 225,135\"/><text x=\"163\" y=\"34\" fill=\"#000\" stroke=\"none\">y(t)</text><text x=\"173\" y=\"49\" fill=\"#000\" stroke=\"none\">2</text><text x=\"179\" y=\"150\" fill=\"#000\" stroke=\"none\">0</text><text x=\"215\" y=\"150\" fill=\"#000\" stroke=\"none\">0.5</text><text x=\"292\" y=\"150\" fill=\"#000\" stroke=\"none\">t</text><text x=\"205\" y=\"170\" fill=\"#000\" stroke=\"none\">Fig (b)</text></g></svg>",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q84",
+      "subject": "Signals & Systems",
+      "chapter": "Classification of Systems",
+      "difficulty": "Easy",
+      "question": "A system has the input-output relationship y(t) = x(t) + x(t + 5) + x(t - 10). Then the system is:",
+      "options": {
+        "A": "Linear",
+        "B": "Causal",
+        "C": "Both (A) and (B)",
+        "D": "Non-linear"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. The output is a linear combination of shifted inputs, so it satisfies superposition (Linear), but it is non-causal because it depends on future input x(t + 5).",
+        "B": "The term x(t + 5) requires future input values, making the system non-causal.",
+        "C": "Incorrect because the system is not causal.",
+        "D": "The system obeys both additivity and homogeneity, so it is linear."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q85",
+      "subject": "Signals & Systems",
+      "chapter": "Classification of Systems",
+      "difficulty": "Easy",
+      "question": "A system has the input-output relationship y(t) = t · sin(x(t)). Then the system is:",
+      "options": {
+        "A": "Non-linear",
+        "B": "Time-varying",
+        "C": "Both (A) and (B)",
+        "D": "Linear and time-variant"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "True, because sin(x(t)) violates superposition, but incomplete since it is also time-varying.",
+        "B": "True, because of the explicit multiplier t, but incomplete since it is also non-linear.",
+        "C": "Correct. The trigonometric function sin(x(t)) makes the system non-linear, and the explicit time coefficient t makes it time-varying.",
+        "D": "Incorrect because sin(x(t)) is non-linear."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q86",
+      "subject": "Signals & Systems",
+      "chapter": "Periodic Signals",
+      "difficulty": "Moderate",
+      "question": "The discrete-time signal x(n) = sin((7π/4) n) is:",
+      "options": {
+        "A": "a periodic signal with fundamental period 8/7",
+        "B": "a periodic signal with fundamental period 8",
+        "C": "a periodic signal with fundamental period 7",
+        "D": "not a periodic signal"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A discrete-time period N must be a positive integer, never a fraction like 8/7.",
+        "B": "Correct. For discrete-time periodicity, ω₀ / (2π) = (7π/4) / (2π) = 7/8 = k/N (rational). Since 7 and 8 are coprime, the fundamental period is N = 8.",
+        "C": "7 is the integer k (number of cycles in one fundamental period), not the period N.",
+        "D": "Since ω₀/(2π) = 7/8 is rational, the signal is periodic."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q87",
+      "subject": "Signals & Systems",
+      "chapter": "Even and Odd Signals",
+      "difficulty": "Easy",
+      "question": "For a signal x(t) = cos(2t) + sin(4t)cos(4t), if x_e(t) and x_o(t) represent its even and odd components, then x_e(t) and x_o(t) will be:",
+      "options": {
+        "A": "x_o(t) = sin(4t)cos(4t), x_e(t) = cos(2t)",
+        "B": "x_e(t) = sin(4t)cos(4t), x_o(t) = cos(2t)",
+        "C": "x_e(t) = cos(2t) + sin(4t)cos(4t), x_o(t) = 0",
+        "D": "x_o(t) = cos(2t) + sin(4t)cos(4t)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. cos(2t) is an even function [cos(-2t) = cos(2t)], while sin(4t)cos(4t) = (1/2)sin(8t) is an odd function (odd × even = odd).",
+        "B": "Reverses the even and odd components.",
+        "C": "The term sin(4t)cos(4t) is odd, not even.",
+        "D": "cos(2t) is even, not odd."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q88",
+      "subject": "Signals & Systems",
+      "chapter": "Sampling Theorem",
+      "difficulty": "Easy",
+      "question": "A signal x(t) = 10 sin(400πt) is to be sampled and converted into discrete form. Which sampling frequency ensures that x(t) can be uniquely recovered from its samples?",
+      "options": {
+        "A": "200 Hz",
+        "B": "500 Hz",
+        "C": "350 Hz",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "200 Hz equals f_m, causing severe aliasing (must be > 2f_m = 400 Hz).",
+        "B": "Correct. From 2πf_m = 400π, maximum signal frequency f_m = 200 Hz. By the Nyquist sampling theorem, f_s > 2f_m = 400 Hz, so 500 Hz ensures aliasing-free recovery.",
+        "C": "350 Hz is below the Nyquist rate of 400 Hz, causing aliasing.",
+        "D": "500 Hz satisfies f_s > 400 Hz."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q89",
+      "subject": "Signals & Systems",
+      "chapter": "Energy & Power Signals",
+      "difficulty": "Easy",
+      "question": "Which of the following statements about a signal x(t) is correct?",
+      "options": {
+        "A": "The signal will be a power signal if total energy is zero and time-averaged power is infinite",
+        "B": "The signal will be a power signal if total energy is zero and time-averaged power is finite",
+        "C": "The signal will be an energy signal if total energy is finite and time-averaged power is infinite",
+        "D": "The signal will be an energy signal if total energy is finite and time-averaged power is zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "A power signal has finite non-zero average power (0 < P < ∞) and infinite total energy (E = ∞).",
+        "B": "A power signal has infinite total energy, not zero energy.",
+        "C": "An energy signal has zero time-averaged power, not infinite power.",
+        "D": "Correct. An energy signal is defined by having finite non-zero total energy (0 < E < ∞) and zero time-averaged power (P = 0)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q90",
+      "subject": "Signals & Systems",
+      "chapter": "Discrete-Time Signals",
+      "difficulty": "Easy",
+      "question": "What will be the output y(n) when y(n) = u(n)δ(n), where u(n) is the discrete unit step and δ(n) is the discrete unit impulse?",
+      "options": {
+        "A": "2u(n)",
+        "B": "u(n)",
+        "C": "δ(n)",
+        "D": "2δ(n)"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2u(n) is non-zero for all n ≥ 0, whereas δ(n) is zero for all n ≠ 0.",
+        "B": "u(n) is 1 for all n ≥ 0, which cannot result from multiplying by δ(n).",
+        "C": "Correct. By the sampling property of the discrete impulse, x(n)δ(n) = x(0)δ(n). Since u(0) = 1, u(n)δ(n) = 1 · δ(n) = δ(n).",
+        "D": "u(0) equals 1, not 2."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q91",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Transducers (LVDT)",
+      "difficulty": "Moderate",
+      "question": "An LVDT transducer is used to measure displacement in a robotic arm. If the primary winding voltage decreases by 10%, how does it affect the sensitivity of the output voltage?",
+      "options": {
+        "A": "Sensitivity increases, and the output is stable",
+        "B": "Sensitivity decreases, but the output remains linear",
+        "C": "Sensitivity decreases, and output becomes nonlinear",
+        "D": "Sensitivity is unaffected, but the output noise increases"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Lower primary excitation reduces induced secondary voltage, so sensitivity decreases rather than increases.",
+        "B": "Correct. LVDT output voltage is directly proportional to both primary excitation voltage and core displacement (V_o ∝ V_p · x). A 10% drop in V_p reduces sensitivity (mV/mm) by 10%, while preserving linear proportionality within its operating range.",
+        "C": "Linearity depends on core geometry and magnetic design, not a small reduction in primary excitation voltage.",
+        "D": "Sensitivity directly depends on primary excitation voltage."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q92",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Transducers (Hall-Effect Sensor)",
+      "difficulty": "Easy",
+      "question": "A Hall-effect sensor is calibrated for a magnetic field of 0.5 T, producing an output voltage of 25 mV with a supply current of 2 A. If the magnetic field increases to 0.8 T and the current decreases to 1.5 A, what is the new output voltage?",
+      "options": {
+        "A": "30 mV",
+        "B": "35 mV",
+        "C": "40 mV",
+        "D": "50 mV"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Hall voltage V_H ∝ B · I. Therefore V_H2 = 25 × (0.8 / 0.5) × (1.5 / 2.0) = 25 × 1.6 × 0.75 = 30 mV.",
+        "B": "35 mV does not satisfy V_H ∝ B·I.",
+        "C": "40 mV ignores the reduction in supply current (25 × 0.8 / 0.5 = 40 mV).",
+        "D": "50 mV is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q93",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Batteries & Cells",
+      "difficulty": "Easy",
+      "question": "A battery pack consists of 4 cells, each rated at 3.7 V, 2500 mAh, connected in a 2S2P configuration. What is the total voltage and capacity of the pack?",
+      "options": {
+        "A": "3.7 V, 5000 mAh",
+        "B": "7.4 V, 2500 mAh",
+        "C": "7.4 V, 5000 mAh",
+        "D": "14.8 V, 2500 mAh"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "3.7 V, 5000 mAh corresponds to 1S2P (2 cells in parallel).",
+        "B": "7.4 V, 2500 mAh corresponds to 2S1P (2 cells in series).",
+        "C": "Correct. In 2S2P, 2 cells in series double the voltage (2 × 3.7 V = 7.4 V) and 2 strings in parallel double the capacity (2 × 2500 mAh = 5000 mAh).",
+        "D": "14.8 V, 2500 mAh corresponds to 4S1P (all 4 cells in series)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q94",
+      "subject": "Basic Electrical Engineering",
+      "chapter": "Batteries & Cells",
+      "difficulty": "Easy",
+      "question": "What happens to the capacity and voltage of a battery system when connected in parallel?",
+      "options": {
+        "A": "Voltage increases, capacity remains constant",
+        "B": "Voltage remains constant, capacity increases",
+        "C": "Voltage and capacity both increase",
+        "D": "Voltage decreases, capacity increases"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Voltage increases and capacity stays constant in a series connection, not parallel.",
+        "B": "Correct. Connecting identical batteries in parallel keeps the terminal voltage equal to that of a single battery while summing their Ampere-hour (Ah) capacities.",
+        "C": "Both increase only in a series-parallel combination.",
+        "D": "Parallel connection does not reduce terminal voltage."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q95",
+      "subject": "Electrical Estimation & Wiring",
+      "chapter": "Earthing & Safety",
+      "difficulty": "Easy",
+      "question": "In a high-rise building, the earthing system is connected to multiple points on the building's metal framework. Why is this practice followed?",
+      "options": {
+        "A": "To reduce earthing resistance to zero",
+        "B": "To ensure equipotential bonding throughout the structure",
+        "C": "To eliminate the need for an external earth pit",
+        "D": "To prevent overloading a single earth conductor"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Earthing resistance can be minimized, but it can never be reduced strictly to zero.",
+        "B": "Correct. Bonding multiple points of the metal framework to the earthing system ensures equipotential bonding, eliminating dangerous potential differences (touch/step voltages) between metallic parts during a fault or lightning strike.",
+        "C": "External earth electrodes/pits are still mandatory to dissipate fault current into the soil.",
+        "D": "The primary safety purpose of multi-point structural bonding is equipotentialization."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q96",
+      "subject": "Electrical Estimation & Wiring",
+      "chapter": "Domestic Wiring & Protection",
+      "difficulty": "Moderate",
+      "question": "A domestic wiring system uses a radial circuit to supply kitchen appliances with a maximum load of 2.5 kW at 230 V. If the circuit is protected by a 16 A circuit breaker, which of the following rules ensures the breaker does not trip?",
+      "options": {
+        "A": "The cable must have a minimum current rating of 20 A",
+        "B": "The total impedance of the wiring must not exceed 12 Ω",
+        "C": "The maximum load must not exceed 85% of the breaker rating",
+        "D": "The appliances must have a combined power factor of 0.8 or higher"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Cable ampacity protects the wire from overheating; it does not prevent the breaker itself from tripping on overload.",
+        "B": "Loop impedance affects fault-clearing time, not normal-load thermal tripping.",
+        "C": "Correct. Continuous loads should be kept within 80–85% of the breaker's rated current (here 85% of 16 A = 13.6 A, while 2.5 kW at 230 V draws 10.87 A) to prevent nuisance thermal tripping.",
+        "D": "While power factor affects current, the standard circuit-breaker loading rule is limiting continuous load to 80–85% of breaker rating."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q97",
+      "subject": "Electrical Estimation & Wiring",
+      "chapter": "Voltage Drop Calculations",
+      "difficulty": "Easy",
+      "question": "A room has three light fixtures rated at 40 W each, connected to a 230 V supply via a 2 mm² copper wire (resistance = 0.008 Ω/m) with a total wire length of 20 m (round trip). Calculate the voltage drop in the wire.",
+      "options": {
+        "A": "0.128 V",
+        "B": "0.0835 V",
+        "C": "0.256 V",
+        "D": "0.512 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.128 V is incorrect.",
+        "B": "Correct. Total power P = 3 × 40 = 120 W, so current I = 120 / 230 = 0.5217 A. Total wire resistance R = 0.008 × 20 = 0.16 Ω. Voltage drop V_drop = I × R = 0.5217 × 0.16 = 0.0835 V.",
+        "C": "0.256 V is incorrect.",
+        "D": "0.512 V is incorrect."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q98",
+      "subject": "Measurements & Instrumentation",
+      "chapter": "Transducers (Potentiometer)",
+      "difficulty": "Easy",
+      "question": "A rotary angular displacement transducer has a total angular range of 360° and a linear output characteristic. It is supplied with 12 V. If the output voltage is measured as 8 V, what is the corresponding angular displacement of the shaft?",
+      "options": {
+        "A": "120°",
+        "B": "180°",
+        "C": "240°",
+        "D": "300°"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "120° corresponds to 4 V output.",
+        "B": "180° corresponds to 6 V output.",
+        "C": "Correct. For a linear rotary transducer, θ = (V_out / V_supply) × 360° = (8 / 12) × 360° = 240°.",
+        "D": "300° corresponds to 10 V output."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q99",
+      "subject": "Utilization of Electrical Energy",
+      "chapter": "Illumination",
+      "difficulty": "Easy",
+      "question": "An incandescent lamp operates at 60 W with a luminous efficacy of 15 lm/W, while an LED lamp operates at 15 W with a luminous efficacy of 60 lm/W. What is the ratio of total luminous flux emitted by the LED to that of the incandescent lamp?",
+      "options": {
+        "A": "1:1",
+        "B": "2:1",
+        "C": "3:2",
+        "D": "4:1"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Correct. Luminous flux = Power × Efficacy. Incandescent flux = 60 × 15 = 900 lm; LED flux = 15 × 60 = 900 lm. Ratio = 900 : 900 = 1:1.",
+        "B": "2:1 is incorrect.",
+        "C": "3:2 is incorrect.",
+        "D": "4:1 is the ratio of their luminous efficacies (60/15), not their total luminous fluxes."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "023_2025_Q100",
+      "subject": "Utilization of Electrical Energy",
+      "chapter": "Illumination",
+      "difficulty": "Easy",
+      "question": "In a workspace with high ceilings, which lighting source is most efficient for uniform illumination?",
+      "options": {
+        "A": "Halogen lamps",
+        "B": "Incandescent lamps",
+        "C": "Mercury vapor lamps",
+        "D": "LED lamps"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Halogen lamps have low luminous efficacy (~15–25 lm/W), high heat dissipation, and short lifespan.",
+        "B": "Incandescent lamps are the least efficient (~10–17 lm/W) and unsuitable for high-bay lighting.",
+        "C": "Mercury vapor lamps have lower efficacy (~50 lm/W), long warm-up times, poor color rendering, and toxic mercury content.",
+        "D": "Correct. High-bay LED lamps offer the highest luminous efficacy (100–160+ lm/W), superior directional optics for uniform illumination from high ceilings, instant-on capability, and long service life."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "023_2025_R1",
+      "subject": "Network Theory",
+      "matter": "The Maximum Power Transfer Theorem states that a DC source transfers maximum possible power to a variable resistive load when the load resistance equals the Thevenin equivalent resistance of the network. Under this matched condition, efficiency is exactly 50% because half of the total power is dissipated inside the source resistance.",
+      "exam_link": "Condition: R_L = R_th | Formula: P_max = V_th² / (4 R_th).",
+      "count": 1,
+      "sourceQuestion": "In the circuit below (20 V DC source in series with a 5 Ω resistor and variable load resistor R_L), what is the maximum power transferred to the load?"
+    },
+    {
+      "id": "023_2025_R2",
+      "subject": "Network Theory",
+      "matter": "Star-Delta transformation simplifies complex resistor networks that are neither purely series nor parallel. For a symmetrical network where all three star resistors have equal value R_Y, the equivalent delta network has three equal resistors each of value 3 R_Y.",
+      "exam_link": "Symmetrical conversion shortcut: R_Δ = 3 R_Y and R_Y = R_Δ / 3.",
+      "count": 1,
+      "sourceQuestion": "Determine the current drawn by the circuit shown below (50 V source in series with a 3 Ω resistor connected to an outer 6 Ω delta network in parallel with an inner 2 Ω star network)."
+    },
+    {
+      "id": "023_2025_R3",
+      "subject": "Network Theory",
+      "matter": "In a series RLC AC circuit, total opposition to current is called impedance (Z), which combines resistance R and net reactance (X_L - X_C) in quadrature. The RMS current is found by dividing the RMS supply voltage by this total impedance, while the reactive (wattless) component of current is I sin φ.",
+      "exam_link": "Z = √(R² + (X_L - X_C)²), I_rms = V_rms / Z, Wattless current = I sin φ = I(X/Z).",
+      "count": 2,
+      "sourceQuestion": "A voltage of v = 20 sin(314t + 30°) is applied across an RLC series circuit, where R = 5 Ω, X_L = 25 Ω and X_C = 20 Ω. The current through the circuit will be:"
+    },
+    {
+      "id": "023_2025_R4",
+      "subject": "Network Theory",
+      "matter": "Resonance in AC circuits occurs when inductive reactance equals capacitive reactance, causing the net reactive power to become zero. Although series resonance gives minimum impedance (maximum current) and parallel resonance gives maximum impedance (minimum current), both share a purely resistive nature with unity power factor.",
+      "exam_link": "Common to BOTH series and parallel resonance: Power factor = 1 (unity) and f_r = 1 / (2π√LC).",
+      "count": 1,
+      "sourceQuestion": "Which of the following condition is true for both series and parallel resonance?"
+    },
+    {
+      "id": "023_2025_R5",
+      "subject": "Network Theory",
+      "matter": "Form factor is the ratio of the RMS value to the average value of an alternating or pulsating waveform, indicating how peaked or flat the wave is. A pure square wave has a form factor of 1, a sine wave is 1.11, a triangular wave is 1.155, and a half-rectified square wave (50% duty cycle) is √2 (1.414).",
+      "exam_link": "Form Factor = V_rms / V_avg | Square: 1, Sine: 1.11, Triangular: 1.155, Half-rectified square: 1.414.",
+      "count": 2,
+      "sourceQuestion": "Calculate the form factor of the half-rectified square voltage shown below (20 V from 0 to 0.1 s, 0 V from 0.1 to 0.2 s, repeating with period T = 0.2 s)."
+    },
+    {
+      "id": "023_2025_R6",
+      "subject": "Basic Electrical Engineering",
+      "matter": "An inductor stores electrical energy in the form of a magnetic field whenever current flows through its winding. The stored energy depends linearly on the inductance and increases with the square of the current.",
+      "exam_link": "Inductor energy formula: E = (1/2) L I² (Joules).",
+      "count": 1,
+      "sourceQuestion": "How much energy is stored by a 100 mH inductance with a current of 1 A?"
+    },
+    {
+      "id": "023_2025_R7",
+      "subject": "Network Theory",
+      "matter": "A Wheatstone bridge consists of four resistors forming a diamond with a fifth resistor connected across the middle diagonal. When the products of opposite arm resistances are equal (R1·R4 = R2·R3), the bridge is balanced and no current flows through the diagonal branch, allowing it to be removed as an open circuit.",
+      "exam_link": "Balanced bridge shortcut: If all 5 resistors equal R, equivalent resistance R_AB = R.",
+      "count": 1,
+      "sourceQuestion": "The resistance between the terminals A and B of the circuit shown (a square of four 2 Ω resistors with a 2 Ω diagonal resistor connecting the other two opposite corners) is:"
+    },
+    {
+      "id": "023_2025_R8",
+      "subject": "Network Theory",
+      "matter": "The dot convention is a shorthand notation used in magnetically coupled coils to identify the relative winding directions without drawing the magnetic core. If current enters the dotted terminal of one coil, it induces a positive voltage at the dotted terminal of the coupled coil.",
+      "exam_link": "Dot convention determines the polarity of mutually induced EMF (M di/dt).",
+      "count": 1,
+      "sourceQuestion": "Dot convention in coupled circuits is used to:"
+    },
+    {
+      "id": "023_2025_R9",
+      "subject": "Electromagnetic Theory",
+      "matter": "Magnetic field lines always form continuous closed loops and never intersect one another because the magnetic field has a single unique direction at every point in space. By Ampere's circuital law, a closed magnetic field line cannot surround empty current-free space; it must enclose a net electric current or changing electric flux.",
+      "exam_link": "Two field lines never cross (unique direction); ∮B·dl = μ₀ I_enc (must enclose current).",
+      "count": 1,
+      "sourceQuestion": "Assertion [A]: Magnetic field lines can never cross each other. Reason [R]: Magnetic field lines can never form closed loop around empty space."
+    },
+    {
+      "id": "023_2025_R10",
+      "subject": "Electromagnetic Theory",
+      "matter": "Magnetic scalar potential due to a short magnetic dipole describes the magnetic field strength in a current-free region around the dipole. Along the axis of the dipole (θ = 0°), the potential is maximum and varies inversely with the square of the distance from the dipole center.",
+      "exam_link": "Axial magnetic potential: V_m = (μ₀ / 4π) · (M cos θ / r²), where μ₀ / 4π = 10⁻⁷ T·m/A.",
+      "count": 1,
+      "sourceQuestion": "The magnetic potential due to a short dipole of the magnetic moment 2√2 A·m² at a point 2 m away from it along the axis of the dipole is:"
+    },
+    {
+      "id": "023_2025_R11",
+      "subject": "Electromagnetic Theory",
+      "matter": "According to Faraday's and Lenz's laws, an EMF is induced in a coil or loop whenever the net magnetic flux linked with it changes over time, and the polarity opposes the cause of change. If net flux through a loop remains identically zero by symmetry (such as a wire along a circular loop's diameter), no EMF is induced even when the current changes; if a circular loop exits a uniform field at constant speed, its varying chord length causes a varying EMF.",
+      "exam_link": "e = -N (dΦ/dt) = -N A (ΔB/Δt) = -L (ΔI/Δt). Zero net flux linkage ⇒ Zero EMF.",
+      "count": 4,
+      "sourceQuestion": "The current in a 0.5 mH coil increases by 200 mA in 0.1 second. The induced emf will be:"
+    },
+    {
+      "id": "023_2025_R12",
+      "subject": "Electromagnetic Theory",
+      "matter": "When a straight conductor of length l moves at velocity v inside a magnetic field B, Lorentz force separates free electrons toward one end, making it act like a DC battery whose negative terminal is the electron-accumulated end. Dynamically induced EMF exists at any angle θ between velocity and field except 0° or 180°, reaching its maximum when B, l, and v are mutually perpendicular.",
+      "exam_link": "Dynamically induced EMF: e = B l v sin θ (exists for all θ ≠ 0°, 180°).",
+      "count": 1,
+      "sourceQuestion": "Assertion [A]: A moving conductor in a magnetic field can be replaced by a battery of emf e = Blv and negative terminal is that end towards which electrons are moving due to magnetic force. Reason [R]: The dynamically induced emf will exist only when all three magnetic field B (Wb/m²), velocity v (m/s) and conductor length l (m) are mutually perpendicular."
+    },
+    {
+      "id": "023_2025_R13",
+      "subject": "Basic Electrical Engineering",
+      "matter": "Inserting a ferromagnetic iron core into a current-carrying solenoid drastically increases the relative permeability (μ_r) of the magnetic path. With constant DC current, this strengthens both the magnetic field at the center and the total flux linkage, while Joule heating (I²R) remains completely unchanged.",
+      "exam_link": "Solenoid field B = μ₀ μ_r n I; iron core boosts B and flux Φ, not I²R heating.",
+      "count": 1,
+      "sourceQuestion": "A constant current is maintained in a solenoid. Which of the following quantities will increase if an iron rod is inserted in the solenoid along its axis? (i) Magnetic field at the centre (ii) Magnetic flux/field linked with the solenoid (iii) Heating effect of current (iv) Rate of joule heating"
+    },
+    {
+      "id": "023_2025_R14",
+      "subject": "Basic Electrical Engineering",
+      "matter": "Fringing is the outward bulging or spreading of magnetic flux lines as they cross an air gap in a magnetic core, caused by mutual repulsion of parallel flux lines. Because fringing increases the effective cross-sectional area of the air gap, it reduces the flux density within the gap.",
+      "exam_link": "Bulging of flux lines at an air gap = Fringing (increases effective area, lowers flux density).",
+      "count": 1,
+      "sourceQuestion": "In a composite series magnetic circuit, magnetic lines of force tend to bulge out when crossing an air gap. This effect is known as:"
+    },
+    {
+      "id": "023_2025_R15",
+      "subject": "Basic Electrical Engineering",
+      "matter": "Magnetic circuits obey laws directly analogous to Ohm's law in electric circuits. Magnetomotive force (MMF) drives magnetic flux through reluctance just as EMF drives electric current through resistance, while permeance mirrors conductance and permeability mirrors conductivity.",
+      "exam_link": "Analogy: MMF ↔ EMF | H ↔ E | Reluctance ↔ Resistance | Permeance ↔ Conductance | μ ↔ σ.",
+      "count": 1,
+      "sourceQuestion": "Match the similarity between magnetic and electric circuits: (a) m.m.f. (ampere-turns), (b) Magnetic intensity H = NI/l, (c) Permeance, (d) Permeability — with Column B: (i) Electric intensity E = V/d, (ii) Conductance, (iii) Conductivity, (iv) e.m.f. (volts)."
+    },
+    {
+      "id": "023_2025_R16",
+      "subject": "Electrical Machines",
+      "matter": "Armature reaction is the effect of the magnetic field produced by armature current on the main field flux of a DC machine. It has two distinct consequences: cross-magnetisation, which distorts the main flux and shifts the Magnetic Neutral Axis (MNA), and demagnetisation, which weakens the net main field flux.",
+      "exam_link": "Armature reaction = Cross-magnetisation (distortion) + Demagnetisation (flux weakening).",
+      "count": 1,
+      "sourceQuestion": "The magnetic field produced by the armature of a DC generator has the following effect on the main field flux:"
+    },
+    {
+      "id": "023_2025_R17",
+      "subject": "Electrical Machines",
+      "matter": "A DC shunt motor has its field winding connected directly across the constant supply voltage, keeping its field flux nearly constant regardless of mechanical load. As load increases from no-load to full load, the small armature resistance voltage drop (I_a R_a) causes the speed to decrease only slightly (2–5%), making it a nearly constant-speed motor.",
+      "exam_link": "DC shunt motor: N ∝ (V - I_a R_a)/Φ ⇒ speed drops slightly from no-load to full load.",
+      "count": 1,
+      "sourceQuestion": "In a DC shunt motor, what happens to the speed when the load is increased from no-load to full load?"
+    },
+    {
+      "id": "023_2025_R18",
+      "subject": "Electrical Machines",
+      "matter": "In a DC series motor, the field winding is in series with the armature, so field flux is directly proportional to armature current before magnetic saturation. Because developed torque is proportional to the product of flux and armature current, torque increases with the square of armature current, giving very high starting torque.",
+      "exam_link": "DC series motor (unsaturated): T ∝ I_a² ⇒ doubling I_a quadruples torque (4×).",
+      "count": 1,
+      "sourceQuestion": "A 220 V DC series motor produces 40 Nm torque at an armature current of 10 A. When the armature current is 20 A, the developed torque will be:"
+    },
+    {
+      "id": "023_2025_R19",
+      "subject": "Electrical Machines",
+      "matter": "Transformer core loss (iron loss) consists of hysteresis and eddy current losses in the laminated steel core. Because core flux depends only on supply voltage and frequency, core loss remains essentially constant from no-load to full load, unlike copper loss which varies as the square of load current.",
+      "exam_link": "Core loss = Constant at all loads (measured by OC test); Copper loss ∝ I² (measured by SC test).",
+      "count": 1,
+      "sourceQuestion": "When the load on a single-phase transformer is increased from no-load to full load, the core loss in the transformer will:"
+    },
+    {
+      "id": "023_2025_R20",
+      "subject": "Electrical Machines",
+      "matter": "In a three-phase transformer, the phase transformation ratio is the ratio of secondary phase voltage to primary phase voltage, which differs from the line-to-line voltage ratio in Star-Delta and Delta-Star connections. In a Star/Delta transformer, primary phase voltage is V_L1/√3 while secondary phase voltage is V_L2, multiplying the line ratio by √3.",
+      "exam_link": "Star/Delta: K_ph = √3 (V_L2 / V_L1) | Delta/Star: K_ph = (1/√3)(V_L2 / V_L1).",
+      "count": 1,
+      "sourceQuestion": "In an 11 kV / 110 kV star/delta transformer, the phase transformation ratio is:"
+    },
+    {
+      "id": "023_2025_R21",
+      "subject": "Electrical Machines",
+      "matter": "Third harmonic currents (and all triplen harmonics) are co-phasal (zero-sequence) across all three phases of a three-phase system. When a delta winding is present, these zero-sequence currents circulate entirely within the closed delta loop and cancel out at the external line terminals, preventing third harmonic distortion in the supply lines.",
+      "exam_link": "Delta winding traps 3rd harmonic currents ⇒ 3rd harmonic line current on delta side = ZERO.",
+      "count": 1,
+      "sourceQuestion": "A 4000 V / 400 V delta-star transformer has 10 A third harmonic current in all the three secondary phases. What is the magnitude of the third harmonic line current on the primary side?"
+    },
+    {
+      "id": "023_2025_R22",
+      "subject": "Electrical Machines",
+      "matter": "The EMF generated in a synchronous alternator is directly proportional to both the operating frequency (speed) and the magnetic flux per pole. When the magnetic circuit is unsaturated, flux is proportional to field current I_f, so generated voltage scales directly with the product of frequency and field current.",
+      "exam_link": "Unsaturated alternator: E₂ / E₁ = (f₂ / f₁) × (I_f2 / I_f1).",
+      "count": 1,
+      "sourceQuestion": "An alternator generates 400 V, 50 Hz when excited with 4 A field current. Assuming the magnetic circuit is unsaturated, the generated voltage when operating at 40 Hz and 6 A field current is:"
+    },
+    {
+      "id": "023_2025_R23",
+      "subject": "Electrical Machines",
+      "matter": "When two alternators operate in parallel supplying an inductive load, active power (kW) sharing is controlled by their prime-mover governors, while reactive power (kVAR) sharing is controlled by field excitation. Increasing the excitation of one alternator makes it supply more lagging reactive power (increasing its kVA load share) and reduces its lagging power factor.",
+      "exam_link": "Parallel alternators: ↑ Excitation ⇒ ↑ kVAR & kVA share, ↓ lagging PF; ↑ Steam/Governor ⇒ ↑ kW.",
+      "count": 1,
+      "sourceQuestion": "Two alternators are connected in parallel and equally share the load of an inductive load connected across the pair. If the excitation of one of the alternators is increased, then:"
+    },
+    {
+      "id": "023_2025_R24",
+      "subject": "Electrical Machines",
+      "matter": "Adding external resistance to the rotor circuit of a slip-ring induction motor increases the starting torque (up to maximum torque when total rotor resistance equals rotor standstill reactance). It also reduces the heavy starting current and improves the starting power factor, though leaving resistance in during normal running increases slip and reduces speed.",
+      "exam_link": "Slip-ring IM + rotor resistance: ↑ Starting torque, ↓ Starting current, ↑ Starting PF, ↓ Running speed.",
+      "count": 1,
+      "sourceQuestion": "What happens when a set of equal low resistances is inserted in each phase of the rotor circuit of a slip ring induction motor?"
+    },
+    {
+      "id": "023_2025_R25",
+      "subject": "Electrical Machines",
+      "matter": "In a three-phase induction motor, the power transferred across the air gap from stator to rotor (P_g) equals stator input power minus stator copper and core losses. This air-gap power splits cleanly according to slip s: rotor copper loss equals s·P_g and gross mechanical power developed equals (1 - s)·P_g.",
+      "exam_link": "Induction motor power ratio: P_g : P_cu2 : P_m = 1 : s : (1 - s), where s = (N_s - N) / N_s.",
+      "count": 1,
+      "sourceQuestion": "The input power of a three-phase, 50 Hz, 1440 rpm induction motor is 22 kW. The stator copper loss and core loss are 1 kW each. Then the rotor copper loss will be:"
+    },
+    {
+      "id": "023_2025_R26",
+      "subject": "Digital Electronics",
+      "matter": "Binary encoding represents a number using the minimum possible bits n satisfying 2^n > N_max, making it compact for digital storage. Binary Coded Decimal (BCD) encodes each decimal digit separately into a 4-bit binary group, requiring 4 bits per digit and thus using more bits than pure binary.",
+      "exam_link": "0 to 999: Binary needs 10 bits (2^10 = 1024); BCD needs 3 × 4 = 12 bits.",
+      "count": 1,
+      "sourceQuestion": "How many bits are required to represent a decimal number in the range from 0 to 999 using binary code and using BCD code respectively?"
+    },
+    {
+      "id": "023_2025_R27",
+      "subject": "Digital Electronics",
+      "matter": "A Multiplexer (MUX) is a combinational data selector that routes one of 2^n input data lines to a single output line based on n select inputs. Its Boolean output is the sum of products of each select-line minterm ANDed with its corresponding data input.",
+      "exam_link": "4:1 MUX equation: Y = A'B'D₀ + A'BD₁ + AB'D₂ + ABD₃ (2 select lines, 4 inputs, 1 output).",
+      "count": 1,
+      "sourceQuestion": "The logic expression Y = A'B'·D_0 + A'B·D_1 + AB'·D_2 + AB·D_3 is that of a:"
+    },
+    {
+      "id": "023_2025_R28",
+      "subject": "Digital Electronics",
+      "matter": "A minterm is a standard product term containing every Boolean variable in either true or complemented form. Any Sum-of-Products (SOP) expression can be converted to canonical minterm form Σ(m) by expanding each missing variable using the identity (v + v' = 1).",
+      "exam_link": "Canonical SOP expansion: Multiply missing variable terms by (x + x') to list all minterm indices.",
+      "count": 1,
+      "sourceQuestion": "Find the minterms of the following Boolean expression F(x, y, z) = xy + yz + xy'z:"
+    },
+    {
+      "id": "023_2025_R29",
+      "subject": "Digital Electronics",
+      "matter": "Connecting the inverted output Q̄ back to the D input of a D-type flip-flop converts it into a toggle (T = 1) flip-flop that changes state on every active clock edge. This acts as a divide-by-2 frequency divider, producing a square wave at half the input clock frequency.",
+      "exam_link": "D flip-flop with D = Q̄ ⇒ Toggle mode ⇒ f_out = f_clk / 2 (n cascaded FFs divide by 2^n).",
+      "count": 1,
+      "sourceQuestion": "A square wave of 1 kHz is applied as the clock signal to the D-type flip-flop circuit where Q̄ is connected back to D. Q will be a square wave of what frequency?"
+    },
+    {
+      "id": "023_2025_R30",
+      "subject": "Digital Electronics",
+      "matter": "A binary counter built with n flip-flops can represent up to 2^n distinct states (counting from 0 to 2^n - 1). To count up to a target number N, you must select the smallest integer n such that 2^n ≥ N (or 2^n > N if counting 0 through N).",
+      "exam_link": "Minimum flip-flops for Mod-N counter: n = ⌈log₂(N)⌉ (e.g., N = 300 ⇒ 2⁸=256 < 300 ≤ 512=2⁹ ⇒ 9 FFs).",
+      "count": 1,
+      "sourceQuestion": "The minimum number of flip-flops needed for counting up to 300 is:"
+    },
+    {
+      "id": "023_2025_R31",
+      "subject": "Digital Electronics",
+      "matter": "In a Serial-In Parallel-Out (SIPO) shift register, data bits enter one bit per clock pulse and appear simultaneously at all parallel outputs once loaded. Therefore, loading an n-bit word takes n clock periods, where each clock period is T = 1 / f_clk.",
+      "exam_link": "SIPO load time = n × T_clk = n / f_clk (8 bits at 10 MHz = 8 × 100 ns = 800 ns).",
+      "count": 1,
+      "sourceQuestion": "How long will it take to shift an 8-bit number into an 8-bit serial input-parallel output (SIPO) shift register if the clock is set at 10 MHz?"
+    },
+    {
+      "id": "023_2025_R32",
+      "subject": "Microprocessors",
+      "matter": "In 8085 assembly programming, the HL register pair acts as a memory pointer (denoted as M). Instructions like LXI H load a 16-bit address into HL, INX H increments HL to the next memory location, ADD M adds the memory byte pointed to by HL into the accumulator A, and MOV M, A stores A back to memory.",
+      "exam_link": "8085 memory pointer: M always refers to the byte at address stored in HL; INX H increments HL by 1.",
+      "count": 1,
+      "sourceQuestion": "An 8085 microprocessor accesses two memory locations (2501 H) and (2502 H) containing 27 H and B1 H respectively. The program executes: LXI H, 2501H; MVI A, 21H; INX H; ADD M; INX H; MOV M, A; HLT. At the end, memory location 2503 H contains the decimal number:"
+    },
+    {
+      "id": "023_2025_R33",
+      "subject": "Microprocessors",
+      "matter": "The 8085 microprocessor uses a LIFO (Last-In First-Out) stack in RAM pointed to by the 16-bit Stack Pointer (SP) to save return addresses during subroutine calls. The unconditional RET instruction executes in 3 machine cycles (10 T-states): Opcode Fetch (4T), Memory Read for PCL (3T), and Memory Read for PCH (3T).",
+      "exam_link": "8085 Stack = LIFO | RET = Fetch, Read, Read (3 MCs, 10T) | Execution time = T-states / f_clk.",
+      "count": 3,
+      "sourceQuestion": "The instruction RET in 8085 executes with the following series of machine cycles:"
+    },
+    {
+      "id": "023_2025_R34",
+      "subject": "Power Systems",
+      "matter": "The steady-state active power delivered by a cylindrical-rotor synchronous generator connected to a bus is governed by the power-angle equation P = (E·V / X_s) sin δ, where δ is the power (torque) angle. Maximum power transfer (steady-state stability limit) occurs at δ = 90°, where P_max = E·V / X_s.",
+      "exam_link": "P = (EV / X_s) sin δ | P_max = EV / X_s (at δ = 90°).",
+      "count": 3,
+      "sourceQuestion": "A synchronous generator has synchronous reactance X_s = 0.5 Ω, rated voltage V = 220 V, delivering power at unity power factor (with E ≈ V = 220 V). Calculate the power output of the generator at a power angle of δ = 30°:"
+    },
+    {
+      "id": "023_2025_R35",
+      "subject": "Power Systems",
+      "matter": "Per-unit (pu) impedance simplifies power system analysis across different voltage levels by normalizing values to common MVA and kV bases. When converting an equipment's per-unit reactance from its old nameplate base to a new system base, it scales directly with the new MVA base and inversely with the square of the new kV base.",
+      "exam_link": "Base-change formula: X_pu,new = X_pu,old × (MVA_new / MVA_old) × (kV_old / kV_new)².",
+      "count": 1,
+      "sourceQuestion": "An alternator is rated as 150 MVA, 11 kV, X = 1.2 pu. What will be the per-unit reactance at 250 MVA and 13.2 kV?"
+    },
+    {
+      "id": "023_2025_R36",
+      "subject": "Power Systems",
+      "matter": "The Equal Area Criterion is a graphical method used to evaluate transient stability of a synchronous machine connected to an infinite bus without solving the nonlinear swing equation. The system remains stable after a disturbance if the available decelerating area (A₂) after fault clearing is at least equal to the accelerating area (A₁) gained during the fault.",
+      "exam_link": "Transient stability condition: Decelerating Area A₂ ≥ Accelerating Area A₁ (clear before critical clearing angle).",
+      "count": 1,
+      "sourceQuestion": "A synchronous generator is connected to an infinite bus through a transmission line. Pre-fault power transfer is P = 0.5 pu and P_max = 1.5 pu. A fault reduces P_max to 0.3 pu. Determine if the system remains stable if the fault is cleared in time to restore P_max to 1.5 pu using the equal area criterion."
+    },
+    {
+      "id": "023_2025_R37",
+      "subject": "Power Systems",
+      "matter": "The symmetrical breaking current of a three-phase circuit breaker is the RMS value of the AC component of fault current it can safely interrupt at rated voltage. It is calculated directly from the breaker's rated breaking capacity (MVA) and rated line-to-line voltage (kV).",
+      "exam_link": "Symmetrical breaking current: I_b = MVA_breaking / (√3 × kV_line) | Making current = 2.55 × I_b.",
+      "count": 1,
+      "sourceQuestion": "A 3-phase, 11 kV oil circuit breaker is rated 600 A, 1000 MVA, 3 sec. The symmetrical breaking current is:"
+    },
+    {
+      "id": "023_2025_R38",
+      "subject": "Power Systems",
+      "matter": "In symmetrical component fault analysis, a bolted Single Line-to-Ground (LG) fault connects the positive, negative, and zero sequence networks in series, giving fault current I_f = 3E / (Z₁ + Z₂ + Z₀) and zero faulted-phase voltage. For a three-phase symmetrical fault, only the positive-sequence (sub-transient) reactance limits the fault current: I_f = I_base / X''.",
+      "exam_link": "LG fault: I_f = 3E / (Z₁ + Z₂ + Z₀), V_f = 0 | 3-ph fault: I_f = I_base / X''.",
+      "count": 2,
+      "sourceQuestion": "A single line-to-ground (LG) fault occurs at a bus with sequence impedances Z_1 = 0.3 pu, Z_2 = 0.4 pu, Z_0 = 0.2 pu and pre-fault voltage 1 pu. Calculate the fault current and voltage of the faulted phase."
+    },
+    {
+      "id": "023_2025_R39",
+      "subject": "Power Systems",
+      "matter": "String efficiency of a suspension insulator string measures how uniformly voltage is distributed across the individual porcelain discs. Because of shunt capacitance to the grounded tower, the disc closest to the live line conductor (lowest unit) always carries the maximum voltage stress.",
+      "exam_link": "String efficiency η = V_total / (n × V_lowest) ⇒ V_total = n × V_lowest × η.",
+      "count": 1,
+      "sourceQuestion": "In a five-unit insulator string, the voltage across the lowest unit is 17.5 kV and the string efficiency is 85.24%. The total voltage across the string will be equal to:"
+    },
+    {
+      "id": "023_2025_R40",
+      "subject": "Power Systems",
+      "matter": "The swing equation governs the rotor angle dynamics of a synchronous generator when mechanical input power differs from electrical output power during a disturbance. The initial angular acceleration α of the rotor equals accelerating power P_a divided by the angular momentum constant M, which depends on the inertia constant H and system frequency.",
+      "exam_link": "Swing equation: M (d²δ/dt²) = P_m - P_e = P_a, where M = G·H / (180·f) MJ·s/elec.deg.",
+      "count": 1,
+      "sourceQuestion": "A 50 Hz, 4-pole synchronous generator has an inertia constant H = 5 MJ/MVA. It operates at 100 MVA and 0.8 pf lagging. If a sudden load rejection of 25 MW occurs, determine the initial rotor acceleration in electrical degrees/sec² (assuming no damping)."
+    },
+    {
+      "id": "023_2025_R41",
+      "subject": "Control Systems",
+      "matter": "Mason's Gain Formula computes the overall transfer function of a Signal Flow Graph directly without block diagram reduction. The determinant Δ equals 1 minus the sum of all individual loop gains, plus the sum of gain products of all pairs of non-touching loops, alternating signs thereafter.",
+      "exam_link": "Mason's Formula: T = (Σ P_k Δ_k) / Δ, where Δ = 1 - ΣL_i + ΣL_i L_j (non-touching).",
+      "count": 1,
+      "sourceQuestion": "The transfer function C/R from the given signal flow graph (forward path G1 G2 G3 G4 with feedback loops H1 across G3-G4, -H2 across G2-G3, and -H3 across G1-G4) is:"
+    },
+    {
+      "id": "023_2025_R42",
+      "subject": "Control Systems",
+      "matter": "The Final Value Theorem finds the steady-state output of a stable system directly in the Laplace domain via lim(s→0) s·C(s). For unity negative feedback, steady-state error to a unit step is 1/(1 + K_p) where K_p = lim(s→0) G(s), while velocity error constant for ramp input is K_v = lim(s→0) s·G(s).",
+      "exam_link": "c_ss = lim(s→0) s·C(s) | Step error e_ss = 1/(1 + K_p) | Ramp error e_ss = 1/K_v.",
+      "count": 4,
+      "sourceQuestion": "The steady-state error in the unit step response for the unity negative feedback system with forward path blocks 10, (0.3s + 1)/(0.5s + 1), and 10/(s² + 2s + 5) is:"
+    },
+    {
+      "id": "023_2025_R43",
+      "subject": "Control Systems",
+      "matter": "A standard second-order closed-loop transfer function has the form ω_n² / (s² + 2ζω_n s + ω_n²), where ω_n is the undamped natural frequency and ζ is the damping ratio. Increasing forward gain K raises ω_n as √K while lowering ζ as 1/√K; critically damped systems (ζ = 1) have real and repeated roots.",
+      "exam_link": "ω_n = √K, ζ ∝ 1/√K | ζ=0: imag; 0<ζ<1: complex conj; ζ=1: real & repeated; ζ>1: real & distinct.",
+      "count": 4,
+      "sourceQuestion": "The damping ratio of a second-order system whose closed-loop transfer function is given by 10000 / (s² + 140s + 10000) is:"
+    },
+    {
+      "id": "023_2025_R44",
+      "subject": "Control Systems",
+      "matter": "Gain Margin (GM) measures how much the open-loop gain can be increased before a closed-loop system becomes unstable. It is evaluated at the phase crossover frequency ω_pc (where the phase angle is -180°, i.e., imaginary part of G(jω)H(jω) is zero) as the reciprocal of the open-loop magnitude.",
+      "exam_link": "GM = 1 / |G(jω_pc)H(jω_pc)| | GM(dB) = 20 log₁₀(GM) (20 dB ⇒ GM = 10).",
+      "count": 1,
+      "sourceQuestion": "The open-loop transfer function with s = jω is G(jω)H(jω) = k / (-0.25ω² + jω(1 - 0.01ω²)). The value of k corresponding to a gain margin of 20 dB is:"
+    },
+    {
+      "id": "023_2025_R45",
+      "subject": "Power Electronics",
+      "matter": "The two-transistor analogy models a four-layer PNPN thyristor (SCR) as a tightly coupled PNP and NPN transistor pair with current gains α₁ and α₂. When gate current I_G or voltage triggers α₁ + α₂ to approach 1, the denominator [1 - (α₁ + α₂)] approaches zero and regenerative feedback latches the SCR into full conduction.",
+      "exam_link": "SCR anode current: I_A = (α₂ I_G + I_co1 + I_co2) / [1 - (α₁ + α₂)].",
+      "count": 1,
+      "sourceQuestion": "Anode current of a thyristor using the two-transistor model (with current gains α1, α2, gate current I_G, and leakage currents I_co1, I_co2) is given by:"
+    },
+    {
+      "id": "023_2025_R46",
+      "subject": "Power Electronics",
+      "matter": "In phase-controlled rectifiers, the output voltage ripple frequency equals the pulse number p times the AC supply frequency (p·f_s), so a 3-phase full converter (6-pulse) has a ripple frequency of 6 f_s. For a single-phase full converter with continuous current and firing angle α, the nth input current harmonic is phase-shifted by nα.",
+      "exam_link": "3-ph full converter ripple = 6 f_s | 1-ph full converter nth harmonic displacement = nα.",
+      "count": 2,
+      "sourceQuestion": "Ripple frequency of a three-phase full converter operating at 60 Hz will be:"
+    },
+    {
+      "id": "023_2025_R47",
+      "subject": "Power Electronics",
+      "matter": "A step-down (buck) DC chopper connects a DC source to a resistive load R for a fraction D (duty cycle) of each switching period. Because the average source current is reduced to D·(V_s/R), the source sees an effective input resistance larger than the actual load resistance.",
+      "exam_link": "Step-down chopper with resistive load R: Effective input resistance R_in = R / D.",
+      "count": 1,
+      "sourceQuestion": "Effective input resistance of a step-down chopper operating with a resistive load (R Ω) will be:"
+    },
+    {
+      "id": "023_2025_R48",
+      "subject": "Power Electronics",
+      "matter": "Space Vector Pulse Width Modulation (SVPWM) treats three-phase inverter output voltages as a single rotating reference vector in the α-β plane rather than modulating each phase independently. Compared to conventional Sinusoidal PWM (SPWM), SVPWM delivers about 15.47% higher fundamental output voltage from the same DC bus and reduces harmonic distortion.",
+      "exam_link": "Best DC bus utilisation = SVPWM (~15.47% higher output voltage than Sine PWM).",
+      "count": 1,
+      "sourceQuestion": "Which PWM technique has better DC bus utilisation?"
+    },
+    {
+      "id": "023_2025_R49",
+      "subject": "Electrical Drives",
+      "matter": "Electric motor duty classes (S1–S8) describe how a load varies over time so the motor can be sized thermally without overheating. Pressing, punching, and crane hoist drives run in repeating short load cycles separated by rest periods, classifying them under Intermittent Periodic Duty (S3).",
+      "exam_link": "Pressing/crane drives = Intermittent Periodic Duty (S3); Pumps/fans = Continuous Duty (S1).",
+      "count": 1,
+      "sourceQuestion": "Drives used for pressing operation can be classified as:"
+    },
+    {
+      "id": "023_2025_R50",
+      "subject": "Electrical Drives",
+      "matter": "In a DC shunt motor, field flux Φ is proportional to supply voltage V, so reducing supply voltage to half halves the flux; to maintain a constant load torque (T = kΦI_a), the armature current must double. Furthermore, adding external armature resistance steepens the downward slope of the speed-torque characteristic without changing the no-load speed.",
+      "exam_link": "Shunt motor constant torque: V → V/2 ⇒ Φ → Φ/2 ⇒ I_a → 2I_a | Larger R_ext ⇒ Steeper speed-torque slope.",
+      "count": 2,
+      "sourceQuestion": "A DC shunt motor drives a constant load whose torque is constant. When the applied voltage is reduced to half of the rated voltage, the new armature current will be:"
+    },
+    {
+      "id": "023_2025_R51",
+      "subject": "Analog Electronics",
+      "matter": "An ideal operational amplifier has infinite open-loop differential input impedance, zero output impedance, and infinite open-loop gain. However, in a closed-loop inverting amplifier with negative feedback, the inverting terminal is forced to virtual ground (0 V), making the effective impedance measured directly at the inverting node equal to zero.",
+      "exam_link": "Ideal Op-Amp open-loop Z_in = ∞; Closed-loop inverting node (virtual ground) effective Z = 0.",
+      "count": 1,
+      "sourceQuestion": "Effective input impedance of an ideal Op-Amp will be (measured directly at the inverting terminal):"
+    },
+    {
+      "id": "023_2025_R52",
+      "subject": "Analog Electronics",
+      "matter": "Slew rate is the maximum rate at which an op-amp's output voltage can change per unit time, typically expressed in V/μs. It is caused by the finite current available to charge the internal frequency-compensation capacitor, and exceeding it distorts high-frequency sine waves into triangular waves.",
+      "exam_link": "Slew Rate SR = |dV_o / dt|_max = 2π f_max V_peak (limits full-power bandwidth).",
+      "count": 1,
+      "sourceQuestion": "The mechanism which sets an upper limit to the rate at which the output voltage of an op-amp can change is:"
+    },
+    {
+      "id": "023_2025_R53",
+      "subject": "Measurements & Instrumentation",
+      "matter": "The voltmeter loading effect occurs because any practical voltmeter has a finite internal resistance rather than infinite resistance. Connecting it in parallel with a circuit component draws some current and lowers the branch's equivalent resistance, causing the meter to read a voltage lower than the true value.",
+      "exam_link": "Practical voltmeter (finite R_v) always reads LESS than actual voltage (use high Ω/V sensitivity to minimize).",
+      "count": 1,
+      "sourceQuestion": "A practical voltmeter has a finite resistance. What is the impact of this on the measurement?"
+    },
+    {
+      "id": "023_2025_R54",
+      "subject": "Measurements & Instrumentation",
+      "matter": "A Moving Iron (MI) instrument develops deflecting torque proportional to the square of current (T_d ∝ I²), so it reads true RMS value for both AC and DC (including combined DC + AC waveforms). Because I² is always positive, reversing the direction of current causes the pointer to deflect in the exact same direction with the same reading.",
+      "exam_link": "MI meter: T_d ∝ I² ⇒ reads RMS = √(I_dc² + I_ac,rms²), works on AC & DC, polarity-independent.",
+      "count": 2,
+      "sourceQuestion": "A moving iron ammeter is used to measure the current i(t) = 1 + 4 sin(ωt). The reading of the ammeter is:"
+    },
+    {
+      "id": "023_2025_R55",
+      "subject": "Measurements & Instrumentation",
+      "matter": "A Permanent Magnet Moving Coil (PMMC) instrument produces deflecting torque directly proportional to current (T_d = N B I A), giving a uniform linear scale. Because torque reverses with current direction, PMMC instruments (along with electrolytic ampere-hour meters) work exclusively for DC measurements.",
+      "exam_link": "PMMC: T_d = N B I A (uniform scale) | Exclusively DC meters: PMMC & Electrolytic.",
+      "count": 2,
+      "sourceQuestion": "What current would flow through a PMMC ammeter which has a coil of 100 turns, flux density of 0.1 Wb/m², area of cross-section of 50 mm² if the pointer deflecting torque is 2 × 10⁻³ Nm?"
+    },
+    {
+      "id": "023_2025_R56",
+      "subject": "Measurements & Instrumentation",
+      "matter": "Blondel's Theorem states that total power in an n-wire polyphase system (balanced or unbalanced) can be measured using a minimum of (n - 1) wattmeters. In the two-wattmeter method for balanced 3-phase loads, total power is W₁ + W₂ and the load phase angle is obtained from tan φ = √3 (W₁ - W₂) / (W₁ + W₂).",
+      "exam_link": "Blondel's Theorem: (n - 1) wattmeters (3-wire ⇒ 2 wattmeters) | tan φ = √3(W₁ - W₂)/(W₁ + W₂).",
+      "count": 2,
+      "sourceQuestion": "In an unbalanced three-wire system, the minimum number of wattmeters necessary to measure power is:"
+    },
+    {
+      "id": "023_2025_R57",
+      "subject": "Measurements & Instrumentation",
+      "matter": "An induction-type energy meter measures electrical energy in kWh by counting disc revolutions, where the meter constant K specifies revolutions per kWh. In a digital energy meter, real power is found by averaging the instantaneous v(t)·i(t) product over one period, and dividing by apparent power gives the power factor.",
+      "exam_link": "Energy (kWh) = Revolutions / K = (V I cos φ · t_hrs) / 1000 | Digital PF = P_avg / S.",
+      "count": 2,
+      "sourceQuestion": "An induction-type energy meter with a meter constant of 500 revolutions per kWh, working at 250 V and 10 A for 4 hours, completes 2000 revolutions. The load power factor is:"
+    },
+    {
+      "id": "023_2025_R58",
+      "subject": "Measurements & Instrumentation",
+      "matter": "A Cathode Ray Oscilloscope (CRO) displays voltage waveforms on a gridded screen where the vertical axis represents voltage and the horizontal axis represents time. Peak-to-peak voltage equals vertical divisions multiplied by vertical sensitivity (V/div), and peak voltage is half of the peak-to-peak value.",
+      "exam_link": "CRO voltage: V_pp = (Vertical div) × (V/div) | V_peak = V_pp / 2 | V_rms = V_peak / √2.",
+      "count": 1,
+      "sourceQuestion": "A CRO displays a sustained sine wave with a peak-to-peak amplitude of 6 divisions. What is the peak voltage of the signal if the vertical sensitivity is 5 V/div and the horizontal time base is 10 ms/div?"
+    },
+    {
+      "id": "023_2025_R59",
+      "subject": "Measurements & Instrumentation",
+      "matter": "An LVDT (Linear Variable Differential Transformer) is an inductive displacement transducer whose AC output voltage is directly proportional to both core displacement and primary excitation voltage. A drop in primary excitation voltage reduces the transducer's sensitivity (mV/mm) proportionally while keeping its output linear.",
+      "exam_link": "LVDT: V_out ∝ V_primary × displacement ⇒ ↓ V_primary lowers sensitivity, linearity stays intact.",
+      "count": 1,
+      "sourceQuestion": "An LVDT transducer is used to measure displacement in a robotic arm. If the primary winding voltage decreases by 10%, how does it affect the sensitivity of the output voltage?"
+    },
+    {
+      "id": "023_2025_R60",
+      "subject": "Measurements & Instrumentation",
+      "matter": "A Hall-effect sensor generates a transverse voltage (Hall voltage) across a current-carrying semiconductor strip when placed in a perpendicular magnetic field. The output Hall voltage is directly proportional to the product of the magnetic flux density B and the supply current I.",
+      "exam_link": "Hall Voltage: V_H ∝ B · I ⇒ V_H2 = V_H1 × (B₂/B₁) × (I₂/I₁).",
+      "count": 1,
+      "sourceQuestion": "A Hall-effect sensor is calibrated for a magnetic field of 0.5 T, producing an output voltage of 25 mV with a supply current of 2 A. If the magnetic field increases to 0.8 T and the current decreases to 1.5 A, what is the new output voltage?"
+    },
+    {
+      "id": "023_2025_R61",
+      "subject": "Measurements & Instrumentation",
+      "matter": "A linear rotary potentiometric transducer converts angular shaft rotation into a proportional DC output voltage using a wiper sliding along a resistive track. Output voltage varies linearly from 0 V to the supply voltage across the full 360° mechanical range.",
+      "exam_link": "Linear rotary transducer: θ = (V_out / V_supply) × θ_max.",
+      "count": 1,
+      "sourceQuestion": "A rotary angular displacement transducer has a total angular range of 360° and a linear output characteristic. It is supplied with 12 V. If the output voltage is measured as 8 V, what is the corresponding angular displacement of the shaft?"
+    },
+    {
+      "id": "023_2025_R62",
+      "subject": "Signals & Systems",
+      "matter": "A Zero-Order Hold (ZOH) circuit reconstructs a continuous-time staircase signal from discrete samples by holding each sampled value constant for one sampling period T. Its Laplace transfer function is (1 - e^(-sT))/s, where T = 1/f_s is the reciprocal of the sampling frequency.",
+      "exam_link": "ZOH transfer function: G_ZOH(s) = (1 - e^(-sT)) / s = (1 - e^(-s/n)) / s (for n samples/sec).",
+      "count": 1,
+      "sourceQuestion": "The transfer function of a zero-order hold (ZOH) circuit for a sampling frequency of n samples/sec is given by:"
+    },
+    {
+      "id": "023_2025_R63",
+      "subject": "Signals & Systems",
+      "matter": "Any rectangular pulse of amplitude A lasting from t = t₁ to t = t₂ can be written as the difference of two unit step functions: A·u(t - t₁) - A·u(t - t₂). When transforming signals, multiplying the time variable by a factor a > 1 (x(at)) compresses the signal horizontally by a factor of a, while multiplying outside (k·x(t)) scales its amplitude.",
+      "exam_link": "Pulse [0, T] of height A = A[u(t) - u(t - T)] | y(t) = A·x(at): amplitude ×A, time compressed by a.",
+      "count": 2,
+      "sourceQuestion": "The figure represents a continuous-time rectangular pulse x(t) of amplitude 2 from t = 0 to t = 1 s. Using unit step signals u(t), x(t) can be represented as:"
+    },
+    {
+      "id": "023_2025_R64",
+      "subject": "Signals & Systems",
+      "matter": "A system is linear if it obeys superposition (additivity and homogeneity), causal if its output depends only on present and past inputs (no future terms like x(t + 5)), and time-invariant if a time shift in input causes an identical shift in output (no explicit multiplier t).",
+      "exam_link": "Future term x(t+a) ⇒ Non-causal | Nonlinear op like sin(x) ⇒ Non-linear | Explicit t factor ⇒ Time-varying.",
+      "count": 2,
+      "sourceQuestion": "A system has the input-output relationship y(t) = x(t) + x(t + 5) + x(t - 10). Then the system is:"
+    },
+    {
+      "id": "023_2025_R65",
+      "subject": "Signals & Systems",
+      "matter": "Unlike continuous-time sinusoids, a discrete-time sinusoid sin(ω₀ n) is periodic only if the ratio ω₀ / (2π) is a rational number k/N. When reduced to lowest integer terms, the denominator N is the fundamental period in samples.",
+      "exam_link": "Discrete periodicity: ω₀ / (2π) = k / N (rational, coprime) ⇒ Fundamental period = N (always an integer).",
+      "count": 1,
+      "sourceQuestion": "The discrete-time signal x(n) = sin((7π/4) n) is:"
+    },
+    {
+      "id": "023_2025_R66",
+      "subject": "Signals & Systems",
+      "matter": "Every signal can be uniquely decomposed into an even part (symmetric about the vertical axis, x(-t) = x(t)) and an odd part (antisymmetric, x(-t) = -x(t)). Cosine functions are even, sine functions are odd, and the product of an odd function and an even function is always odd.",
+      "exam_link": "cos(ωt) = Even | sin(ωt) = Odd | Odd × Even = Odd | Odd × Odd = Even.",
+      "count": 1,
+      "sourceQuestion": "For a signal x(t) = cos(2t) + sin(4t)cos(4t), if x_e(t) and x_o(t) represent its even and odd components, then x_e(t) and x_o(t) will be:"
+    },
+    {
+      "id": "023_2025_R67",
+      "subject": "Signals & Systems",
+      "matter": "The Nyquist-Shannon Sampling Theorem states that a band-limited continuous-time signal with maximum frequency f_m can be uniquely reconstructed from its discrete samples without aliasing only if the sampling frequency f_s is strictly greater than twice f_m.",
+      "exam_link": "Nyquist rate = 2 f_m | Condition for aliasing-free recovery: f_s > 2 f_m.",
+      "count": 1,
+      "sourceQuestion": "A signal x(t) = 10 sin(400πt) is to be sampled and converted into discrete form. Which sampling frequency ensures that x(t) can be uniquely recovered from its samples?"
+    },
+    {
+      "id": "023_2025_R68",
+      "subject": "Signals & Systems",
+      "matter": "Signals are classified by their total energy E and time-averaged power P. An energy signal (such as a finite-duration pulse) has finite non-zero energy (0 < E < ∞) and zero average power (P = 0), whereas a power signal (such as a periodic sine wave) has infinite energy and finite non-zero average power.",
+      "exam_link": "Energy signal: 0 < E < ∞ and P = 0 | Power signal: E = ∞ and 0 < P < ∞.",
+      "count": 1,
+      "sourceQuestion": "Which of the following statements about a signal x(t) is correct?"
+    },
+    {
+      "id": "023_2025_R69",
+      "subject": "Signals & Systems",
+      "matter": "The discrete-time unit impulse δ(n) equals 1 only at n = 0 and is zero everywhere else. By its sifting/sampling property, multiplying any discrete sequence x(n) by δ(n) isolates only its value at the origin: x(n)·δ(n) = x(0)·δ(n).",
+      "exam_link": "Discrete impulse property: x(n)δ(n) = x(0)δ(n) ⇒ u(n)δ(n) = u(0)δ(n) = δ(n).",
+      "count": 1,
+      "sourceQuestion": "What will be the output y(n) when y(n) = u(n)δ(n), where u(n) is the discrete unit step and δ(n) is the discrete unit impulse?"
+    },
+    {
+      "id": "023_2025_R70",
+      "subject": "Basic Electrical Engineering",
+      "matter": "Battery cells are connected in series (S) to increase total voltage while keeping Ampere-hour (Ah) capacity unchanged, and in parallel (P) to increase Ah capacity while keeping voltage unchanged. In an mSnP pack, total voltage equals m times one cell's voltage and total capacity equals n times one cell's capacity.",
+      "exam_link": "mSnP pack: V_total = m × V_cell | Capacity_total = n × Ah_cell (Series → ↑V, Parallel → ↑Ah).",
+      "count": 2,
+      "sourceQuestion": "A battery pack consists of 4 cells, each rated at 3.7 V, 2500 mAh, connected in a 2S2P configuration. What is the total voltage and capacity of the pack?"
+    },
+    {
+      "id": "023_2025_R71",
+      "subject": "Electrical Estimation & Wiring",
+      "matter": "In high-rise buildings, connecting the earthing system to multiple points on the structural steel framework provides equipotential bonding. This ensures all exposed metallic surfaces remain at virtually the same electric potential during earth faults or lightning strikes, preventing dangerous touch and step voltages.",
+      "exam_link": "Multi-point structural earthing = Equipotential bonding (prevents touch/step potential hazards).",
+      "count": 1,
+      "sourceQuestion": "In a high-rise building, the earthing system is connected to multiple points on the building's metal framework. Why is this practice followed?"
+    },
+    {
+      "id": "023_2025_R72",
+      "subject": "Electrical Estimation & Wiring",
+      "matter": "To prevent nuisance thermal tripping in domestic radial circuits, continuous load current should be limited to 80–85% of the circuit breaker's current rating. Additionally, conductor voltage drop is calculated as the load current multiplied by the total round-trip (go-and-return) wire resistance.",
+      "exam_link": "Safe continuous load ≤ 80–85% of breaker rating | V_drop = I × R_roundtrip = (P/V) × (r × L_total).",
+      "count": 2,
+      "sourceQuestion": "A domestic wiring system uses a radial circuit to supply kitchen appliances with a maximum load of 2.5 kW at 230 V. If the circuit is protected by a 16 A circuit breaker, which of the following rules ensures the breaker does not trip?"
+    },
+    {
+      "id": "023_2025_R73",
+      "subject": "Utilization of Electrical Energy",
+      "matter": "Luminous efficacy (lm/W) measures how efficiently a lamp converts electrical power into visible luminous flux (lumens), where total flux equals wattage multiplied by efficacy. Modern LED lamps offer the highest luminous efficacy, directional light control, and longest life, making them the most efficient choice for uniform high-ceiling workspace illumination.",
+      "exam_link": "Luminous Flux (lm) = Power (W) × Efficacy (lm/W) | Most efficient high-bay source = LED.",
+      "count": 2,
+      "sourceQuestion": "An incandescent lamp operates at 60 W with a luminous efficacy of 15 lm/W, while an LED lamp operates at 15 W with a luminous efficacy of 60 lm/W. What is the ratio of total luminous flux emitted by the LED to that of the incandescent lamp?"
+    }
+  ]
+}
