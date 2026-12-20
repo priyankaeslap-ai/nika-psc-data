@@ -1,0 +1,2404 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_BasicCircuit_Set4_100Q",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_BC_Q151",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following is the SI unit for admittance?",
+      "options": {
+        "A": "Ohm",
+        "B": "Henry",
+        "C": "Farad",
+        "D": "Siemens"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Ohm is the SI unit of impedance and resistance.",
+        "B": "Henry is the SI unit of inductance.",
+        "C": "Farad is the SI unit of capacitance.",
+        "D": "Admittance Y = 1/Z = G + jB is measured in Siemens (S, or mho)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q152",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following is an example of an SI derived unit?",
+      "options": {
+        "A": "Capacitance (Farad)",
+        "B": "Time (second)",
+        "C": "Luminous intensity (Candela)",
+        "D": "All of the above"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Farad (C/V = s⁴·A²·m⁻²·kg⁻¹) is an SI derived unit, whereas second and candela are SI base units.",
+        "B": "Second is one of the 7 SI base units.",
+        "C": "Candela is one of the 7 SI base units.",
+        "D": "Only Farad is a derived unit among the choices."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q153",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following cells produces a highly stable reference voltage?",
+      "options": {
+        "A": "Weston cell",
+        "B": "Leclanche cell",
+        "C": "Both A and B",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A Weston standard (cadmium) cell produces an extremely stable EMF (~1.0186 V) with very low temperature coefficient, used as a voltage standard.",
+        "B": "A Leclanche cell is a common dry/wet primary cell whose voltage drops under load.",
+        "C": "Only the Weston cell is a laboratory voltage standard.",
+        "D": "Option A is the standard reference cell."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q154",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following is the name given to the resistance of thin films that are uniform in thickness?",
+      "options": {
+        "A": "Area resistance",
+        "B": "Sheet resistance",
+        "C": "Filmy resistance",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Area resistance is not the standard semiconductor/thin-film term.",
+        "B": "Sheet resistance (Rs = ρ/t, measured in ohms per square, Ω/□) characterizes thin uniform conducting/semiconducting films.",
+        "C": "Filmy resistance is not a technical term.",
+        "D": "Option B is the standard term."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q155",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the resistance of a coil which draws 10 A and dissipates 1520 W?",
+      "options": {
+        "A": "152 Ω",
+        "B": "15.2 Ω",
+        "C": "1.52 Ω",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "152 Ω divides 1520 by 10 instead of 10².",
+        "B": "Using P = I²R, R = P / I² = 1520 / 10² = 1520 / 100 = 15.2 Ω.",
+        "C": "1.52 Ω divides by 1000 instead of 100.",
+        "D": "Option B gives the exact value."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q156",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the RMS supply voltage in a series RL circuit if the voltages across R and L are 256 V and 192 V respectively?",
+      "options": {
+        "A": "320 V",
+        "B": "448 V",
+        "C": "64 V",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "VR and VL are 90° out of phase, so V = √(VR² + VL²) = √(256² + 192²) = √(65536 + 36864) = √102400 = 320 V.",
+        "B": "448 V adds 256 + 192 algebraically, ignoring the 90° phase shift.",
+        "C": "64 V subtracts 256 - 192 algebraically.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q157",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Consider a circuit with four equal resistors in series connected to a voltage source. What happens to the voltage across each resistor if the value of each resistor is doubled?",
+      "options": {
+        "A": "It will double",
+        "B": "It will remain the same",
+        "C": "It will be halved",
+        "D": "It will become zero"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Doubling all resistances halves the current, so voltage drop (I/2)(2R) = IR does not double.",
+        "B": "Each resistor still drops V/4 because voltage division depends only on resistance ratios, which remain unchanged.",
+        "C": "The current halves, not the voltage across each resistor.",
+        "D": "Voltage remains V/4, not zero."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q158",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A network that consists of at least one voltage source or current source is called:",
+      "options": {
+        "A": "Active network",
+        "B": "Ideal network",
+        "C": "Sourced network",
+        "D": "Outsourced network"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "An active network contains at least one energy source (voltage or current source); one without sources is a passive network.",
+        "B": "Ideal network refers to lossless/ideal components, not presence of sources.",
+        "C": "Sourced network is not standard terminology.",
+        "D": "Outsourced network is not an electrical term."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q159",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following batteries is rechargeable?",
+      "options": {
+        "A": "Leclanche cell",
+        "B": "Zinc-carbon cell",
+        "C": "Bunsen cell",
+        "D": "None of these"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Leclanche cell is a non-rechargeable primary cell.",
+        "B": "Zinc-carbon cell is a non-rechargeable primary dry cell.",
+        "C": "Bunsen cell is a non-rechargeable primary wet cell.",
+        "D": "All three listed cells are primary (non-rechargeable) cells; rechargeable secondary cells include Lead-acid, Ni-Cd, NiMH, and Li-ion."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q160",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The mass of ions in grams liberated or deposited by chemical action by the passage of 1 Coulomb of electricity is called:",
+      "options": {
+        "A": "Electrochemical force",
+        "B": "Electrochemical voltage",
+        "C": "Electrochemical equivalent",
+        "D": "None of these"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Electrochemical force is not the defined term.",
+        "B": "Electrochemical voltage refers to cell potential, not mass per coulomb.",
+        "C": "From Faraday's law m = Z·Q, the electrochemical equivalent (Z) is the mass in grams liberated per 1 C of charge.",
+        "D": "Option C is the exact definition."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q161",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The current flow inside a battery electrolyte is due to:",
+      "options": {
+        "A": "Movement of ions",
+        "B": "Movement of protons",
+        "C": "Movement of holes",
+        "D": "Movement of neutrons"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Inside a liquid/gel battery electrolyte, electrical conduction occurs via the migration of positive cations and negative anions.",
+        "B": "Free protons do not conduct the bulk current.",
+        "C": "Holes are charge carriers in P-type semiconductors, not battery electrolytes.",
+        "D": "Neutrons carry zero electric charge."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q162",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "When the phase difference between two sinusoidal quantities is 90°, they are said to be in:",
+      "options": {
+        "A": "Phase right angle",
+        "B": "Phase quadrature",
+        "C": "Phase sinuright",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Phase right angle is not standard electrical terminology.",
+        "B": "Two sinusoids separated by 90° (π/2 radians) are said to be in phase quadrature.",
+        "C": "Phase sinuright is not a real term.",
+        "D": "Option B is the standard term."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q163",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What happens to the resistance of a wire when both its length and cross-sectional area are doubled?",
+      "options": {
+        "A": "It doubles",
+        "B": "It becomes 4 times",
+        "C": "It becomes 2π times",
+        "D": "It remains the same"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Length doubles R, but doubling area halves R, cancelling out.",
+        "B": "4× occurs if length doubles and area halves.",
+        "C": "2π has no relation to R = ρl/A.",
+        "D": "R' = ρ(2l)/(2A) = ρl/A = R, so the resistance remains unchanged."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q164",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "What is the capacitance when a capacitor passes a current of 31.43 mA when supplied with 40 V AC at a frequency of 1000 Hz?",
+      "options": {
+        "A": "0.125 F",
+        "B": "0.125 μF",
+        "C": "1257.2 μF",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.125 F is off by a factor of 10⁶.",
+        "B": "XC = V/I = 40 / (31.43×10⁻³) = 1272.7 Ω. C = 1/(2πfXC) = 1/(2π × 1000 × 1272.7) = 0.125 μF.",
+        "C": "1257.2 μF confuses XC with C.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q165",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the stored energy when 200 V is applied across a 7 μF capacitor?",
+      "options": {
+        "A": "1400 Joules",
+        "B": "0.7 Joules",
+        "C": "0.14 Joules",
+        "D": "None of these"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "1400 J omits the 10⁻⁶ micro factor.",
+        "B": "0.7 J omits multiplying by 200 correctly.",
+        "C": "W = (1/2)CV² = 0.5 × 7×10⁻⁶ × 200² = 0.5 × 7×10⁻⁶ × 4×10⁴ = 0.14 J.",
+        "D": "Option C is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q166",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the charge on each capacitor when 150 V is applied across two capacitors of 5 μF and 10 μF connected in series?",
+      "options": {
+        "A": "500 μC",
+        "B": "0.5 μC",
+        "C": "0.5 C",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In series, Ceq = (5×10)/(5+10) = 10/3 μF. Charge on each series capacitor is equal: Q = Ceq·V = (10/3) × 150 = 500 μC.",
+        "B": "0.5 μC is off by 1000.",
+        "C": "0.5 C is off by 1000.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q167",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Consider a circuit with three parallel branches connected across a DC supply. What is the ratio of branch currents I1 : I2 : I3 if the branch resistances are in the ratio 2 : 3 : 4?",
+      "options": {
+        "A": "2 : 3 : 4",
+        "B": "6 : 4 : 3",
+        "C": "4 : 3 : 2",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2 : 3 : 4 assumes current is directly proportional to R, whereas I = V/R is inversely proportional.",
+        "B": "In parallel, I1 : I2 : I3 = 1/R1 : 1/R2 : 1/R3 = 1/2 : 1/3 : 1/4. Multiplying by LCM 12 gives 6 : 4 : 3.",
+        "C": "4 : 3 : 2 is not equal to 1/2 : 1/3 : 1/4.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q168",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the total resistance if 5 resistors of 20 Ω each are connected in series?",
+      "options": {
+        "A": "100 Ω",
+        "B": "4 Ω",
+        "C": "20 Ω",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In series, Req = 5 × 20 = 100 Ω.",
+        "B": "4 Ω (= 20/5) is the equivalent resistance if connected in PARALLEL.",
+        "C": "20 Ω is the value of a single resistor.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q169",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "When three resistors with unequal values are connected in parallel:",
+      "options": {
+        "A": "The current through the resistors is the same",
+        "B": "The voltage drop across the resistors is the same",
+        "C": "The voltage drops are proportional to each resistance",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Unequal parallel resistors carry different currents (inversely proportional to R).",
+        "B": "All parallel branches are connected across the exact same two nodes, so they share the identical voltage drop.",
+        "C": "Voltage drops proportional to R applies to SERIES circuits.",
+        "D": "Option B is true."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q170",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "What is the electrical charge of one proton?",
+      "options": {
+        "A": "1.602 × 10⁻¹⁹ C",
+        "B": "1.602 × 10⁻¹² C",
+        "C": "1.602 × 10⁻¹⁰ C",
+        "D": "None of these"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "The elementary positive charge of one proton is +1.602 × 10⁻¹⁹ Coulombs.",
+        "B": "10⁻¹² C is off by 7 orders of magnitude.",
+        "C": "10⁻¹⁰ C is off by 9 orders of magnitude.",
+        "D": "Option A is the standard physical constant."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q171",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following is true for a series circuit having resistors of different values?",
+      "options": {
+        "A": "Total resistance is the sum of individual resistances",
+        "B": "Current through each resistor is the same",
+        "C": "Voltage drop across each resistor depends on its resistance value",
+        "D": "All of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "True: Req = R1 + R2 + ...",
+        "B": "True: A single series path carries the same current I everywhere.",
+        "C": "True: Vi = I·Ri is proportional to Ri.",
+        "D": "All three properties hold for every series resistive circuit."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q172",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "True power (active power) is measured in which of the following units?",
+      "options": {
+        "A": "VA",
+        "B": "WATT",
+        "C": "VAR",
+        "D": "AMP"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "VA is the unit of apparent power.",
+        "B": "True (active/real) power P = VI cos φ is measured in Watts (W).",
+        "C": "VAR is the unit of reactive power.",
+        "D": "Ampere is the unit of electric current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q173",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An emf of 8 V is induced in a coil of inductance 4 H. What is the rate of change of current?",
+      "options": {
+        "A": "2 A/s",
+        "B": "32 A/s",
+        "C": "0.5 A/s",
+        "D": "None of the options"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "From e = L(di/dt), di/dt = e / L = 8 / 4 = 2 A/s.",
+        "B": "32 A/s multiplies 8 by 4 instead of dividing.",
+        "C": "0.5 A/s divides 4 by 8.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q174",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "What is the resulting vector when two sinusoidally time-varying orthogonal vectors having different amplitudes and arbitrary phases are added?",
+      "options": {
+        "A": "Circularly polarized",
+        "B": "Linearly polarized",
+        "C": "Elliptically polarized",
+        "D": "None"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Circular polarization requires EQUAL amplitudes and a 90° phase difference.",
+        "B": "Linear polarization requires 0° or 180° phase difference.",
+        "C": "Adding two sinusoidally varying vectors of unequal amplitudes and different phases traces out an ellipse—hence elliptically polarized.",
+        "D": "Option C is exact."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q175",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Siemens can be used as a unit for:",
+      "options": {
+        "A": "Measurement of conductance",
+        "B": "Measurement of resistance",
+        "C": "Measurement of flux density",
+        "D": "Measurement of electric field"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Conductance G = 1/R (and admittance Y) is measured in Siemens (S).",
+        "B": "Resistance is measured in Ohms.",
+        "C": "Flux density is measured in Tesla (Wb/m²).",
+        "D": "Electric field is measured in V/m."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q176",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (20 V source with 10 Ω resistor, 20 Ω shunt resistor with voltage V, and 10 A upward current source), the value of V is:",
+      "options": {
+        "A": "80 V",
+        "B": "70 V",
+        "C": "20 V",
+        "D": "10 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Applying KCL at node V: (V - 20)/10 + V/20 - 10 = 0 → 2V - 40 + V - 200 = 0 → 3V = 240 → V = 80 V.",
+        "B": "70 V does not satisfy KCL.",
+        "C": "20 V is the voltage source value alone.",
+        "D": "10 V does not satisfy KCL."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">20V</text><rect x=\"85\" y=\"33\" width=\"34\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"102\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">10Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"11\" fill=\"#000\">20Ω (V)</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">10A↑</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">KCL: (V-20)/10 + V/20 = 10 ⇒ V = 80V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q177",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "If eight resistors of 8 Ω each are connected in parallel, the net resistance will be:",
+      "options": {
+        "A": "1 Ω",
+        "B": "64 Ω",
+        "C": "4 Ω",
+        "D": "8 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For n equal resistors in parallel, Req = R / n = 8 / 8 = 1 Ω.",
+        "B": "64 Ω (= 8 × 8) is the equivalent resistance in SERIES.",
+        "C": "4 Ω is two 8 Ω resistors in parallel.",
+        "D": "8 Ω is a single resistor."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q178",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two voltages e1 and e2 are given by e1 = 10 sin(ωt) and e2 = 20 sin(ωt + 30°). Then:",
+      "options": {
+        "A": "e1 leads e2 by 30°",
+        "B": "e2 leads e1 by 30°",
+        "C": "e1 lags e2 by 60°",
+        "D": "e2 lags e1 by 30°"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "e1 has phase 0° while e2 has +30°, so e1 lags e2.",
+        "B": "Since e2 has a +30° phase angle relative to e1 (0°), e2 leads e1 by 30°.",
+        "C": "The phase difference is 30°, not 60°.",
+        "D": "e2 leads e1, not lags."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q179",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The phase relationship between applied voltage and current in a pure capacitance is:",
+      "options": {
+        "A": "In phase",
+        "B": "Current lags voltage by 90°",
+        "C": "Current leads voltage by 90°",
+        "D": "Out of phase by 180°"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "In phase applies to a pure resistor.",
+        "B": "Current lags voltage by 90° in a pure INDUCTOR.",
+        "C": "In a pure capacitor, i = C(dv/dt), so current leads voltage by 90° (remember: ICE).",
+        "D": "180° out of phase does not occur in a single passive element."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q180",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "Four resistors of equal value, when connected in series across a 250 V supply, dissipate 25 W. If the same four resistors are connected in parallel across 250 V, the power dissipation will be:",
+      "options": {
+        "A": "25 W",
+        "B": "100 W",
+        "C": "200 W",
+        "D": "400 W"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Parallel connection lowers Req by n² = 16 times, so power increases 16×, not staying at 25 W.",
+        "B": "100 W multiplies by 4 instead of 4² = 16.",
+        "C": "200 W multiplies by 8 instead of 16.",
+        "D": "Since R_series = 4R and R_parallel = R/4, R_parallel = R_series / 16. Thus P_parallel = 16 × P_series = 16 × 25 W = 400 W."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q181",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "As temperature increases, the resistance value also increases in:",
+      "options": {
+        "A": "Conductor",
+        "B": "Insulator",
+        "C": "Semiconductor",
+        "D": "All of the above"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Metallic conductors have a positive temperature coefficient of resistance (PTC), so R increases as T increases.",
+        "B": "Insulators have a negative temperature coefficient (NTC).",
+        "C": "Semiconductors have a negative temperature coefficient (NTC).",
+        "D": "Only conductors increase in resistance with temperature."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q182",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An ideal current source supplies a current of 200 mA to a load of 1 kΩ. When the load is changed to 100 Ω, the load current will be:",
+      "options": {
+        "A": "200 mA",
+        "B": "2000 mA",
+        "C": "20 mA",
+        "D": "None of the above"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "An ideal current source delivers the exact same constant current (200 mA) regardless of the load resistance.",
+        "B": "2000 mA assumes constant voltage instead of constant current.",
+        "C": "20 mA assumes current drops with lower resistance.",
+        "D": "Option A is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q183",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The value of a 4-band resistor having Red–Red–Red–Gold color bands is:",
+      "options": {
+        "A": "220 Ω ± 10%",
+        "B": "2.2 kΩ ± 5%",
+        "C": "120 Ω ± 5%",
+        "D": "220 Ω ± 20%"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Red-Red-Brown-Silver would be 220 Ω ± 10%.",
+        "B": "Red = 2, Red = 2, Red multiplier = 10² (100), Gold tolerance = ±5% → 22 × 100 Ω ± 5% = 2200 Ω ± 5% = 2.2 kΩ ± 5%.",
+        "C": "120 Ω starts with Brown (1), not Red (2).",
+        "D": "No 4th band gives ±20%, not Gold."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q184",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A pure inductor connected across a 230 V, 50 Hz supply consumes 40 W. This consumption is:",
+      "options": {
+        "A": "Due to reactance of inductor",
+        "B": "Due to current flowing through the inductor",
+        "C": "Due to big size of inductor",
+        "D": "Statement is false"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Reactance consumes zero real power (Watts).",
+        "B": "Current in a pure inductor is 90° out of phase with voltage, producing zero average power.",
+        "C": "Physical size does not cause real power loss in an ideal pure inductor.",
+        "D": "An ideal pure inductor has R = 0 and cos 90° = 0, so it consumes 0 W of active power; therefore the statement is false."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q185",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "If the length of a conductor is doubled and its cross-sectional area is also doubled, the resistance of the conductor will:",
+      "options": {
+        "A": "Increase four times",
+        "B": "Remain unchanged",
+        "C": "Decrease four times",
+        "D": "Change at random"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "4× occurs if length doubles and area halves.",
+        "B": "R' = ρ(2L)/(2A) = ρL/A = R, so resistance remains unchanged.",
+        "C": "1/4 occurs if length halves and area doubles.",
+        "D": "Resistance follows the exact deterministic law R = ρL/A."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q186",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An ideal voltage source should have:",
+      "options": {
+        "A": "Zero internal resistance",
+        "B": "Infinite internal resistance",
+        "C": "Large value of electromagnetic induction",
+        "D": "Large value of current"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Zero internal resistance ensures zero internal voltage drop so terminal voltage stays constant at all loads.",
+        "B": "Infinite internal resistance is for an ideal CURRENT source.",
+        "C": "Electromagnetic induction is unrelated to ideal DC voltage sources.",
+        "D": "Current depends on the connected load, not the source alone."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q187",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which circuit analysis method can be used for non-planar circuits?",
+      "options": {
+        "A": "Node analysis",
+        "B": "Loop analysis (general)",
+        "C": "Mesh analysis",
+        "D": "Both A and B"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Nodal analysis works for ALL circuits—both planar and non-planar—whereas standard mesh analysis only works for planar circuits. (YCT key selects A; note general loop analysis also works on non-planar graphs.)",
+        "B": "Mesh analysis fails on non-planar circuits; nodal analysis is the standard exam answer.",
+        "C": "Mesh analysis is strictly restricted to planar circuits.",
+        "D": "Exam key specifically highlights Node analysis (A)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q188",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The effective resistance/impedance of a bulb when connected to an AC supply is ______ than that of a DC supply:",
+      "options": {
+        "A": "Less",
+        "B": "Greater",
+        "C": "Equal",
+        "D": "Cannot decide from the data"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Skin effect and coil inductance never make AC resistance less than DC resistance.",
+        "B": "On AC, skin effect and the small inductance of the coiled tungsten filament add reactance/AC resistance, making effective opposition greater than pure DC resistance.",
+        "C": "Only at DC (f = 0) is reactance zero.",
+        "D": "AC effective resistance is always ≥ DC resistance."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q189",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The frequency of instantaneous power in a purely resistive circuit fed by v = Vm sin(ωt) (where ω = 2πf) is:",
+      "options": {
+        "A": "f, same as frequency of input signal",
+        "B": "2f, twice the frequency of input signal",
+        "C": "Zero",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "f is the frequency of V and I, not power.",
+        "B": "p(t) = (Vm²/R) sin²(ωt) = (Vm²/2R)(1 - cos 2ωt), which pulsates at twice the supply frequency (2f).",
+        "C": "Zero would mean constant DC power without ripple.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q190",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Find the wavelength (λ) in free space for a sinusoidal electromagnetic signal of 50 Hz:",
+      "options": {
+        "A": "6000 km",
+        "B": "6 km",
+        "C": "166 nm",
+        "D": "166 μm"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "λ = c / f = (3 × 10⁸ m/s) / 50 Hz = 6 × 10⁶ m = 6000 km.",
+        "B": "6 km is off by a factor of 1000.",
+        "C": "166 nm is ultraviolet light.",
+        "D": "166 μm is far-infrared."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q191",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "Power factor is the cosine of the phase difference between voltage and current. Is this statement correct for linear as well as non-linear loads?",
+      "options": {
+        "A": "Yes",
+        "B": "No",
+        "C": "Partially correct",
+        "D": "None of the above"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "For non-linear loads, current is distorted with harmonics, so PF = (I1/Irms) cos φ1 ≠ cos φ alone.",
+        "B": "It IS true for linear sinusoidal loads, so saying flatly 'No' is incomplete.",
+        "C": "The statement is partially correct: PF = cos φ holds strictly for linear sinusoidal loads, whereas for non-linear loads PF = True Power / Apparent Power = Distortion Factor × Displacement Factor.",
+        "D": "Option C best describes the distinction."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q192",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "For a fixed apparent power (kVA), what happens to active power and reactive power if the power factor is decreased from unity?",
+      "options": {
+        "A": "Increase, decrease respectively",
+        "B": "Decrease, increase respectively",
+        "C": "Remain same",
+        "D": "Can't say, data not sufficient"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Lowering cos φ decreases P = S cos φ and increases Q = S sin φ.",
+        "B": "As power factor cos φ drops below 1, phase angle φ increases—so active power P = S cos φ decreases while reactive power Q = S sin φ increases.",
+        "C": "Both P and Q change as φ moves away from 0°.",
+        "D": "The power triangle determines the trend unambiguously."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q193",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Assuming ideal elements in the circuit shown (1 A upward current source, 2 Ω top resistor, and 5 V source with '-' on top and '+' on bottom), the voltage Vab will be:",
+      "options": {
+        "A": "-3 V",
+        "B": "0 V",
+        "C": "3 V",
+        "D": "5 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Tracing KVL around the loop from b to a through the right branch: Vab = (1 A × 2 Ω) - 5 V = 2 - 5 = -3 V.",
+        "B": "0 V ignores the 5 V source.",
+        "C": "+3 V reverses the polarity of the 5 V source.",
+        "D": "5 V ignores the 2 V drop across the 2 Ω resistor."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"40\" width=\"210\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">1A↑</text><rect x=\"142\" y=\"33\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">2Ω</text><circle cx=\"265\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"265\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><text x=\"285\" y=\"74\" font-size=\"11\" fill=\"#000\">-</text><text x=\"285\" y=\"112\" font-size=\"11\" fill=\"#000\">+</text><circle cx=\"110\" cy=\"40\" r=\"3\" fill=\"#000\"/><text x=\"110\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">a (+)</text><circle cx=\"110\" cy=\"140\" r=\"3\" fill=\"#000\"/><text x=\"110\" y=\"158\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">b (-)</text><text x=\"160\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">Vab = 2(1) - 5 = -3V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q194",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A 1 Ω resistor is connected across a source that has a load line V + I = 100. The current through the resistor is:",
+      "options": {
+        "A": "25 A",
+        "B": "50 A",
+        "C": "100 A",
+        "D": "200 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "25 A does not satisfy V + I = 100 with V = I.",
+        "B": "For a 1 Ω resistor, V = I × 1 = I. Substituting into V + I = 100 gives 2I = 100 → I = 50 A.",
+        "C": "100 A is the short-circuit current (V = 0), not with 1 Ω connected.",
+        "D": "200 A exceeds the short-circuit current."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"75\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"92\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Source</text><text x=\"92\" y=\"108\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">V+I=100</text><line x1=\"130\" y1=\"55\" x2=\"235\" y2=\"55\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"130\" y1=\"125\" x2=\"235\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"235\" y1=\"55\" x2=\"235\" y2=\"125\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"228\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"250\" y=\"94\" font-size=\"11\" fill=\"#000\">1Ω</text><text x=\"180\" y=\"47\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">I →</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V = I×1 = I; I + I = 100 ⇒ I = 50A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q195",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two incandescent light bulbs of 40 W and 60 W rating (same rated voltage) are connected in series across the mains. Then:",
+      "options": {
+        "A": "The bulbs together consume 100 W",
+        "B": "The bulbs together consume 50 W",
+        "C": "The 60 W bulb glows brighter",
+        "D": "The 40 W bulb glows brighter"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "100 W is consumed in PARALLEL, not series.",
+        "B": "In series, total power is (40×60)/(40+60) = 24 W, not 50 W.",
+        "C": "The 60 W bulb has lower resistance (R = V²/P), so it dissipates less I²R power in series.",
+        "D": "Since R = V²/P, the 40 W bulb has higher resistance. Carrying the same series current I, it dissipates more power (I²R) and glows brighter."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q196",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The resistance of a 1 km strip of copper of rectangular cross-section 2.5 cm by 0.05 cm with resistivity 1.724 × 10⁻⁸ Ω·m is:",
+      "options": {
+        "A": "13.8 Ω",
+        "B": "1.38 Ω",
+        "C": "138 Ω",
+        "D": "0.138 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "13.8 Ω is off by a factor of 10.",
+        "B": "A = 2.5 × 0.05 × 10⁻⁴ = 0.125 × 10⁻⁴ m². R = ρl/A = (1.724×10⁻⁸ × 1000) / (0.125×10⁻⁴) = 1.379 Ω ≈ 1.38 Ω.",
+        "C": "138 Ω is off by a factor of 100.",
+        "D": "0.138 Ω is off by a factor of 10."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q197",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A fluorescent light is provided with a choke to:",
+      "options": {
+        "A": "Minimize the corona effect",
+        "B": "Reduce radio interference",
+        "C": "Improve power factor",
+        "D": "Limit current"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Corona occurs on high-voltage transmission lines, not indoor fluorescent tubes.",
+        "B": "Radio interference is suppressed by a small capacitor across the starter.",
+        "C": "An inductive choke actually LOWERS power factor (~0.5 lagging).",
+        "D": "The choke acts as a current-limiting ballast to prevent the negative-resistance gas discharge from drawing excessive current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q198",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "If the polarities of a battery are wrongly connected during charging:",
+      "options": {
+        "A": "The current intake is zero",
+        "B": "Current delivered by the battery will be high",
+        "C": "Current drawn will be very high",
+        "D": "Current drawn will be very small"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Current is not zero; the two EMFs add up instead of opposing.",
+        "B": "The charger and battery aid each other in the same loop, driving huge fault current.",
+        "C": "Reversing battery polarity puts the charger voltage and battery EMF in series aiding (V_ch + E_bat), causing a dangerously high short-circuit-like current.",
+        "D": "Current becomes very large, not small."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q199",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "A series circuit containing passive elements has applied voltage v = 230 sin(314t + 25°) and current i = 2 cos(314t + 6.5°). The circuit elements:",
+      "options": {
+        "A": "Must be resistance and capacitance",
+        "B": "Must be resistance and inductance",
+        "C": "Must be inductance, capacitance, and resistance",
+        "D": "Could be either R and C, or R, L, and C"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "It could also be an RLC circuit with net capacitive reactance (XC > XL).",
+        "B": "Since i = 2 sin(314t + 96.5°), current LEADS voltage by 71.5° (capacitive, not inductive).",
+        "C": "An RC circuit alone also produces a 71.5° leading current.",
+        "D": "Current leads voltage by 71.5° (between 0° and 90°), so the passive series circuit is net capacitive—meaning it could be either R-C or R-L-C (with XC > XL)."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q200",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The voltage sensitivity of a voltmeter (often asked as sensitivity of an instrument) is expressed in:",
+      "options": {
+        "A": "Amperes",
+        "B": "Ω / A",
+        "C": "A / division",
+        "D": "Ω / volt"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Amperes is current, not voltmeter sensitivity.",
+        "B": "Ω/A is not a standard sensitivity unit.",
+        "C": "A/division is scale factor of a galvanometer, whereas voltmeter sensitivity is Ω/V.",
+        "D": "Voltmeter sensitivity S = 1 / Ifsd = Rv / Vfsd is expressed in Ohms per Volt (Ω/V)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q201",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The dimensional formula of Magnetic Flux (Φ) in the MKSA system is:",
+      "options": {
+        "A": "[M L² T⁻³ I⁻¹]",
+        "B": "[M L² T⁻² I⁻¹]",
+        "C": "[M L⁻² I⁻¹]",
+        "D": "[M L² T⁻² I⁻²]"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "[M L² T⁻³ I⁻¹] is the dimension of Voltage (EMF).",
+        "B": "From e = dΦ/dt → Φ = e·t = (W/Q)·t = (M L² T⁻² / I·T)·T = [M L² T⁻² I⁻¹].",
+        "C": "Missing T⁻² and wrong L exponent.",
+        "D": "[M L² T⁻² I⁻²] is the dimension of Inductance L."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q202",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "In the voltage divider shown (200 V across two 10 kΩ resistors in series), the voltage across the lower 10 kΩ resistor is measured by a 0–50 V (or 0–100 V) voltmeter of sensitivity 20 kΩ/V (Rv = 1 MΩ). The voltmeter reading is approximately:",
+      "options": {
+        "A": "94 V",
+        "B": "98 V",
+        "C": "99 V",
+        "D": "95 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "94 V assumes much heavier loading.",
+        "B": "98 V underestimates the reading.",
+        "C": "Rv = 20 kΩ/V × 50 V = 1000 kΩ = 1 MΩ. Parallel combination 10 kΩ || 1000 kΩ = 9.901 kΩ. Reading = 200 × [9.901 / (10 + 9.901)] = 99.5 V ≈ 99 V.",
+        "D": "95 V assumes Rv = 100 kΩ."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"15\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">200V</text><rect x=\"90\" y=\"33\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"108\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10kΩ</text><rect x=\"163\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"156\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">10kΩ</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">V</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Rv = 20kΩ/V × 50V = 1MΩ ⇒ Reading ≈ 99.5V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q203",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The total reactive power demanded by the 20 μH inductor is completely supplied by the 100 pF capacitor in the parallel LC circuit shown at an angular frequency of ______ × 10⁶ rad/s:",
+      "options": {
+        "A": "27",
+        "B": "15",
+        "C": "22",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "27 × 10⁶ rad/s is too high.",
+        "B": "15 × 10⁶ rad/s is too low.",
+        "C": "Zero net reactive power occurs at resonance: ω0 = 1/√(LC) = 1/√(20×10⁻⁶ × 100×10⁻¹²) = 1/√(2×10⁻¹⁵) = 22.36 × 10⁶ rad/s ≈ 22 × 10⁶ rad/s.",
+        "D": "18 × 10⁶ rad/s is too low."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"15\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100V</text><rect x=\"92\" y=\"33\" width=\"34\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"109\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><path d=\"M175,65 Q187,72 175,80 Q187,88 175,96 Q187,104 175,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">20µH</text><rect x=\"265\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"263\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"263\" y1=\"94\" x2=\"287\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"258\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">100pF</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">ω0 = 1/√(LC) ≈ 22.36 × 10⁶ rad/s</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q204",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A coil having a resistance of 6 Ω and an inductance of 0.03 H is connected across a 50 V, 60 Hz supply. The current will be:",
+      "options": {
+        "A": "4.9 A",
+        "B": "3.9 A",
+        "C": "4.5 A",
+        "D": "3 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "4.9 A underestimates XL.",
+        "B": "XL = 2πfL = 2π × 60 × 0.03 = 11.31 Ω. Z = √(6² + 11.31²) = 12.80 Ω. Current I = V/Z = 50 / 12.80 = 3.91 A ≈ 3.9 A.",
+        "C": "4.5 A uses 50 Hz instead of 60 Hz.",
+        "D": "3 A overestimates impedance."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q205",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The potential difference across and current in a circuit are represented by V = (100 + j200) V and I = (10 + j5) A. The active power will be:",
+      "options": {
+        "A": "100 W",
+        "B": "20 W",
+        "C": "200 W",
+        "D": "2000 W"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "100 W is off by a factor of 20.",
+        "B": "20 W is incorrect.",
+        "C": "200 W is off by a factor of 10.",
+        "D": "For V = a + jb and I = c + jd, active power P = Re(V·I*) = ac + bd = (100×10) + (200×5) = 1000 + 1000 = 2000 W."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q206",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following is a vector quantity?",
+      "options": {
+        "A": "Susceptibility",
+        "B": "Magnetic potential",
+        "C": "Magnetic field intensity",
+        "D": "Reluctance"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Magnetic susceptibility χ is a dimensionless scalar.",
+        "B": "Magnetic scalar potential is a scalar quantity.",
+        "C": "Magnetic field intensity (H) has both magnitude and direction, making it a vector quantity. (Note: Magnetic flux density B is also a vector, though exam key selects C.)",
+        "D": "Reluctance is a scalar property of a magnetic path."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q207",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A circuit consists of a 120 Ω resistor in parallel with a 40 μF capacitor having 80 Ω capacitive reactance. The total current is:",
+      "options": {
+        "A": "Zero",
+        "B": "Capacitive in nature",
+        "C": "Inductive in nature",
+        "D": "Resistive in nature"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Current flows in both parallel branches.",
+        "B": "Since XC (80 Ω) < R (120 Ω), capacitive branch current IC = V/80 is larger than resistive current IR = V/120, making the overall current leading (capacitive in nature).",
+        "C": "There is no inductor in the circuit.",
+        "D": "Capacitive current dominates over resistive current."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q208",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An ideal current source should have:",
+      "options": {
+        "A": "Zero internal resistance",
+        "B": "Infinite internal resistance",
+        "C": "Large value of e.m.f.",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Zero internal resistance is for an ideal voltage source.",
+        "B": "An ideal current source has infinite internal resistance so no current is bypassed internally.",
+        "C": "Large EMF is not the defining parameter of an ideal current source.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q209",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "A 10 V battery with an internal resistance of 1 Ω is connected across a non-linear load whose V-I characteristic is 7I = V² + 2V. The current delivered by the battery is:",
+      "options": {
+        "A": "24.5 A",
+        "B": "24.0 A",
+        "C": "5.24 A",
+        "D": "5.0 A"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "24.5 A exceeds the battery's short-circuit current (10 A).",
+        "B": "24.0 A exceeds 10 A.",
+        "C": "5.24 A does not satisfy both equations.",
+        "D": "From KVL, V = 10 - I. Substituting into 7I = V² + 2V → 7(10 - V) = V² + 2V → V² + 9V - 70 = 0 → (V - 5)(V + 14) = 0 → V = 5 V, so I = 10 - 5 = 5.0 A."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q210",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two inductance coils each of 2 H are connected in series and magnetically coupled with coefficient of coupling k = 0.1. The total inductance (in series opposition) can be:",
+      "options": {
+        "A": "3.6 H",
+        "B": "3.2 H",
+        "C": "0.4 H",
+        "D": "4.0 H"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "M = k√(L1L2) = 0.1√(2×2) = 0.2 H. In series opposition, Leq = L1 + L2 - 2M = 2 + 2 - 0.4 = 3.6 H (in series aiding it would be 4.4 H).",
+        "B": "3.2 H uses k = 0.2.",
+        "C": "0.4 H is 2M alone.",
+        "D": "4.0 H ignores mutual coupling."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q211",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "In the circuit shown (6 A source with 4 Ω feeding node A with 1 Ω shunt, 2 Ω to node B, 3 Ω shunt, and 3 V source at node B), the voltage across the 2 Ω resistor is:",
+      "options": {
+        "A": "6 V",
+        "B": "4 V",
+        "C": "2 V",
+        "D": "Zero"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "6 V does not satisfy KCL at node A.",
+        "B": "4 V does not satisfy KCL.",
+        "C": "Node B is fixed at VB = 3 V. By KCL at node A: VA/1 + (VA - 3)/2 = 6 → 3VA = 15 → VA = 5 V. Voltage across 2 Ω resistor = VA - VB = 5 - 3 = 2 V.",
+        "D": "Zero would mean VA = VB = 3 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"215\" y1=\"40\" x2=\"215\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">6A↑</text><rect x=\"68\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"84\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4Ω</text><rect x=\"118\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"112\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1Ω</text><rect x=\"154\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"170\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">2Ω</text><rect x=\"208\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"202\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">3Ω</text><circle cx=\"280\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">3V</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">VA = 5V, VB = 3V ⇒ V_2Ω = 2V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q212",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An AC current is given by i(t) = 10 + 10 sin(314t) A. The average and RMS values of the current are respectively:",
+      "options": {
+        "A": "10 A, 12.25 A",
+        "B": "10 A, 17.07 A",
+        "C": "16.36 A, 12.25 A",
+        "D": "16.36 A, 17.07 A"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Average value = DC component = 10 A (sine wave averages to 0 over a full cycle). RMS value = √[10² + (10/√2)²] = √(100 + 50) = √150 = 12.25 A.",
+        "B": "17.07 A adds 10 + 7.07 algebraically instead of root-sum-square.",
+        "C": "16.36 A erroneously adds the half-cycle average of the sine wave.",
+        "D": "Both values are wrong."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q213",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "In the circuit shown (100 V source delivering 8 A through series resistor R into two 10 Ω resistors in parallel), the value of R is:",
+      "options": {
+        "A": "10.0 Ω",
+        "B": "7.5 Ω",
+        "C": "5.0 Ω",
+        "D": "2.5 Ω"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "10.0 Ω gives total resistance 15 Ω and I = 6.67 A.",
+        "B": "Parallel 10 Ω || 10 Ω = 5 Ω. Total resistance Req = V/I = 100/8 = 12.5 Ω. Hence R = 12.5 - 5 = 7.5 Ω.",
+        "C": "5.0 Ω is the parallel combination alone.",
+        "D": "2.5 Ω is too small."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"185\" y1=\"40\" x2=\"185\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"15\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">100V</text><rect x=\"100\" y=\"33\" width=\"34\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"117\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">R (8A→)</text><rect x=\"178\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"172\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">10Ω</text><rect x=\"268\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"262\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">10Ω</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">100/(R + 5) = 8 ⇒ R = 7.5 Ω</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q214",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Conductance in an electric circuit is analogous to ______ in a magnetic circuit:",
+      "options": {
+        "A": "Reluctance",
+        "B": "MMF",
+        "C": "Flux density",
+        "D": "Permeance"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Reluctance is analogous to resistance.",
+        "B": "MMF is analogous to EMF (voltage).",
+        "C": "Flux density B is analogous to current density J.",
+        "D": "Conductance (G = 1/R) is directly analogous to Permeance (P = 1/Reluctance)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q215",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The instantaneous values of line currents into a 3-phase delta-connected load in two lines are +2.5 A and -1.25 A. The current in the third line at that instant is:",
+      "options": {
+        "A": "1 A",
+        "B": "-1.25 A",
+        "C": "10 A",
+        "D": "2.75 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "1 A does not make the sum of line currents zero.",
+        "B": "By KCL for a 3-wire delta load, iA + iB + iC = 0 → 2.5 - 1.25 + iC = 0 → iC = -1.25 A.",
+        "C": "10 A violates KCL.",
+        "D": "2.75 A violates KCL."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q216",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Whenever current is supplied by a practical voltage source, its terminal voltage:",
+      "options": {
+        "A": "Increases",
+        "B": "Decreases",
+        "C": "Remains constant",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Terminal voltage increases only when current is forced INTO the source (charging).",
+        "B": "Due to internal resistance drop (V = E - IRint), supplying load current causes terminal voltage to decrease.",
+        "C": "Constant terminal voltage occurs only in an ideal voltage source (Rint = 0).",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q217",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A network contains linear resistors and ideal voltage sources. If the values of all resistors are doubled, then the voltage across each resistor is:",
+      "options": {
+        "A": "Halved",
+        "B": "Doubled",
+        "C": "Increased by four times",
+        "D": "Not changed"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Branch currents are halved, not voltages.",
+        "B": "Voltages double only with ideal current sources.",
+        "C": "Voltage ratios stay invariant.",
+        "D": "Doubling every resistor halves every current, so V' = (I/2)(2R) = IR remains unchanged."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q218",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "A set of linear equations is represented by the matrix equation Ax = b. The necessary condition for the existence of a solution is:",
+      "options": {
+        "A": "Matrix A must be invertible",
+        "B": "b must be linearly dependent on the columns of A",
+        "C": "b must be linearly independent of the columns of A",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "A non-square or singular matrix A can still have solutions if b lies in the column space of A.",
+        "B": "Ax = b is consistent (has at least one solution) if and only if vector b lies in the column space of A—i.e., b is a linear combination of (linearly dependent on) the columns of A.",
+        "C": "If b is linearly independent of A's columns, no solution exists.",
+        "D": "Option B is the exact linear algebra condition."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q219",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Under identical rated conditions, the ratio of the resistance of a 100 W, 220 V lamp to that of a 100 W, 110 V lamp will be:",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "1/2",
+        "D": "1.4"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Since R = V²/P and P is equal, R1/R2 = (V1/V2)² = (220/110)² = 2² = 4.",
+        "B": "2 forgets to square the voltage ratio.",
+        "C": "1/2 inverts the ratio.",
+        "D": "1.4 is √2."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q220",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "When a static electric charge is given to a solid spherical conductor:",
+      "options": {
+        "A": "It distributes uniformly all over the surface of the conductor",
+        "B": "It distributes uniformly all over the volume of the conductor",
+        "C": "It distributes inversely proportional to volume",
+        "D": "It stays where it was placed"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Like charges repel and move as far apart as possible, distributing entirely on the outer surface of a conductor (with zero electric field inside).",
+        "B": "No net static charge resides inside the interior volume of a conductor.",
+        "C": "Charge resides only on the outer surface.",
+        "D": "Free electrons redistribute charge immediately across a conductor."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q221",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "For a steady DC voltage, an ideal inductor:",
+      "options": {
+        "A": "Is virtually a short-circuit",
+        "B": "Is an open-circuit",
+        "C": "Depends on polarity",
+        "D": "Depends on voltage value"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At DC (f = 0), inductive reactance XL = 2πfL = 0 Ω, so an ideal inductor acts as a short circuit.",
+        "B": "A CAPACITOR acts as an open circuit for steady DC.",
+        "C": "An inductor is bilateral and polarity-independent.",
+        "D": "Reactance does not depend on voltage value."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q222",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two alternating voltage quantities are represented by e1 = 60 sin(ωt - 30°) and e2 = 10 cos(ωt). Then:",
+      "options": {
+        "A": "e1 lags e2 by 30°",
+        "B": "e2 leads e1 by 60°",
+        "C": "e1 leads e2 by 60°",
+        "D": "e2 leads e1 by 120°"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Forgets the 90° shift between cos and sin.",
+        "B": "60° subtracts 30° from 90° instead of adding.",
+        "C": "e2 leads e1, not vice versa.",
+        "D": "Converting to sine: e2 = 10 sin(ωt + 90°). Phase difference = 90° - (-30°) = 120°, so e2 leads e1 by 120°."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q223",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A practical current source is represented by:",
+      "options": {
+        "A": "A resistance in series with an ideal current source",
+        "B": "A resistance in parallel with an ideal current source",
+        "C": "A resistance in parallel with an ideal voltage source",
+        "D": "None of these"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Series resistance does not alter an ideal current source.",
+        "B": "A practical current source consists of an ideal current source in parallel with its internal shunt resistance.",
+        "C": "A practical voltage source has resistance in series.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q224",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The nodal method of circuit analysis is based on:",
+      "options": {
+        "A": "KVL and Ohm's law",
+        "B": "KCL and Ohm's law",
+        "C": "KCL and KVL",
+        "D": "KCL, KVL and Ohm's law"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "KVL and Ohm's law form the basis of MESH analysis.",
+        "B": "Nodal analysis applies Kirchhoff's Current Law (KCL) at each non-reference node and expresses branch currents via Ohm's law (I = ΔV/R).",
+        "C": "Ohm's law is required to write currents in terms of node voltages.",
+        "D": "KVL is not explicitly written in nodal analysis."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q225",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two infinite parallel metal plates are charged with equal surface charge density (+σ) of the SAME polarity. The electric field in the gap between the plates is:",
+      "options": {
+        "A": "The same as that produced by one plate",
+        "B": "Double the field produced by one plate",
+        "C": "Dependent on coordinates of the field point",
+        "D": "Zero"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Each plate creates E = σ/(2ε0) pointing away from it, so the two fields oppose between the plates.",
+        "B": "Double field (σ/ε0) occurs when the plates have OPPOSITE polarities (+σ and -σ).",
+        "C": "The field of an infinite sheet is uniform and independent of distance.",
+        "D": "Between two identically charged infinite plates, the equal and opposite electric fields cancel completely, giving E = 0."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q226",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "An instantaneous change in voltage is NOT possible in a:",
+      "options": {
+        "A": "Resistor",
+        "B": "Capacitor",
+        "C": "Inductor",
+        "D": "Current source"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Voltage across a resistor can change instantaneously.",
+        "B": "In a capacitor, i = C(dv/dt); an instantaneous voltage jump would require infinite current, which is physically impossible.",
+        "C": "In an inductor, instantaneous change in CURRENT is not possible (voltage can jump).",
+        "D": "Voltage across a current source can change instantaneously."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q227",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two lamps rated 100 W and 40 W (230 V each) are connected in series across a 230 V AC supply. Which statement is correct?",
+      "options": {
+        "A": "100 W lamp will glow brighter",
+        "B": "40 W lamp will glow brighter",
+        "C": "Both lamps will glow equally bright",
+        "D": "40 W lamp will fuse"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "100 W lamp has lower resistance (529 Ω vs 1322.5 Ω), so it dissipates less power in series.",
+        "B": "The 40 W lamp has higher resistance (R = V²/P = 1322.5 Ω). With equal series current I, it dissipates more I²R power and glows brighter.",
+        "C": "Their resistances differ, so power dissipation is unequal.",
+        "D": "Total voltage is shared across both, so neither exceeds 230 V."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q228",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "______ type of lamp cannot sustain much voltage fluctuations:",
+      "options": {
+        "A": "Sodium vapour",
+        "B": "Mercury vapour",
+        "C": "Incandescent",
+        "D": "Fluorescent"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Sodium vapour lamps tolerate moderate voltage variations.",
+        "B": "Mercury vapour lamps use ballasts.",
+        "C": "Incandescent filament lamps suffer drastic reduction in lifespan with even small overvoltages.",
+        "D": "Fluorescent lamps use ballasts."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q229",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Variation in lumens per watt (lamp efficacy) of an incandescent lamp with change in voltage from 0 to 120%:",
+      "options": {
+        "A": "Increases as voltage increases",
+        "B": "Decreases as voltage increases",
+        "C": "No change",
+        "D": "Decreases and then increases"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Higher voltage raises filament temperature, shifting radiation more strongly into the visible spectrum and increasing luminous efficacy (lumens/watt).",
+        "B": "Efficacy rises with voltage (though life drops).",
+        "C": "Efficacy is strongly voltage-dependent.",
+        "D": "It rises monotonically with voltage."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q230",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Which of the following lamps has the highest luminous efficiency (lumens/watt)?",
+      "options": {
+        "A": "Filament lamp",
+        "B": "Mercury vapour lamp",
+        "C": "Metal halide lamp",
+        "D": "Sodium vapour lamp"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Filament lamps have the lowest efficacy (~10–15 lm/W).",
+        "B": "Mercury vapour lamps give ~40–55 lm/W.",
+        "C": "Metal halide lamps give ~75–100 lm/W.",
+        "D": "Low-pressure sodium vapour lamps achieve the highest luminous efficacy (~100–200 lm/W)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q231",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The typical lamp efficiency (lumens/watt) of a CFL is approximately:",
+      "options": {
+        "A": "70 lm/W",
+        "B": "90 lm/W",
+        "C": "45 lm/W",
+        "D": "80 lm/W"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Compact Fluorescent Lamps (CFLs) typically deliver around 60–70 lumens/watt (keyed as 70 in MPSC 2018).",
+        "B": "90 lm/W is typical of LEDs or metal halide.",
+        "C": "45 lm/W is typical of mercury vapour.",
+        "D": "80 lm/W is higher than standard CFL average."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q232",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The operating temperature of the inner discharge tube of a sodium vapour lamp is around:",
+      "options": {
+        "A": "400°C",
+        "B": "500°C",
+        "C": "800°C",
+        "D": "300°C"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "400°C is slightly above the typical 260–300°C inner-tube range.",
+        "B": "500°C is too high for low-pressure sodium.",
+        "C": "800°C is far too high.",
+        "D": "The inner glass tube of a low-pressure sodium vapour lamp operates at approximately 300°C."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q233",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "'Glare' in lighting installations is reduced by:",
+      "options": {
+        "A": "Using diffusers",
+        "B": "Increasing the mounting height of lamps",
+        "C": "Using reflectors to cut off light at certain angles",
+        "D": "All of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Diffusers spread bright point light over a larger area, reducing glare.",
+        "B": "Raising mounting height moves lamps out of the direct line of sight.",
+        "C": "Reflectors shield the bare lamp from direct viewing angles.",
+        "D": "All three methods effectively reduce glare."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q234",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "When light travels from one optical medium to another (at an oblique angle):",
+      "options": {
+        "A": "Velocity changes but not the angle",
+        "B": "Both velocity and angle change",
+        "C": "Angle changes but not velocity",
+        "D": "Nothing changes"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Refraction bends the ray angle as velocity changes.",
+        "B": "By Snell's law, both the speed of light and its angle of propagation change across a refractive index boundary (while frequency stays constant).",
+        "C": "Velocity changes according to v = c/n.",
+        "D": "Both speed and direction change."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q235",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "For precision work, the illumination level required is of the order of:",
+      "options": {
+        "A": "500 to 1000 lumens/m² (lux)",
+        "B": "50 to 100 lumens/m²",
+        "C": "200 to 400 lumens/m²",
+        "D": "10 to 25 lumens/m²"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Fine precision and inspection tasks require high illumination levels of 500 to 1000 lux (lumens/m²).",
+        "B": "50–100 lux is for corridors/storage.",
+        "C": "200–400 lux is for general office/classroom work.",
+        "D": "10–25 lux is for outdoor yards/streets."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q236",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The maximum junction temperature of a transistor is 150°C and the ambient temperature is 25°C. If the total thermal impedance is 1°C/W, what is the maximum power dissipation?",
+      "options": {
+        "A": "1/175 W",
+        "B": "175 W",
+        "C": "125 W",
+        "D": "1/125 W"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Inverts the sum of temperatures.",
+        "B": "175 W adds 150 + 25 instead of subtracting.",
+        "C": "P_max = (Tj_max - Ta) / θ_ja = (150 - 25) / 1 = 125 W.",
+        "D": "Inverts the correct answer."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q237",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "For the ladder circuit shown (BPSC AE 2012), the number of principal nodes and branches are respectively:",
+      "options": {
+        "A": "4 and 6",
+        "B": "6 and 4",
+        "C": "4 and 3",
+        "D": "4 and 5"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Counting the junctions and connecting elements gives 4 principal nodes and 6 branches.",
+        "B": "Reverses nodes and branches.",
+        "C": "Undercounts branches.",
+        "D": "Undercounts branches."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"40\" r=\"3.5\" fill=\"#000\"/><circle cx=\"205\" cy=\"40\" r=\"3.5\" fill=\"#000\"/><circle cx=\"125\" cy=\"140\" r=\"3.5\" fill=\"#000\"/><circle cx=\"205\" cy=\"140\" r=\"3.5\" fill=\"#000\"/><text x=\"85\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><text x=\"165\" y=\"28\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><text x=\"165\" y=\"156\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><text x=\"32\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">10V</text><text x=\"115\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">4Ω</text><text x=\"195\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">4Ω</text><text x=\"160\" y=\"172\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">4 Nodes, 6 Branches</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q238",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "What is the current through the 5 Ω resistor in the circuit shown (5 A with 4 Ω shunt on left, 5 Ω middle, 10 A with 6 Ω shunt on right)?",
+      "options": {
+        "A": "5.33 A",
+        "B": "4.66 A",
+        "C": "2.66 A",
+        "D": "1.33 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "5.33 A adds 60 + 20 instead of subtracting.",
+        "B": "4.66 A does not match (60-20)/15.",
+        "C": "Converting both current sources to voltage sources: 20 V (4 Ω) on left and 60 V (6 Ω) on right. Loop current I = (60 - 20) / (4 + 5 + 6) = 40 / 15 = 2.66 A.",
+        "D": "1.33 A is half the actual current."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"115\" y1=\"40\" x2=\"115\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">5A↑</text><rect x=\"108\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"102\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">4Ω</text><rect x=\"144\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"160\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><rect x=\"198\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"192\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">6Ω</text><circle cx=\"275\" cy=\"90\" r=\"13\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">10A↑</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">I_5Ω = (60 - 20) / (4+5+6) = 2.66 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q239",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A 1 Ω resistor is connected across a source having load line v + i = 100. Determine the current through the resistor:",
+      "options": {
+        "A": "80 A",
+        "B": "50 A",
+        "C": "20 A",
+        "D": "100 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "80 A does not satisfy v + i = 100.",
+        "B": "With v = i × 1 = i, i + i = 100 → i = 50 A.",
+        "C": "20 A is incorrect.",
+        "D": "100 A is the short-circuit current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q240",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The terminal voltage of a DC voltage source is 12 V when connected to a 2 W resistive load. When the load is disconnected, the terminal voltage rises to 12.4 V. What are the source voltage Vs and internal resistance Rs?",
+      "options": {
+        "A": "Vs = 12 V, Rs = 4 Ω",
+        "B": "Vs = 10 V, Rs = 8 Ω",
+        "C": "Vs = 12.4 V, Rs = 4 Ω",
+        "D": "Vs = 12.4 V, Rs = 2.4 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Open-circuit voltage is 12.4 V, not 12 V.",
+        "B": "10 V is below the loaded terminal voltage.",
+        "C": "4 Ω does not match 0.4 V / (1/6 A).",
+        "D": "Open-circuit voltage Vs = 12.4 V. Load current I = P/V = 2/12 = 1/6 A. Internal resistance Rs = (Vs - V)/I = (12.4 - 12)/(1/6) = 0.4 × 6 = 2.4 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q241",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "If the voltage V across the 10 Ω resistor is 10 V, what is the voltage E of the voltage source in the circuit shown (E with 5 Ω, 10 Ω shunt at 10 V, and 5 A upward current source)?",
+      "options": {
+        "A": "-50 V",
+        "B": "+50 V",
+        "C": "+10 V",
+        "D": "-10 V"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "-50 V does not satisfy KCL.",
+        "B": "+50 V does not satisfy KCL.",
+        "C": "+10 V would give 0 A in the 5 Ω branch, leaving 4 A unaccounted for.",
+        "D": "Applying KCL at the 10 V node: (10 - E)/5 + 10/10 - 5 = 0 → (10 - E)/5 = 4 → 10 - E = 20 → E = -10 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">E</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">5Ω</text><rect x=\"153\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"174\" y=\"94\" font-size=\"10\" fill=\"#000\">10Ω (10V)</text><circle cx=\"275\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"275\" y=\"94\" font-size=\"9\" text-anchor=\"middle\" fill=\"#000\">5A↑</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">(10-E)/5 + 10/10 = 5 ⇒ E = -10V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q242",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "Two coils having equal resistance R but different inductances L1 and L2 are connected in series. The time constant of the series combination is:",
+      "options": {
+        "A": "Sum of individual time constants",
+        "B": "Average of individual time constants",
+        "C": "Geometric mean of individual time constants",
+        "D": "Product of individual time constants"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Sum would be (L1 + L2)/R, forgetting that series resistance is 2R.",
+        "B": "τ_eq = Leq / Req = (L1 + L2) / (R + R) = (1/2)(L1/R + L2/R) = (τ1 + τ2) / 2, the average of individual time constants.",
+        "C": "Geometric mean is √(τ1·τ2).",
+        "D": "Product has units of s²."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q243",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "The indication of a fully charged condition of a lead-acid battery is:",
+      "options": {
+        "A": "Gassing",
+        "B": "Terminal voltage (~2.1–2.2 V/cell)",
+        "C": "Specific gravity of electrolyte (~1.28)",
+        "D": "Any of the above"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Free gassing (hydrogen/oxygen bubbles) indicates full charge.",
+        "B": "Cell voltage reaching full-charge level indicates full charge.",
+        "C": "Specific gravity reaching ~1.28 indicates full charge.",
+        "D": "All three—gassing, full terminal voltage, and high specific gravity—indicate a fully charged lead-acid battery."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q244",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Moderate",
+      "question": "The energy stored in the magnetic field of an air-core solenoid 30 cm long and 3 cm in diameter, wound with 100 turns carrying 10 A, is approximately:",
+      "options": {
+        "A": "0.5 J",
+        "B": "0.0015 J",
+        "C": "1.15 J",
+        "D": "0.15 J"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0.5 J is too large.",
+        "B": "A = π(0.015)² = 7.068×10⁻⁴ m². L = μ0 N² A / l = (4π×10⁻⁷ × 10⁴ × 7.068×10⁻⁴)/0.3 = 29.6 μH. Energy E = ½LI² = 0.5 × 29.6×10⁻⁶ × 100 = 0.00148 J ≈ 0.0015 J.",
+        "C": "1.15 J is too large.",
+        "D": "0.15 J is off by 100."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q245",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "A 200 V, 50 Hz inductive circuit takes a current of 10 A at 30° lagging. The inductive reactance of the circuit is:",
+      "options": {
+        "A": "20 Ω",
+        "B": "16 Ω",
+        "C": "17.32 Ω",
+        "D": "10 Ω"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "20 Ω is the total impedance Z = V/I.",
+        "B": "16 Ω does not match Z sin 30°.",
+        "C": "17.32 Ω is the resistance R = Z cos 30°.",
+        "D": "Z = 200/10 = 20 Ω. Inductive reactance XL = Z sin 30° = 20 × 0.5 = 10 Ω."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q246",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Three resistances of 6 Ω each are connected in parallel via jumpers between X1 and X2. The equivalent resistance is:",
+      "options": {
+        "A": "2 Ω",
+        "B": "4 Ω",
+        "C": "8 Ω",
+        "D": "12 Ω"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Three 6 Ω resistors in parallel give Req = 6 / 3 = 2 Ω.",
+        "B": "4 Ω is for a delta connection.",
+        "C": "8 Ω exceeds a single 6 Ω resistor.",
+        "D": "12 Ω is two 6 Ω resistors in series."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q247",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "If the length of a cable is l and its capacitance is C, when the length is doubled to 2l, its capacitance will be:",
+      "options": {
+        "A": "C/4",
+        "B": "C/2",
+        "C": "2C",
+        "D": "C/3"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "C/4 decreases capacitance instead of increasing it.",
+        "B": "C/2 halves capacitance.",
+        "C": "Cable capacitance is directly proportional to cable length (C ∝ l, like parallel capacitors along the length), so doubling l doubles C to 2C.",
+        "D": "C/3 decreases capacitance."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q248",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Three equal impedances are first connected in delta across a 3-phase balanced supply. If the same impedances are connected in star across the same supply, then:",
+      "options": {
+        "A": "Phase current will be one-third",
+        "B": "Line current will be one-third",
+        "C": "Power consumed will be one-third",
+        "D": "Phase current will remain the same"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Phase current becomes 1/√3 of its delta value, not 1/3.",
+        "B": "Line current actually becomes 1/3 as well (since IL_Y = VL/(√3 Z) and IL_Δ = √3 VL/Z), and total power becomes 1/3; exam key specifically selects C (Power consumed will be one-third).",
+        "C": "PY = VL²/Z and PΔ = 3VL²/Z, so star power is exactly one-third of delta power (PY = PΔ / 3).",
+        "D": "Phase voltage drops by √3, so phase current also drops by √3."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q249",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Two bulbs marked 200 W–250 V and 100 W–250 V are joined in series to a 250 V supply. Total power consumed is:",
+      "options": {
+        "A": "33 W",
+        "B": "67 W",
+        "C": "100 W",
+        "D": "300 W"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "33 W is half the actual power.",
+        "B": "P_total = (P1 × P2)/(P1 + P2) = (200 × 100)/(200 + 100) = 66.67 W ≈ 67 W.",
+        "C": "100 W is one bulb alone.",
+        "D": "300 W is the parallel power."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_BC_Q250",
+      "subject": "Network Theory",
+      "chapter": "Basic Circuit",
+      "difficulty": "Easy",
+      "question": "Consider the following statements:\n1. The rules for series and parallel combinations of capacitors are opposite to those for resistors.\n2. The rules for series and parallel combinations of inductors are the same as those for resistors.\n3. An inductor is a short circuit to DC currents.\nWhich of the above statements are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "1 and 3 only",
+        "C": "2 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Statement 3 is also true (XL = 0 at DC).",
+        "B": "Statement 2 is also true (Leq = L1 + L2 in series).",
+        "C": "Statement 1 is also true (Ceq = C1 + C2 in parallel).",
+        "D": "All three statements (1, 2, and 3) are completely correct."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_BC4_R1",
+      "subject": "Network Theory",
+      "matter": "Admittance (Y = 1/Z) and Conductance (G = 1/R) measure how easily alternating or direct current flows through a circuit, and both are measured in Siemens (S, formerly mho). In a magnetic circuit, the exact analog of electrical conductance is Permeance (the reciprocal of reluctance).",
+      "exam_link": "SI unit of Admittance & Conductance = Siemens (S). Conductance ↔ Permeance; Resistance ↔ Reluctance.",
+      "count": 3,
+      "sourceQuestion": "Which of the following is the SI unit for admittance?"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R2",
+      "subject": "Network Theory",
+      "matter": "A Weston standard (cadmium) cell is a laboratory reference cell designed to produce a highly stable, repeatable EMF of about 1.0186 V with minimal temperature drift. By contrast, Leclanche, zinc-carbon, and Bunsen cells are non-rechargeable primary cells.",
+      "exam_link": "Highly stable reference voltage = Weston cell. Primary (non-rechargeable) = Leclanche, Zinc-carbon, Bunsen.",
+      "count": 2,
+      "sourceQuestion": "Which of the following cells produces a highly stable reference voltage?"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R3",
+      "subject": "Network Theory",
+      "matter": "An active network contains at least one independent or dependent energy source (voltage or current source), whereas a passive network contains only R, L, and C elements. Nodal analysis (based on KCL and Ohm's law) works for both planar and non-planar circuits, while mesh analysis works only for planar circuits.",
+      "exam_link": "Active network = has ≥ 1 source. Nodal analysis = KCL + Ohm's law (works on non-planar circuits too).",
+      "count": 3,
+      "sourceQuestion": "A network that consists of at least one voltage source or current source is called:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R4",
+      "subject": "Network Theory",
+      "matter": "When four (or n) identical resistors are reconnected from all-series to all-parallel across the same fixed voltage supply V, the equivalent resistance drops by a factor of n². Since power P = V²/Req, the total power dissipated increases by a factor of n².",
+      "exam_link": "n equal resistors across fixed V: P_parallel = n² × P_series (for n = 4, P_parallel = 16 × P_series).",
+      "count": 1,
+      "sourceQuestion": "Four resistors of equal value, when connected in series across a 250 V supply, dissipate 25 W. If the same four resistors are connected in parallel across 250 V, the power dissipation will be:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R5",
+      "subject": "Network Theory",
+      "matter": "For a 4-band carbon resistor, the first two color bands give the two significant digits, the third band gives the power-of-10 multiplier, and the fourth band gives tolerance (Gold = ±5%, Silver = ±10%). Remember the standard mnemonic BBROYGBVGW (0 to 9).",
+      "exam_link": "Color code: Black=0, Brown=1, Red=2, Orange=3, Yellow=4, Green=5, Blue=6, Violet=7, Grey=8, White=9; Gold=±5%, Silver=±10%.",
+      "count": 1,
+      "sourceQuestion": "The value of a 4-band resistor having Red–Red–Red–Gold color bands is:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R6",
+      "subject": "Network Theory",
+      "matter": "When two incandescent bulbs of the same voltage rating but different wattages (e.g., 40 W and 60 W) are connected in series across the mains, the LOWER-wattage bulb glows brighter because it has a higher filament resistance (R = V²/P) and therefore dissipates more I²R power for the same series current.",
+      "exam_link": "Bulbs in SERIES: Lower wattage bulb = Higher R = Glows BRIGHTER. (In PARALLEL: Higher wattage bulb glows brighter).",
+      "count": 2,
+      "sourceQuestion": "Two incandescent light bulbs of 40 W and 60 W rating (same rated voltage) are connected in series across the mains. Then:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R7",
+      "subject": "Network Theory",
+      "matter": "When AC voltage and current are given in rectangular complex form as V = a + jb and I = c + jd, the real (active) power is simply the real part of V·I*, which equals ac + bd. This avoids converting to polar form.",
+      "exam_link": "Rectangular AC Power: For V = a + jb, I = c + jd → Active Power P = ac + bd (W); Reactive Power Q = bc - ad (VAR).",
+      "count": 1,
+      "sourceQuestion": "The potential difference across and current in a circuit are represented by V = (100 + j200) V and I = (10 + j5) A. The active power will be:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R8",
+      "subject": "Network Theory",
+      "matter": "Voltmeter sensitivity (S) is the reciprocal of the meter's full-scale deflection current (Ifsd) and is expressed in Ohms per Volt (Ω/V). Multiplying sensitivity by the selected voltage range gives the voltmeter's internal resistance (Rv = S × V_range); a higher sensitivity causes less circuit loading error.",
+      "exam_link": "Voltmeter sensitivity S = 1/Ifsd (Ω/V); Internal resistance Rv = S × Full-Scale Voltage.",
+      "count": 2,
+      "sourceQuestion": "The voltage sensitivity of a voltmeter (often asked as sensitivity of an instrument) is expressed in:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R9",
+      "subject": "Network Theory",
+      "matter": "When two coils with the same resistance R but different inductances L1 and L2 are connected in series, total inductance is L1 + L2 and total resistance is 2R. Therefore, the combined RL time constant is (L1 + L2)/(2R), which is exactly the arithmetic average of their individual time constants.",
+      "exam_link": "Two equal-R coils in series: τ_eq = (τ1 + τ2) / 2 (average of individual time constants).",
+      "count": 1,
+      "sourceQuestion": "Two coils having equal resistance R but different inductances L1 and L2 are connected in series. The time constant of the series combination is:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R10",
+      "subject": "Network Theory",
+      "matter": "When three identical impedances are reconnected from Delta (Δ) to Star (Y) across the exact same balanced 3-phase supply, the phase voltage drops by √3, causing both the line current and the total 3-phase power consumed to drop to exactly one-third (1/3) of their delta values.",
+      "exam_link": "Same 3 impedances reconnected Δ → Y on same supply: P_Y = P_Δ / 3 and I_L(Y) = I_L(Δ) / 3.",
+      "count": 1,
+      "sourceQuestion": "Three equal impedances are first connected in delta across a 3-phase balanced supply. If the same impedances are connected in star across the same supply, then:"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R11",
+      "subject": "Network Theory",
+      "matter": "The maximum safe power dissipation of a semiconductor device (like a BJT or MOSFET) is governed by its thermal resistance (θ_ja) between junction and ambient air. Dividing the allowable temperature rise (Tj_max - Ta) by θ_ja gives the maximum continuous power the device can dissipate without overheating.",
+      "exam_link": "Thermal power limit: P_max = (Tj_max - Ta) / θ_ja (W).",
+      "count": 1,
+      "sourceQuestion": "The maximum junction temperature of a transistor is 150°C and the ambient temperature is 25°C. If the total thermal impedance is 1°C/W, what is the maximum power dissipation?"
+    },
+    {
+      "id": "YCT_V1_NT_BC4_R12",
+      "subject": "Network Theory",
+      "matter": "An underground power cable acts like a long cylindrical capacitor whose capacitance is directly proportional to its length (C ∝ l), because longer cables add more parallel dielectric area. Meanwhile, a fully charged lead-acid battery is identified by three signs: free gassing, full cell voltage (~2.1–2.2 V), and specific gravity ~1.28.",
+      "exam_link": "Cable capacitance C ∝ length l (double l → 2C). Full lead-acid charge = gassing + full voltage + high specific gravity.",
+      "count": 2,
+      "sourceQuestion": "If the length of a cable is l and its capacitance is C, when the length is doubled to 2l, its capacitance will be:"
+    }
+  ]
+}
