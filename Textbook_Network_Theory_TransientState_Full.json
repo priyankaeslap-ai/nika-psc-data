@@ -1,0 +1,562 @@
+{
+  "source_type": "Textbook",
+  "paper_code": "YCT_Vol1_Network_Theory_TransientState_Full",
+  "questions": [
+    {
+      "id": "YCT_V1_NT_TS_Q1",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Moderate",
+      "question": "For the RC discharge circuit shown (2 μF capacitor initially charged to 50 V discharging through an 80 Ω resistor for t ≥ 0), calculate the voltage across the capacitor V(t) at t = 160 μs:",
+      "options": {
+        "A": "16.5 V",
+        "B": "18.4 V",
+        "C": "20.2 V",
+        "D": "None of the above"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "16.5 V underestimates 50e⁻¹.",
+        "B": "Time constant τ = RC = 80 Ω × 2 μF = 160 μs. At t = 160 μs = τ, Vc(τ) = 50e⁻¹ = 50 × 0.3679 = 18.39 V ≈ 18.4 V.",
+        "C": "20.2 V overestimates 50e⁻¹.",
+        "D": "Option B is exact."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"65\" y=\"45\" width=\"190\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"55\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"53\" y1=\"86\" x2=\"77\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"53\" y1=\"94\" x2=\"77\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"48\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">2µF (50V)</text><rect x=\"248\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"272\" y=\"94\" font-size=\"11\" fill=\"#000\">80Ω</text><text x=\"160\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Source-free discharge for t ≥ 0</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">τ = 80 × 2µF = 160µs ⇒ V(160µs) = 50e⁻¹ = 18.4V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q2",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "When the sinusoidal steady-state short-circuit current is called the symmetrical short-circuit current, the unidirectional decaying transient component is called the:",
+      "options": {
+        "A": "AC short-circuit current",
+        "B": "DC short-circuit current",
+        "C": "AC offset current",
+        "D": "DC offset current"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "The steady-state sinusoidal part is the AC symmetrical short-circuit current, not the decaying transient.",
+        "B": "It is an exponentially decaying transient superimposed on an AC fault, not a steady DC fault.",
+        "C": "Because it is unidirectional (non-oscillating), it is not an AC offset.",
+        "D": "The unidirectional decaying exponential term e^(-(R/L)t) shifts the AC fault waveform asymmetrically about the zero axis and is universally called the DC offset current."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q3",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "In the DC circuit shown (5 V ideal DC source feeding two 1 Ω parallel resistors and an inductor L in parallel with another 1 Ω resistor), the magnitude of total current drawn from the source at steady state is:",
+      "options": {
+        "A": "2.5 A",
+        "B": "5 A",
+        "C": "10 A",
+        "D": "7.5 A"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "2.5 A is incorrect.",
+        "B": "5 A corresponds to Req = 1 Ω instead of 0.5 Ω.",
+        "C": "In DC steady state, the ideal inductor acts as a short circuit, bypassing its parallel 1 Ω resistor and leaving 1 Ω || 1 Ω = 0.5 Ω across the 5 V source. Thus I = 5 / 0.5 = 10 A.",
+        "D": "7.5 A is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"40\" width=\"240\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><rect x=\"113\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"107\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1Ω</text><rect x=\"193\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"187\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">1Ω</text><path d=\"M280,65 Q292,72 280,80 Q292,88 280,96 Q292,104 280,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"272\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">L (SC)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Steady state: L shorts parallel R ⇒ Req = 1||1 = 0.5Ω ⇒ I = 10A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q4",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Moderate",
+      "question": "An inductive load of resistance R = 20 Ω and inductance L = 0.1 H in series is switched onto an AC voltage v(t) = 100 sin(200t + α). Find the switching angle α such that there is NO transient current:",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "30°",
+        "D": "75°"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Transient-free switching in a series RL circuit occurs when the supply phase angle α equals the impedance angle θ = tan⁻¹(ωL/R). Here θ = tan⁻¹[(200 × 0.1)/20] = tan⁻¹(1) = 45°, so α = 45°.",
+        "B": "60° requires ωL/R = √3.",
+        "C": "30° requires ωL/R = 1/√3.",
+        "D": "75° does not match tan⁻¹(1)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q5",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "A current impulse 5δ(t) is forced through an initially uncharged capacitor C. The voltage across the capacitor Vc(t) is given by:",
+      "options": {
+        "A": "5t",
+        "B": "5u(t) - C",
+        "C": "5t/C",
+        "D": "(5/C) u(t)"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "5t is a ramp and omits 1/C.",
+        "B": "5u(t) - C is dimensionally invalid.",
+        "C": "5t/C results from a constant step current 5u(t), not an impulse.",
+        "D": "Vc(t) = (1/C)∫[-∞ to t] 5δ(t) dt = (5/C) u(t), since the integral of an impulse is the unit step u(t)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q6",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "Which of the following statements are true?\n(1) An RC or RL transient circuit with one energy-storage element is called a first-order circuit.\n(2) Differential equations are solved to obtain transient voltage and current.\n(3) Voltage across a capacitor cannot change suddenly.\n(4) In steady state with independent DC sources, capacitors behave as a short circuit.",
+      "options": {
+        "A": "1 and 2 are true",
+        "B": "2 and 3 are true",
+        "C": "3 and 4 are true",
+        "D": "1, 2 and 3 are true"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Statement 3 is also true.",
+        "B": "Statement 1 is also true.",
+        "C": "Statement 4 is FALSE—capacitors behave as an OPEN circuit (not short circuit) in DC steady state.",
+        "D": "Statements 1, 2, and 3 are all true, while statement 4 is false."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q7",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "After the first time constant (t = τ), a first-order transient current has changed by ______ %, leaving ______ % remaining to reach steady state:",
+      "options": {
+        "A": "63.2%, 36.8%",
+        "B": "36.8%, 63.2%",
+        "C": "13.5%, 86.5%",
+        "D": "86.5%, 13.5%"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "At t = τ, (1 - e⁻¹) = 0.632 (63.2% of the total change completed), leaving e⁻¹ = 0.368 (36.8% remaining).",
+        "B": "Reverses the changed and remaining percentages.",
+        "C": "13.5% (= e⁻²) is the remaining percentage after TWO time constants (t = 2τ).",
+        "D": "86.5% / 13.5% corresponds to t = 2τ, not t = τ."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q8",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Hard",
+      "question": "In the RL switching circuit shown (14 V, R1 = 120 Ω, R2 = 820 Ω, L = 0.1 H charged in pos 1; switched to pos 2 across R3 = 560 Ω), what is the voltage across R3 after 25 μs (printed '25 ms' typo in exam)?",
+      "options": {
+        "A": "2.88 V",
+        "B": "5.9 V",
+        "C": "8.34 V",
+        "D": "14 V"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2.88 V is incorrect.",
+        "B": "Initial steady current I0 = 14 / (120 + 820) = 14.89 mA. In pos 2, τ = L/(R2 + R3) = 0.1 / (820 + 560) = 72.5 μs. At t = 25 μs, i = 14.89e^(-25/72.5) = 10.55 mA → V_R3 = 10.55 mA × 560 Ω = 5.9 V.",
+        "C": "8.34 V is the initial voltage across R3 at t = 0⁺ (14.89 mA × 560 Ω).",
+        "D": "14 V is the source voltage."
+      },
+      "repeat_count": 1,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"45\" width=\"240\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"45\" x2=\"160\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">14V</text><rect x=\"75\" y=\"38\" width=\"36\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"93\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">R1=120Ω</text><path d=\"M160,55 Q172,62 160,70 Q172,78 160,86\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"152\" y=\"72\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">0.1H</text><rect x=\"153\" y=\"95\" width=\"14\" height=\"30\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"150\" y=\"114\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">R2=820Ω</text><rect x=\"273\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"268\" y=\"94\" font-size=\"9\" text-anchor=\"end\" fill=\"#000\">R3=560Ω</text><text x=\"160\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Switch moves 1 → 2 at t=0</text><text x=\"160\" y=\"160\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">τ = 0.1/(820+560) = 72.5µs; V_R3(25µs) = 5.9V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q9",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Moderate",
+      "question": "The switch in the circuit shown (5 V source, 1 Ω series resistor, 4 Ω branch with switch S, and capacitor C across the 4 Ω branch) has been closed for a long time and is opened at t = 0. At t = 0⁺, the current through the capacitor is:",
+      "options": {
+        "A": "0 A",
+        "B": "1 A",
+        "C": "1.25 A",
+        "D": "5 A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "0 A was the capacitor current at t = 0⁻ (steady state), not at t = 0⁺.",
+        "B": "At t = 0⁻, Vc(0⁻) = 5 × 4/(1+4) = 4 V. At t = 0⁺, the 4 Ω branch opens while the capacitor holds Vc(0⁺) = 4 V, so iC(0⁺) = (5 - 4)/1 = 1 A.",
+        "C": "1.25 A divides 5 by 4 erroneously.",
+        "D": "5 A ignores Vc(0⁺) = 4 V."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"45\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">5V</text><rect x=\"85\" y=\"33\" width=\"32\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"101\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">1Ω</text><rect x=\"158\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"150\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">4Ω (S)</text><rect x=\"265\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"263\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"263\" y1=\"94\" x2=\"287\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"258\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C (4V)</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Vc(0+) = 4V ⇒ iC(0+) = (5 - 4)/1 = 1 A</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q10",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "When an initially relaxed series RL circuit is switched onto a DC supply of V volts at t = 0, the expression for current i(t) is:",
+      "options": {
+        "A": "(V/R)(1 - e^(-(R/L)t))",
+        "B": "(V/R)(1 + e^((R/L)t))",
+        "C": "(V/R)(1 - e^((R/L)t))",
+        "D": "(V/R)(1 + e^(-t))"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "With i(0⁺) = 0, i(∞) = V/R, and τ = L/R, the rising exponential current is i(t) = (V/R)(1 - e^(-(R/L)t)).",
+        "B": "Positive exponent grows to infinity and starts at 2V/R.",
+        "C": "Positive exponent grows negatively to -∞.",
+        "D": "Starts at 2V/R and ignores L/R."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q11",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "In the ideal capacitor circuit shown, for t < 0 switch S1 is closed (charging C1 = 1 F to 3 V) and S2 is open (C2 = 2 F uncharged). At t = 0, S1 opens and S2 closes. The common voltage across both capacitors at t = 0⁺ is:",
+      "options": {
+        "A": "1 V",
+        "B": "2 V",
+        "C": "1.5 V",
+        "D": "3 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "By conservation of charge, total initial charge Q = C1·V1 + C2·V2 = (1)(3) + (2)(0) = 3 C. Combined parallel capacitance Ceq = 1 + 2 = 3 F. Thus V(0⁺) = Q / Ceq = 3 / 3 = 1 V.",
+        "B": "2 V would require C1 = 2 F and C2 = 1 F.",
+        "C": "1.5 V assumes equal capacitors.",
+        "D": "3 V is the initial voltage of C1 alone."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"45\" width=\"240\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"160\" y1=\"45\" x2=\"160\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"40\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">3V</text><text x=\"100\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S1 (opens)</text><text x=\"220\" y=\"34\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S2 (closes)</text><rect x=\"150\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"148\" y1=\"86\" x2=\"172\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"148\" y1=\"94\" x2=\"172\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"144\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C1=1F</text><rect x=\"270\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"268\" y1=\"86\" x2=\"292\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"268\" y1=\"94\" x2=\"292\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"264\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C2=2F</text><text x=\"160\" y=\"160\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Q = 1F×3V = 3C; V(0+) = 3C / (1+2)F = 1 V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q12",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "The transient response of a physical/electrical system is mainly caused by:",
+      "options": {
+        "A": "Friction",
+        "B": "Stored energy",
+        "C": "Inertia forces only",
+        "D": "Internal static forces"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Friction/resistance only dissipates energy (causes damping), it does not create transients by itself.",
+        "B": "Transients occur whenever a circuit switches between states because energy stored in inductors (½LI²) and capacitors (½CV²) cannot change instantaneously.",
+        "C": "Inertia is just one mechanical example of energy storage (kinetic energy).",
+        "D": "Static forces do not produce dynamic transients."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q13",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "The current in a circuit element is i(t) = 4(1 - e⁻⁵ᵗ) A for t ≥ 0 and i(t) = 0 for t < 0. Find the total charge q(t) that has entered the element for t ≥ 0:",
+      "options": {
+        "A": "4t - 0.8e⁻⁵ᵗ + 0.8 C",
+        "B": "-4t + 0.8e⁻⁵ᵗ - 0.8 C",
+        "C": "4t + 0.8e⁻⁵ᵗ + 0.8 C",
+        "D": "4t + 0.8e⁻⁵ᵗ - 0.8 C"
+      },
+      "correct_answer": "D",
+      "explanations": {
+        "A": "Wrong signs on the exponential and constant terms (at t = 0 it works, but derivative gives 4 + 4e⁻⁵ᵗ).",
+        "B": "Negative slope -4t has the wrong sign.",
+        "C": "At t = 0 this gives 1.6 C ≠ 0.",
+        "D": "q(t) = ∫₀ᵗ 4(1 - e⁻⁵ᵗ) dt = [4t + (4/5)e⁻⁵ᵗ]₀ᵗ = 4t + 0.8e⁻⁵ᵗ - 0.8 C."
+      },
+      "repeat_count": 1,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q14",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Moderate",
+      "question": "For the series L–R circuit shown (input voltage x(t) applied across L and R in series, output y(t) taken across resistor R), what is the unit impulse response h(t)?",
+      "options": {
+        "A": "(R/L) e^(-(R/L)t) u(t)",
+        "B": "(LR) e^(-(LR)t) u(t)",
+        "C": "-(R/L) e^(-(R/L)t) u(t)",
+        "D": "[1 - e^(-(R/L)t)] u(t)"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "Transfer function H(s) = Y(s)/X(s) = R / (sL + R) = (R/L) / (s + R/L). Taking inverse Laplace transform gives impulse response h(t) = (R/L) e^(-(R/L)t) u(t).",
+        "B": "LR is dimensionally wrong.",
+        "C": "Wrong polarity (negative sign).",
+        "D": "[1 - e^(-(R/L)t)] u(t) is the STEP response, not the impulse response."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"45\" x2=\"265\" y2=\"45\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"45\" y1=\"135\" x2=\"265\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"215\" y1=\"45\" x2=\"215\" y2=\"135\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M90,45 Q98,33 106,45 Q114,33 122,45 Q130,33 138,45\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"114\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">L</text><rect x=\"208\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"200\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">R</text><text x=\"35\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">x(t)=δ(t)</text><text x=\"275\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">y(t)</text><text x=\"160\" y=\"160\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">H(s) = R/(sL+R) ⇒ h(t) = (R/L)e^(-(R/L)t) u(t)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q15",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "An initially relaxed series RC network with R = 2 MΩ and C = 1 μF is switched onto a 10 V DC step input. The voltage across the capacitor after 2 seconds is:",
+      "options": {
+        "A": "Zero",
+        "B": "3.68 V",
+        "C": "6.32 V",
+        "D": "10 V"
+      },
+      "correct_answer": "C",
+      "explanations": {
+        "A": "Zero is at t = 0⁺.",
+        "B": "3.68 V is the voltage across the RESISTOR after 2 s.",
+        "C": "τ = RC = (2×10⁶)(1×10⁻⁶) = 2 s. At t = 2 s = τ, Vc(2) = 10(1 - e⁻¹) = 10 × 0.632 = 6.32 V.",
+        "D": "10 V is the final steady-state voltage at t = ∞."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q16",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "A voltage waveform v(t) = 12t² is applied across a 1 H inductor for t ≥ 0 with zero initial current. The current through the inductor for t ≥ 0 is:",
+      "options": {
+        "A": "4t³",
+        "B": "12t³",
+        "C": "24t",
+        "D": "12t"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "i(t) = (1/L)∫₀ᵗ v(t) dt = (1/1)∫₀ᵗ 12t² dt = 12(t³/3) = 4t³.",
+        "B": "12t³ forgets to divide by 3.",
+        "C": "24t differentiates instead of integrating.",
+        "D": "12t is incorrect."
+      },
+      "repeat_count": 2,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q17",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "The time constant of the source-free RC network shown (two resistors R in parallel connected to two capacitors C in parallel) is:",
+      "options": {
+        "A": "2RC/3",
+        "B": "RC",
+        "C": "3RC",
+        "D": "2RC"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "2RC/3 corresponds to R || 2R with C.",
+        "B": "Equivalent resistance Req = R || R = R/2; equivalent capacitance Ceq = C + C = 2C. Thus τ = Req × Ceq = (R/2)(2C) = RC.",
+        "C": "3RC is incorrect.",
+        "D": "2RC forgets that the two resistors are in parallel."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"40\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"140\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"38\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"32\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">R</text><rect x=\"113\" y=\"72\" width=\"14\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"107\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">R</text><rect x=\"190\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"188\" y1=\"86\" x2=\"212\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"188\" y1=\"94\" x2=\"212\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"184\" y=\"94\" font-size=\"11\" text-anchor=\"end\" fill=\"#000\">C</text><rect x=\"265\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"263\" y1=\"86\" x2=\"287\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"263\" y1=\"94\" x2=\"287\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"292\" y=\"94\" font-size=\"11\" fill=\"#000\">C</text><text x=\"160\" y=\"162\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">Req = R/2, Ceq = 2C ⇒ τ = (R/2)(2C) = RC</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q18",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "The exponential damping coefficient (neper frequency α) of an RLC circuit is correctly given by:",
+      "options": {
+        "A": "1 / (2RC) for a parallel RLC circuit",
+        "B": "2RC for a series RLC circuit",
+        "C": "R / (2L) for a parallel RLC circuit",
+        "D": "2L / R for a series RLC circuit"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "For a parallel RLC circuit, α = 1 / (2RC) rad/s (and for a series RLC circuit, α = R / (2L)).",
+        "B": "2RC has units of seconds, not s⁻¹.",
+        "C": "R / (2L) is for a SERIES RLC circuit, not parallel.",
+        "D": "2L / R has units of seconds (inverted)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q19",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "In the source-free parallel capacitor circuit shown, C1 = 6 F is initially charged to 10 V and C2 = 3 F is uncharged (V_C2(0) = 0). After switch S closes, the steady-state voltages across C1 and C2 are:",
+      "options": {
+        "A": "VC1 = VC2 = 20/3 V",
+        "B": "VC1 = VC2 = 10/3 V",
+        "C": "VC1 = 20/3 V and VC2 = 10/3 V",
+        "D": "VC1 = 10/3 V and VC2 = 20/3 V"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "In parallel, both capacitors reach the same final voltage by charge conservation: V_steady = (C1·V1 + C2·V2)/(C1 + C2) = (6×10 + 3×0)/(6 + 3) = 60/9 = 20/3 V.",
+        "B": "10/3 V is half the actual voltage.",
+        "C": "Two parallel capacitors cannot have unequal steady-state voltages.",
+        "D": "Two parallel capacitors must have equal voltages."
+      },
+      "repeat_count": 3,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"65\" y=\"45\" width=\"190\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"55\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"53\" y1=\"86\" x2=\"77\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"53\" y1=\"94\" x2=\"77\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"48\" y=\"94\" font-size=\"10\" text-anchor=\"end\" fill=\"#000\">C1=6F(10V)</text><line x1=\"145\" y1=\"45\" x2=\"170\" y2=\"32\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"158\" y=\"26\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">S (t=0)</text><rect x=\"245\" y=\"84\" width=\"20\" height=\"12\" fill=\"#fff\"/><line x1=\"243\" y1=\"86\" x2=\"267\" y2=\"86\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"243\" y1=\"94\" x2=\"267\" y2=\"94\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"272\" y=\"94\" font-size=\"10\" fill=\"#000\">C2=3F(0V)</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">V_steady = (10×6 + 0×3)/(6+3) = 20/3 V</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q20",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "Which of the following circuits will have NO transients?",
+      "options": {
+        "A": "Pure resistive circuit",
+        "B": "LC circuit",
+        "C": "RLC circuit",
+        "D": "RL circuit"
+      },
+      "correct_answer": "A",
+      "explanations": {
+        "A": "A pure resistive circuit has no energy-storage elements (L or C), so currents and voltages adjust instantaneously with zero transient.",
+        "B": "An LC circuit has undamped sinusoidal transients.",
+        "C": "An RLC circuit has damped/oscillatory transients.",
+        "D": "An RL circuit has exponential transients (τ = L/R)."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q21",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "A series RL circuit (R = 30 Ω, L = 15 H) has a constant DC voltage V = 60 V applied at t = 0 with zero initial current. The current i(t) through the inductor for t > 0 is:",
+      "options": {
+        "A": "(1 - e⁻²ᵗ) A",
+        "B": "2(1 - e⁻²ᵗ) A",
+        "C": "2e⁻²ᵗ A",
+        "D": "e⁻²ᵗ A"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Misses the final steady-state current factor V/R = 60/30 = 2 A.",
+        "B": "Final current I(∞) = 60/30 = 2 A; time constant τ = L/R = 15/30 = 0.5 s (1/τ = 2). Thus i(t) = 2(1 - e⁻²ᵗ) A.",
+        "C": "2e⁻²ᵗ is a decaying current (starts at 2 A instead of 0 A).",
+        "D": "Decays from 1 A to 0."
+      },
+      "repeat_count": 2,
+      "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"45\" width=\"210\" height=\"90\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"90\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"94\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">60V</text><rect x=\"115\" y=\"38\" width=\"38\" height=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"134\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">30Ω</text><path d=\"M265,65 Q277,72 265,80 Q277,88 265,96 Q277,104 265,112\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"282\" y=\"94\" font-size=\"10\" fill=\"#000\">15H</text><text x=\"160\" y=\"158\" font-size=\"10\" text-anchor=\"middle\" fill=\"#000\">τ = 15/30 = 0.5s, I(∞) = 2A ⇒ I(t) = 2(1 - e⁻²ᵗ)</text></svg>",
+      "image": ""
+    },
+    {
+      "id": "YCT_V1_NT_TS_Q22",
+      "subject": "Network Theory",
+      "chapter": "Transient State Analysis",
+      "difficulty": "Easy",
+      "question": "The natural transient current in a lossless (zero resistance) LC circuit is a/an ______ sine wave:",
+      "options": {
+        "A": "Underdamped",
+        "B": "Undamped",
+        "C": "Overdamped",
+        "D": "Critically damped"
+      },
+      "correct_answer": "B",
+      "explanations": {
+        "A": "Underdamped implies small non-zero resistance causing decaying oscillations.",
+        "B": "With zero resistance (R = 0), damping ratio ζ = 0 and no energy is dissipated—energy oscillates forever between L and C as a constant-amplitude UNDAMPED sine wave.",
+        "C": "Overdamped requires large resistance (ζ > 1), producing non-oscillatory decay.",
+        "D": "Critically damped requires ζ = 1, producing fastest non-oscillatory decay."
+      },
+      "repeat_count": 3,
+      "svg": "",
+      "image": ""
+    }
+  ],
+  "reels": [
+    {
+      "id": "YCT_V1_NT_TS_R1",
+      "subject": "Network Theory",
+      "matter": "When a sinusoidal AC voltage v = Vm sin(ωt + α) is switched onto a series RL circuit, a decaying DC transient current normally appears alongside the steady-state AC current. To achieve completely transient-free switching, the switch must close at the exact phase angle α equal to the load's impedance angle θ = tan⁻¹(ωL/R).",
+      "exam_link": "Transient-free AC switching in series RL: α = θ = tan⁻¹(ωL / R).",
+      "count": 1,
+      "sourceQuestion": "An inductive load of resistance R = 20 Ω and inductance L = 0.1 H in series is switched onto an AC voltage v(t) = 100 sin(200t + α). Find the switching angle α such that there is NO transient current:"
+    },
+    {
+      "id": "YCT_V1_NT_TS_R2",
+      "subject": "Network Theory",
+      "matter": "During an AC short-circuit fault on an inductive line, the total fault current consists of two parts: a steady-state sinusoidal AC wave (symmetrical short-circuit current) plus a unidirectional exponentially decaying transient called the DC offset current, which makes the initial fault waveform asymmetrical.",
+      "exam_link": "AC short-circuit unidirectional decaying transient = DC offset current (decays with τ = L/R).",
+      "count": 1,
+      "sourceQuestion": "When the sinusoidal steady-state short-circuit current is called the symmetrical short-circuit current, the unidirectional decaying transient component is called the:"
+    },
+    {
+      "id": "YCT_V1_NT_TS_R3",
+      "subject": "Network Theory",
+      "matter": "When two capacitors C1 (initial voltage V1) and C2 (initial voltage V2) are connected in parallel through a switch with no external source, total electric charge is conserved (Q_total = C1V1 + C2V2). Both capacitors settle to the exact same final voltage equal to total charge divided by total parallel capacitance.",
+      "exam_link": "Charge sharing of parallel capacitors: V_final = (C1·V1 + C2·V2) / (C1 + C2).",
+      "count": 2,
+      "sourceQuestion": "In the source-free parallel capacitor circuit shown, C1 = 6 F is initially charged to 10 V and C2 = 3 F is uncharged (V_C2(0) = 0). After switch S closes, the steady-state voltages across C1 and C2 are:"
+    },
+    {
+      "id": "YCT_V1_NT_TS_R4",
+      "subject": "Network Theory",
+      "matter": "In second-order RLC circuits, the exponential damping coefficient (neper frequency α) determines how rapidly oscillations die out. For a series RLC circuit α = R/(2L), whereas for a parallel RLC circuit α = 1/(2RC). If resistance is zero (lossless LC circuit), α = 0 and oscillations are completely undamped.",
+      "exam_link": "Damping α: Series RLC = R/(2L); Parallel RLC = 1/(2RC). Lossless LC (R = 0) → Undamped sine wave.",
+      "count": 2,
+      "sourceQuestion": "The exponential damping coefficient (neper frequency α) of an RLC circuit is correctly given by:"
+    },
+    {
+      "id": "YCT_V1_NT_TS_R5",
+      "subject": "Network Theory",
+      "matter": "Transients occur in electrical circuits strictly because of energy-storage elements (inductors storing ½LI² and capacitors storing ½CV²), whose stored energy cannot jump instantaneously. Therefore, purely resistive circuits have zero transients, and first-order RL/RC responses complete 63.2% of their change in 1 time constant (leaving 36.8% remaining).",
+      "exam_link": "Transients = caused by stored energy (L, C). Pure R circuit = NO transients. At t = τ: 63.2% changed, 36.8% remaining.",
+      "count": 4,
+      "sourceQuestion": "Transient response of a system is mainly caused by:"
+    },
+    {
+      "id": "YCT_V1_NT_TS_R6",
+      "subject": "Network Theory",
+      "matter": "For a series RL circuit with input voltage x(t) and output y(t) taken across the resistor R, the Laplace transfer function is H(s) = R/(sL + R) = (R/L)/(s + R/L). Its inverse Laplace transform gives the unit impulse response h(t) = (R/L)e^(-(R/L)t) u(t), while its step response is (1 - e^(-(R/L)t)) u(t).",
+      "exam_link": "Series RL (output across R): Impulse response h(t) = (R/L)e^(-(R/L)t) u(t); DC step current i(t) = (V/R)(1 - e^(-(R/L)t)).",
+      "count": 3,
+      "sourceQuestion": "For the series L–R circuit shown (input voltage x(t) applied across L and R in series, output y(t) taken across resistor R), what is the unit impulse response h(t)?"
+    }
+  ]
+}
