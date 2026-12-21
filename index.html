@@ -314,6 +314,49 @@
     background: var(--card-elevated); border-top: 1px solid var(--border); width: 100%; max-width: 760px;
     border-radius: 20px 20px 0 0; padding: 16px; max-height: 80vh; overflow-y: auto;
   }
+    .added-feed-card {
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 13px 14px;
+    margin-bottom: 10px;
+  }
+  .added-feed-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--text);
+    margin: 0 0 4px 0;
+  }
+  .added-feed-meta {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .added-sec-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .added-sec-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--card-elevated);
+    border: 1px solid var(--border);
+  }
+  .added-sec-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .added-sec-count {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 600;
+  }
   .copyright-footer {
     text-align: center; padding: 18px 6px 8px 6px; font-size: 11px;
     color: var(--muted); letter-spacing: 1.2px; font-weight: 700; opacity: 0.75;
@@ -449,6 +492,7 @@ function loadState() {
         if (!Array.isArray(parsed.seenStories)) parsed.seenStories = [];
         if (!parsed.userName) parsed.userName = "";
         if (!parsed.syncRepo) parsed.syncRepo = "priyankaeslap-ai/nika-psc-data";
+        if (!Array.isArray(parsed.addedLogs)) parsed.addedLogs = [];
         return parsed;
       }
     }
@@ -456,7 +500,7 @@ function loadState() {
   return {
     questions: [], reels: [], mistakes: [], unanswered: [], bookmarks: [], mastered: [],
     seenStories: [], notes: {}, reminderTime: "08:00", theme: "dark", userName: "",
-    syncRepo: "priyankaeslap-ai/nika-psc-data", lastSync: "", latestUpdate: null
+    syncRepo: "priyankaeslap-ai/nika-psc-data", lastSync: "", latestUpdate: null, addedLogs: []
   };
 }
 
@@ -564,6 +608,88 @@ function markStorySeen(key) {
 }
 
 /* ==================== 1. INSTAGRAM HOME ==================== */
+
+function recordAddedQuestionsLog(sourceLabel, addedItems) {
+  if (!Array.isArray(addedItems) || addedItems.length === 0) return;
+  const secMap = new Map();
+  addedItems.forEach(item => {
+    const subj = item.subject || "General";
+    const key = subj;
+    if (!secMap.has(key)) {
+      secMap.set(key, { subject: subj, count: 0, questionIds: [] });
+    }
+    const entry = secMap.get(key);
+    entry.count += 1;
+    entry.questionIds.push(item.id);
+  });
+
+  const sections = [...secMap.values()].sort((a, b) => b.count - a.count);
+  const logEntry = {
+    id: "log_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
+    source: sourceLabel || "Sync",
+    timestamp: new Date().toLocaleString(),
+    totalAdded: addedItems.length,
+    sections
+  };
+
+  if (!Array.isArray(state.addedLogs)) state.addedLogs = [];
+  // Newest batch goes on top; older batches stay below as reminders
+  state.addedLogs.unshift(logEntry);
+  if (state.addedLogs.length > 25) state.addedLogs = state.addedLogs.slice(0, 25);
+}
+
+function tryAddedSection(logId, subject) {
+  const logs = Array.isArray(state.addedLogs) ? state.addedLogs : [];
+  const log = logs.find(l => l.id === logId);
+  const sec = log ? log.sections.find(s => s.subject === subject) : null;
+  let qs = [];
+  if (sec && Array.isArray(sec.questionIds) && sec.questionIds.length) {
+    qs = state.questions.filter(q => sec.questionIds.includes(q.id));
+  }
+  if (!qs.length) {
+    qs = state.questions.filter(q => (q.subject || "General") === subject);
+  }
+  if (!qs.length) {
+    showToast("No questions found for " + subject);
+    return;
+  }
+  const picked = [...qs].sort(() => Math.random() - 0.5).slice(0, Math.min(20, qs.length));
+  beginQuiz(picked, "study", subject);
+}
+
+function renderAddedRemindersHtml() {
+  const logs = Array.isArray(state.addedLogs) ? state.addedLogs : [];
+  if (!logs.length) return "";
+  return `
+    <div class="feed-pad" style="padding-top:6px;">
+      <div class="row-between" style="margin-bottom:8px;">
+        <strong style="font-size:14px;">📥 Newly Added Questions</strong>
+        <span class="muted" style="font-size:11px;">Tap section to retry</span>
+      </div>
+      ${logs.map(log => `
+        <div class="added-feed-card">
+          <div class="row-between">
+            <div class="added-feed-title">+${log.totalAdded} Questions Added</div>
+            <span class="badge badge-blue">${escapeHtml(log.source || "Sync")}</span>
+          </div>
+          <div class="added-feed-meta">${escapeHtml(log.timestamp || "")}</div>
+          <div class="added-sec-list">
+            ${(log.sections || []).map(sec => `
+              <div class="added-sec-row">
+                <div>
+                  <div class="added-sec-name">${escapeHtml(sec.subject)}</div>
+                  <div class="added-sec-count">${sec.count} new Qs • Try this section?</div>
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="tryAddedSection('${log.id}', '${escapeHtml(sec.subject).replace(/'/g, "\\'")}')">Try</button>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
 function getRandomHomeTopic() {
   const subjects = getSubjects();
   if (!subjects.length) return null;
@@ -707,6 +833,8 @@ function renderHome(main) {
         </div>
       </div>
     `}
+
+    ${renderAddedRemindersHtml()}
 
     <div class="copyright-footer">© NIKA JANAKI</div>
   `;
@@ -1467,6 +1595,9 @@ function mergeJsonDataIntoState(data, fallbackName) {
       state.questions.push(newObj); existingIds.add(id);
       if (nq) normQMap.set(nq, newObj);
       addedQ++;
+      if (Array.isArray(data._addedItems)) {
+        data._addedItems.push({ id, subject: newObj.subject });
+      }
     }
   });
 
@@ -1503,13 +1634,25 @@ async function syncFromGitHub() {
     if (!jsonFiles.length) { showToast("No question JSON files found in " + repo); isSyncing = false; render(); return; }
 
     let totalQ = 0, totalR = 0;
+    const syncAddedItems = [];
     for (const f of jsonFiles) {
       try {
         const fRes = await fetch(f.download_url + "?t=" + Date.now());
         if (!fRes.ok) continue;
-        const { addedQ, addedR } = mergeJsonDataIntoState(await fRes.json(), f.name);
+        const parsedJson = await fRes.json();
+        const batchItems = [];
+        if (Array.isArray(parsedJson)) {
+          parsedJson._addedItems = batchItems;
+        } else if (parsedJson && typeof parsedJson === "object") {
+          parsedJson._addedItems = batchItems;
+        }
+        const { addedQ, addedR } = mergeJsonDataIntoState(parsedJson, f.name);
         totalQ += addedQ; totalR += addedR;
+        syncAddedItems.push(...batchItems);
       } catch (e) {}
+    }
+    if (syncAddedItems.length > 0) {
+      recordAddedQuestionsLog("GitHub Sync", syncAddedItems);
     }
     reelsDeckCache = [];
     state.lastSync = new Date().toLocaleString();
@@ -1526,15 +1669,21 @@ function handleJsonImport(event) {
   const files = Array.from(event.target.files || []);
   if (!files.length) return;
   let totalQ = 0, processed = 0;
+  const importedItems = [];
   files.forEach(file => {
     const reader = new FileReader();
     reader.onload = () => {
       try {
-        const { addedQ } = mergeJsonDataIntoState(JSON.parse(reader.result), file.name);
+        const parsedJson = JSON.parse(reader.result);
+        const batchItems = [];
+        if (parsedJson && typeof parsedJson === "object") parsedJson._addedItems = batchItems;
+        const { addedQ } = mergeJsonDataIntoState(parsedJson, file.name);
         totalQ += addedQ;
+        importedItems.push(...batchItems);
       } catch (e) { showToast("Invalid JSON in " + file.name); }
       processed++;
       if (processed === files.length) {
+        if (importedItems.length > 0) recordAddedQuestionsLog("JSON Import", importedItems);
         reelsDeckCache = []; saveState();
         showToast("Imported " + totalQ + " new question(s)!"); render();
       }
