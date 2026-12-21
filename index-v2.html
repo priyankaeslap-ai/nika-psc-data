@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#000000" />
+<title>NiKa PSC TECHNICAL</title>
+<style>
+  :root {
+    --primary: #0095F6;
+    --primary-dark: #0074CC;
+    --primary-light: rgba(0, 149, 246, 0.14);
+    --ig-grad: linear-gradient(45deg, #F09433 0%, #E6683C 25%, #DC2743 50%, #CC2366 75%, #BC1888 100%);
+    --bg: #000000;
+    --card: #0E0E0E;
+    --card-elevated: #1C1C1E;
+    --text: #FAFAFA;
+    --muted: #A8A8A8;
+    --border: #262626;
+    --success: #22C55E;
+    --success-bg: rgba(34, 197, 94, 0.14);
+    --danger: #FF3040;
+    --danger-bg: rgba(255, 48, 64, 0.14);
+    --warn: #F59E0B;
+    --warn-bg: rgba(245, 158, 11, 0.14);
+    --radius: 14px;
+    --nav-h: 58px;
+  }
+
+  [data-theme="light"] {
+    --bg: #FFFFFF;
+    --card: #FFFFFF;
+    --card-elevated: #F2F2F2;
+    --text: #000000;
+    --muted: #737373;
+    --border: #DBDBDB;
+    --success: #16A34A;
+    --success-bg: #DCFCE7;
+    --danger: #ED4956;
+    --danger-bg: #FEE2E2;
+    --warn: #D97706;
+    --warn-bg: #FEF3C7;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); overflow: hidden;
+  }
+
+  /* Responsive Full-Screen App Shell (Phone + Tablet) */
+  .app-shell {
+    display: flex; flex-direction: column; height: 100%; width: 100%; max-width: 100%;
+    margin: 0 auto; background: var(--bg); position: relative;
+  }
+
+  /* Instagram-style Top Bar */
+  .topbar {
+    height: 54px; background: var(--bg); border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; padding: 0 16px;
+    flex-shrink: 0; z-index: 20;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; letter-spacing: -0.3px; color: var(--text); }
+  .brand-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ig-grad); }
+  .topbar-actions { display: flex; align-items: center; gap: 12px; }
+  .ig-icon-btn {
+    background: transparent; border: none; color: var(--text); cursor: pointer;
+    padding: 4px; display: grid; place-items: center; position: relative; font-size: 18px;
+  }
+  .ig-icon-btn:active { opacity: 0.6; transform: scale(0.92); }
+  .notif-dot { position: absolute; top: 3px; right: 2px; width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+
+  /* Main View */
+  .main { flex: 1; overflow-y: auto; padding: 0 0 calc(var(--nav-h) + 20px) 0; scroll-behavior: smooth; }
+  .main.padded { padding: 14px 14px calc(var(--nav-h) + 20px) 14px; }
+  .main.reels-mode { padding: 0; padding-bottom: var(--nav-h); overflow: hidden; display: flex; flex-direction: column; background: #000; }
+
+  /* Instagram-style Bottom Navigation */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; width: 100%; max-width: 100%; height: var(--nav-h);
+    background: var(--bg); border-top: 1px solid var(--border);
+    display: grid; grid-template-columns: repeat(5, 1fr); z-index: 30;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .nav-item {
+    border: none; background: transparent; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 2px; cursor: pointer;
+    color: var(--muted); font-size: 10.5px; font-weight: 600;
+  }
+  .nav-item svg { width: 23px; height: 23px; stroke-width: 1.9; }
+  .nav-item.active { color: var(--text); }
+  .nav-item.active svg { stroke-width: 2.6; }
+
+  /* Stories Bar */
+  .stories-bar {
+    display: flex; gap: 14px; overflow-x: auto; padding: 12px 16px;
+    border-bottom: 1px solid var(--border); scrollbar-width: none;
+  }
+  .stories-bar::-webkit-scrollbar { display: none; }
+  .story-item {
+    display: flex; flex-direction: column; align-items: center; gap: 5px;
+    flex-shrink: 0; width: 72px; cursor: pointer; background: none; border: none; padding: 0; color: var(--text);
+  }
+  .story-ring {
+    width: 64px; height: 64px; border-radius: 50%; padding: 2.5px;
+    background: var(--ig-grad); display: grid; place-items: center;
+  }
+  .story-ring.seen { background: var(--border); opacity: 0.72; }
+  .story-inner {
+    width: 100%; height: 100%; border-radius: 50%; background: var(--card-elevated);
+    border: 2.5px solid var(--bg); display: grid; place-items: center;
+    font-size: 20px; font-weight: 800; color: var(--text);
+  }
+  .story-label {
+    font-size: 11px; color: var(--text); max-width: 72px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center;
+  }
+
+  /* Story Viewer Modal */
+  .story-viewer {
+    position: fixed; inset: 0; width: 100%; max-width: 100%; left: 0;
+    background: #000; z-index: 90; display: none; flex-direction: column;
+  }
+  .story-progress-row { display: flex; gap: 4px; padding: 10px 12px 6px 12px; }
+  .story-bar { flex: 1; height: 2.5px; background: rgba(255,255,255,0.28); border-radius: 2px; overflow: hidden; }
+  .story-bar-fill { height: 100%; background: #fff; width: 0%; transition: width 0.2s linear; }
+  .story-bar.done .story-bar-fill, .story-bar.active .story-bar-fill { width: 100%; }
+  .story-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 6px 16px; color: #fff;
+  }
+  .story-body {
+    flex: 1; display: flex; flex-direction: column; justify-content: center;
+    padding: 24px 24px; color: #fff; position: relative; max-width: 720px; width: 100%; margin: 0 auto;
+  }
+  .story-tap-left, .story-tap-right { position: absolute; top: 0; bottom: 0; width: 35%; z-index: 5; }
+  .story-tap-left { left: 0; }
+  .story-tap-right { right: 0; }
+
+  /* Feed & Cards */
+  .feed-pad { padding: 12px 14px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+  .ig-post { border-bottom: 1px solid var(--border); padding: 14px 16px; background: var(--bg); }
+  .ig-post-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .ig-post-user { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 13.5px; }
+  .ig-mini-av { width: 30px; height: 30px; border-radius: 50%; background: var(--ig-grad); display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 800; }
+
+  .stat-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
+  .stat-box { background: var(--card-elevated); border-radius: 12px; padding: 10px 6px; cursor: pointer; }
+  .stat-num { font-size: 19px; font-weight: 800; color: var(--text); }
+  .stat-lbl { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+  /* Form Controls */
+  .field { margin-bottom: 12px; }
+  .label { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 6px; }
+  select, input[type="number"], input[type="time"], input[type="text"], textarea {
+    width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--card-elevated); font-size: 14px; color: var(--text); font-family: inherit; outline: none;
+  }
+  select:focus, input:focus, textarea:focus { border-color: var(--primary); }
+
+  .chip-row { display: flex; gap: 7px; flex-wrap: wrap; }
+  .chip {
+    padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--card-elevated); font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer;
+  }
+  .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  /* Buttons */
+  .btn {
+    width: 100%; padding: 11px 14px; border-radius: 10px; border: none;
+    font-size: 13.5px; font-weight: 700; cursor: pointer; display: inline-flex;
+    align-items: center; justify-content: center; gap: 7px;
+  }
+  .btn:active { transform: scale(0.98); opacity: 0.85; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-secondary { background: var(--card-elevated); color: var(--text); }
+  .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  .btn-warn { background: var(--warn-bg); color: var(--warn); }
+  .btn-danger { background: var(--danger-bg); color: var(--danger); }
+  .btn-sm { padding: 8px 12px; font-size: 12.5px; width: auto; border-radius: 8px; }
+
+  /* Quiz UI */
+  .quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  .badge-blue { background: var(--primary-light); color: var(--primary); }
+  .badge-easy { background: var(--success-bg); color: var(--success); }
+  .badge-mod { background: var(--warn-bg); color: var(--warn); }
+  .badge-hard { background: var(--danger-bg); color: var(--danger); }
+  .q-text { font-size: 15px; font-weight: 700; line-height: 1.48; margin: 10px 0 12px 0; white-space: pre-line; }
+  .q-diagram {
+    background: #FFFFFF; border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px; margin: 0 0 14px 0; text-align: center; overflow: hidden;
+  }
+  .q-diagram img, .q-diagram svg { max-width: 100%; max-height: 240px; height: auto; display: block; margin: 0 auto; object-fit: contain; }
+
+  .opt-btn {
+    width: 100%; text-align: left; padding: 12px 13px; border-radius: 10px;
+    border: 1.5px solid var(--border); background: var(--card-elevated); margin-bottom: 9px;
+    display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 14px; color: var(--text);
+  }
+  .opt-key {
+    width: 24px; height: 24px; border-radius: 6px; background: var(--bg);
+    display: grid; place-items: center; font-weight: 800; font-size: 12px; flex-shrink: 0; border: 1px solid var(--border);
+  }
+  .opt-btn.selected { border-color: var(--primary); background: var(--primary-light); }
+  .opt-btn.correct { border-color: var(--success); background: var(--success-bg); }
+  .opt-btn.correct .opt-key { background: var(--success); color: #fff; border-color: var(--success); }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
+  .opt-btn.wrong .opt-key { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  .exp-box { background: var(--card-elevated); border: 1px solid var(--border); border-radius: 12px; padding: 11px; margin-top: 12px; }
+  .exp-item { padding: 7px 9px; border-radius: 8px; margin-bottom: 6px; font-size: 12.5px; line-height: 1.42; background: var(--bg); border-left: 3px solid var(--border); }
+  .exp-item.is-correct { border-left-color: var(--success); background: var(--success-bg); }
+
+  /* True Instagram Reels */
+  .ig-reels-top {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 15;
+    padding: 10px 14px; display: flex; gap: 8px; align-items: center;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent);
+  }
+  .ig-reels-top select {
+    background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.18);
+    padding: 6px 12px; font-size: 12.5px; border-radius: 999px; backdrop-filter: blur(8px);
+  }
+  .ig-reels-top select option { background: #121212; color: #fff; }
+  .ig-pill-btn {
+    background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.18);
+    padding: 6px 12px; font-size: 12px; font-weight: 700; border-radius: 999px; cursor: pointer; flex-shrink: 0;
+  }
+  .ig-pill-btn.active { background: var(--warn); color: #000; border-color: var(--warn); }
+
+  .reels-stage {
+    flex: 1; position: relative; overflow: hidden; background: #000;
+    display: flex; flex-direction: column; touch-action: none; user-select: none;
+  }
+  .reel-slide {
+    flex: 1; width: 100%; height: 100%; position: relative;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 64px 72px 28px 22px;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+    will-change: transform, opacity;
+  }
+  .reel-meta-line { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .reel-subj-tag { font-size: 12px; font-weight: 700; color: #A8A8A8; letter-spacing: 0.2px; }
+  .reel-matter { font-size: 19px; font-weight: 500; line-height: 1.62; color: #FAFAFA; margin: 0 0 14px 0; white-space: pre-line; }
+  .reel-sub-matter {
+    font-size: 14.5px; font-weight: 400; line-height: 1.55; color: #A8A8A8;
+    margin: 0; white-space: pre-line; padding-top: 12px; border-top: 1px solid #262626;
+  }
+  .reel-q-pop {
+    margin-top: 14px; padding: 10px 12px; border-radius: 10px;
+    background: rgba(255,255,255,0.07); border: 1px solid #262626;
+    font-size: 12.5px; color: #D4D4D8; line-height: 1.45;
+  }
+  .reel-note-pop {
+    margin-top: 10px; padding: 8px 10px; border-radius: 8px;
+    background: rgba(245, 158, 11, 0.14); color: #F59E0B; font-size: 12px;
+  }
+
+  .ig-reel-rail {
+    position: absolute; right: 12px; bottom: 28px; z-index: 16;
+    display: flex; flex-direction: column; align-items: center; gap: 18px;
+  }
+  .rail-btn {
+    background: none; border: none; color: #fff; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 0;
+  }
+  .rail-btn svg { width: 26px; height: 26px; stroke-width: 2; }
+  .rail-btn span { font-size: 10.5px; font-weight: 600; color: #E4E4E7; }
+  .rail-btn.liked svg { fill: #FF3040; stroke: #FF3040; }
+  .rail-btn.saved svg { fill: #FAFAFA; stroke: #FAFAFA; }
+  .rail-btn:active { transform: scale(0.88); }
+
+  .heart-pop {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0);
+    font-size: 84px; pointer-events: none; z-index: 25; opacity: 0;
+    transition: transform 0.32s cubic-bezier(0.17, 0.89, 0.32, 1.49), opacity 0.32s ease;
+  }
+  .heart-pop.show { transform: translate(-50%, -50%) scale(1); opacity: 0.95; }
+
+  /* Instagram Profile Layout */
+  .ig-prof-top { display: flex; align-items: center; gap: 20px; padding: 18px 18px 10px 18px; }
+  .ig-prof-av { width: 78px; height: 78px; border-radius: 50%; padding: 3px; background: var(--ig-grad); flex-shrink: 0; }
+  .ig-prof-av-inner {
+    width: 100%; height: 100%; border-radius: 50%; background: var(--card-elevated);
+    border: 3px solid var(--bg); display: grid; place-items: center; font-size: 30px; font-weight: 800; color: var(--text);
+  }
+  .ig-prof-stats { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+  .ig-prof-num { font-size: 18px; font-weight: 800; color: var(--text); }
+  .ig-prof-lbl { font-size: 12px; color: var(--muted); }
+  .ig-prof-bio { padding: 2px 18px 12px 18px; }
+  .ig-prof-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 18px 14px 18px; }
+
+  /* Segmented Tabs inside Bank */
+  .seg-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--border); margin-bottom: 12px; }
+  .seg-btn { border: none; background: transparent; padding: 11px 4px; font-size: 12.5px; font-weight: 700; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; }
+  .seg-btn.active { color: var(--text); border-bottom-color: var(--text); }
+
+  /* Toast & Modal */
+  .toast {
+    position: fixed; top: 64px; left: 50%; transform: translateX(-50%);
+    background: #262626; color: #fff; border: 1px solid #3F3F46;
+    padding: 9px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 600; z-index: 100;
+    display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.45); max-width: 90%; text-align: center;
+  }
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.72); z-index: 60;
+    display: none; align-items: flex-end; justify-content: center;
+  }
+  .modal-sheet {
+    background: var(--card-elevated); border-top: 1px solid var(--border); width: 100%; max-width: 760px;
+    border-radius: 20px 20px 0 0; padding: 16px; max-height: 80vh; overflow-y: auto;
+  }
+  .copyright-footer {
+    text-align: center; padding: 18px 6px 8px 6px; font-size: 11px;
+    color: var(--muted); letter-spacing: 1.2px; font-weight: 700; opacity: 0.75;
+  }
+  .muted { color: var(--muted); font-size: 12.5px; }
+  .row-between { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+  @media (min-width: 700px) {
+    .main.padded, .feed-pad, .ig-post, .ig-prof-top, .ig-prof-bio, .ig-prof-btns {
+      max-width: 780px; margin-left: auto; margin-right: auto; width: 100%;
+    }
+    .stories-bar { justify-content: center; }
+    .reel-slide { max-width: 700px; margin: 0 auto; padding: 74px 86px 36px 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- Instagram-style Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>NiKa PSC TECHNICAL</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="mainView" class="main"></main>
+
+  <!-- Instagram-style Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-home" onclick="switchTab('home')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" id="nav-practice" onclick="switchTab('practice')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <span>Practice</span>
+    </button>
+    <button class="nav-item" id="nav-reels" onclick="switchTab('reels')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+      <span>Reels</span>
+    </button>
+    <button class="nav-item" id="nav-bank" onclick="switchTab('bank')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+      <span>Saved</span>
+    </button>
+    <button class="nav-item" id="nav-data" onclick="switchTab('data')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <span>Profile</span>
+    </button>
+  </nav>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<!-- Note Modal -->
+<div id="noteModal" class="modal-backdrop" onclick="if(event.target===this) closeNoteModal()">
+  <div class="modal-sheet">
+    <div class="row-between" style="margin-bottom:10px;">
+      <strong>My Short Note</strong>
+      <button class="btn btn-secondary btn-sm" onclick="closeNoteModal()">Close</button>
+    </div>
+    <textarea id="modalNoteInput" rows="4" placeholder="Write your memory trick or short note..."></textarea>
+    <button class="btn btn-primary" style="margin-top:10px;" onclick="saveModalNote()">Save Note</button>
+  </div>
+</div>
+
+<!-- Instagram Story Viewer -->
+<div id="storyViewer" class="story-viewer">
+  <div id="storyProgressRow" class="story-progress-row"></div>
+  <div class="story-header">
+    <div style="display:flex; align-items:center; gap:8px;">
+      <div class="ig-mini-av" style="width:28px; height:28px; font-size:12px;">N</div>
+      <strong id="storyTitle" style="font-size:13.5px;">Story</strong>
+    </div>
+    <button class="ig-icon-btn" style="color:#fff; font-size:20px;" onclick="closeStory()">✕</button>
+  </div>
+  <div class="story-body">
+    <div class="story-tap-left" onclick="stepStory(-1)"></div>
+    <div class="story-tap-right" onclick="stepStory(1)"></div>
+    <div id="storyContent"></div>
+  </div>
+</div>
+
+<script>
+const APP_VERSION = "1.1";
+const STORAGE_KEY = "psc_crack_pro_v1";
+const OLD_SAMPLE_IDS = new Set([
+  "121_2021_Q1","121_2021_Q2","121_2021_Q3","121_2021_Q4",
+  "TB_KH_Q1","TB_KH_Q2","TB_POL_Q1","TB_POL_Q2","PYQ_GS_Q1","PYQ_GS_Q2"
+]);
+
+let state = loadState();
+let currentTab = "home";
+let bankSubTab = "unanswered";
+let bankSubjectFilter = "ALL";
+let reelsSubjectFilter = "ALL";
+let reelsCustomQuestions = null;
+let reelsDeckCache = [];
+let reelIdx = 0;
+let showSourceQ = false;
+let reelsSortRepeated = false;
+let activeNoteQuestionId = null;
+let editingProfile = false;
+let isSyncing = false;
+let isCheckingUpdate = false;
+
+let storyCards = [];
+let storyIdx = 0;
+let activeStoryKey = "";
+
+let quiz = null;
+let quizTimerInterval = null;
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.questions)) {
+        const cleaned = parsed.questions.filter(q => !OLD_SAMPLE_IDS.has(q.id));
+        if (cleaned.length !== parsed.questions.length) {
+          parsed.questions = cleaned;
+          parsed.mistakes = (parsed.mistakes || []).filter(id => !OLD_SAMPLE_IDS.has(id));
+          parsed.unanswered = (parsed.unanswered || []).filter(id => !OLD_SAMPLE_IDS.has(id));
+          parsed.bookmarks = (parsed.bookmarks || []).filter(id => !OLD_SAMPLE_IDS.has(id));
+          parsed.mastered = (parsed.mastered || []).filter(id => !OLD_SAMPLE_IDS.has(id));
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+        }
+        if (!parsed.theme) parsed.theme = "dark";
+        if (!Array.isArray(parsed.reels)) parsed.reels = [];
+        if (!Array.isArray(parsed.seenStories)) parsed.seenStories = [];
+        if (!parsed.userName) parsed.userName = "";
+        if (!parsed.syncRepo) parsed.syncRepo = "priyankaeslap-ai/nika-psc-data";
+        return parsed;
+      }
+    }
+  } catch (e) {}
+  return {
+    questions: [], reels: [], mistakes: [], unanswered: [], bookmarks: [], mastered: [],
+    seenStories: [], notes: {}, reminderTime: "08:00", theme: "dark", userName: "",
+    syncRepo: "priyankaeslap-ai/nika-psc-data", lastSync: "", latestUpdate: null
+  };
+}
+
+function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+
+function applyTheme() {
+  const t = state.theme || "dark";
+  document.documentElement.setAttribute("data-theme", t);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", t === "dark" ? "#000000" : "#FFFFFF");
+  const btn = document.getElementById("themeBtn");
+  if (btn) btn.textContent = t === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
+}
+
+function toggleTheme() {
+  state.theme = (state.theme === "dark") ? "light" : "dark";
+  saveState(); applyTheme();
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  clearTimeout(window._toastT);
+  window._toastT = setTimeout(() => { t.style.display = "none"; }, 2600);
+}
+
+function getSourceQuestions(source = pFilter.source) {
+  return state.questions.filter(q => source === "ALL" || (q.source_type || "PYQ") === source);
+}
+
+function getSubjectsWithCounts(source = pFilter.source) {
+  const map = new Map();
+  getSourceQuestions(source).forEach(q => {
+    const sub = q.subject || "General";
+    map.set(sub, (map.get(sub) || 0) + 1);
+  });
+  return [...map.entries()].filter(([, c]) => c > 0).sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+function getChaptersWithCounts(subject = pFilter.subject, source = pFilter.source) {
+  const map = new Map();
+  getSourceQuestions(source)
+    .filter(q => subject === "ALL" || q.subject === subject)
+    .forEach(q => {
+      const ch = q.paper_code || q.chapter || "General";
+      map.set(ch, (map.get(ch) || 0) + 1);
+    });
+  return [...map.entries()].filter(([, c]) => c > 0).sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+function getSubjects(list = state.questions) {
+  return [...new Set(list.map(q => q.subject || "General"))].sort();
+}
+
+function switchTab(tab) {
+  if (quizTimerInterval) { clearInterval(quizTimerInterval); quizTimerInterval = null; }
+  quiz = null;
+  if (tab !== "reels") { reelsCustomQuestions = null; reelsDeckCache = []; }
+  currentTab = tab;
+  document.querySelectorAll(".nav-item").forEach(el => el.classList.remove("active"));
+  const activeNav = document.getElementById("nav-" + tab);
+  if (activeNav) activeNav.classList.add("active");
+  render();
+}
+
+function render() {
+  const main = document.getElementById("mainView");
+  if (quiz) { main.className = "main padded"; renderQuiz(main); return; }
+  if (currentTab === "reels") { main.className = "main reels-mode"; renderReels(main); return; }
+  if (currentTab === "home" || currentTab === "data") { main.className = "main"; }
+  else { main.className = "main padded"; }
+
+  if (currentTab === "home") renderHome(main);
+  else if (currentTab === "practice") renderPractice(main);
+  else if (currentTab === "bank") renderBank(main);
+  else if (currentTab === "data") renderProfile(main);
+}
+
+/* ==================== DAILY STORY SEED & ROTATION ==================== */
+function getDailySeed() {
+  const d = new Date().toISOString().slice(0, 10);
+  return [...d].reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, 7);
+}
+function seededShuffle(arr, seed) {
+  const copy = [...arr];
+  let s = seed || 1;
+  for (let i = copy.length - 1; i > 0; i--) {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+function getDailyStoryBatch(cards, batchSize = 10) {
+  if (cards.length <= batchSize) return cards;
+  const rotated = seededShuffle(cards, getDailySeed());
+  const dayIndex = Math.floor(Date.now() / 86400000);
+  const start = (dayIndex * batchSize) % rotated.length;
+  const out = rotated.slice(start, start + batchSize);
+  return out.length === batchSize ? out : out.concat(rotated.slice(0, batchSize - out.length));
+}
+function markStorySeen(key) {
+  if (!Array.isArray(state.seenStories)) state.seenStories = [];
+  if (!state.seenStories.includes(key)) { state.seenStories.push(key); saveState(); }
+}
+
+/* ==================== 1. INSTAGRAM HOME ==================== */
+function getRandomHomeTopic() {
+  const subjects = getSubjects();
+  if (!subjects.length) return null;
+  if (!window._homeTopicSubject || !subjects.includes(window._homeTopicSubject)) {
+    window._homeTopicSubject = subjects[Math.floor(Math.random() * subjects.length)];
+  }
+  const subj = window._homeTopicSubject;
+  const qCount = state.questions.filter(q => (q.subject || "General") === subj).length;
+  const reelCount = (Array.isArray(state.reels) ? state.reels : []).filter(r => (r.subject || "General") === subj).length;
+  return { subject: subj, qCount, reelCount };
+}
+
+function pickAnotherHomeTopic() {
+  const subjects = getSubjects();
+  if (subjects.length <= 1) return;
+  const others = subjects.filter(s => s !== window._homeTopicSubject);
+  window._homeTopicSubject = others[Math.floor(Math.random() * others.length)];
+  render();
+}
+
+function practiceHomeTopic(subj) {
+  pFilter.source = "ALL";
+  pFilter.subject = subj;
+  pFilter.chapter = "ALL";
+  pFilter.difficulty = "ALL";
+  const list = getFilteredPracticeQuestions();
+  if (!list.length) { switchTab("practice"); return; }
+  const picked = [...list].sort(() => Math.random() - 0.5).slice(0, Math.min(20, list.length));
+  beginQuiz(picked, "study", subj);
+}
+
+function renderHome(main) {
+  const subjects = getSubjects();
+  const storyIcons = ["⚡", "🔌", "🧲", "⚙️", "📡", "🔋", "💡", "🛠️"];
+  const seen = new Set(state.seenStories || []);
+  const hasUpdate = state.latestUpdate && state.latestUpdate.version && state.latestUpdate.version !== APP_VERSION;
+  const topic = getRandomHomeTopic();
+
+  const storyItems = [
+    { key: "daily10", label: "Daily 10", icon: "🎯", isSeen: false, onClick: "startDaily10()" },
+    { key: "repeated", label: "Repeated", icon: "🔥", isSeen: seen.has("repeated"), onClick: "openRepeatedStory()" },
+    ...subjects.map((s, i) => ({
+      key: "sub:" + s,
+      label: s,
+      icon: storyIcons[i % storyIcons.length],
+      isSeen: seen.has("sub:" + s),
+      onClick: `openSubjectStory('${escapeHtml(s).replace(/'/g, "\\'")}')`
+    }))
+  ];
+
+  const orderedStories = [
+    ...storyItems.filter(it => !it.isSeen),
+    ...storyItems.filter(it => it.isSeen)
+  ];
+
+  main.innerHTML = `
+    <div class="stories-bar">
+      ${orderedStories.map(it => `
+        <button class="story-item" onclick="${it.onClick}">
+          <div class="story-ring ${it.isSeen ? 'seen' : ''}"><div class="story-inner">${it.icon}</div></div>
+          <span class="story-label">${escapeHtml(it.label)}</span>
+        </button>
+      `).join("")}
+    </div>
+
+    ${hasUpdate ? `
+      <div class="feed-pad" style="padding-bottom:0;">
+        <div class="card" style="border-color:var(--primary); display:flex; align-items:center; justify-content:space-between; gap:10px;">
+          <div>
+            <div style="font-size:13.5px; font-weight:800;">Update v${escapeHtml(state.latestUpdate.version)} available</div>
+            <div class="muted">${escapeHtml(state.latestUpdate.notes || "Tap to download")}</div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="openUpdateLink()">Update</button>
+        </div>
+      </div>
+    ` : ""}
+
+    <div class="ig-post">
+      <div class="ig-post-head">
+        <div class="ig-post-user">
+          <div class="ig-mini-av">${escapeHtml((state.userName || "N").charAt(0).toUpperCase())}</div>
+          <span>${escapeHtml(state.userName || "NiKa Learner")}</span>
+        </div>
+        <span class="muted" style="font-size:11.5px;">v${APP_VERSION}</span>
+      </div>
+      <div class="stat-strip">
+        <div class="stat-box" onclick="switchTab('practice')">
+          <div class="stat-num">${state.questions.length}</div>
+          <div class="stat-lbl">Questions</div>
+        </div>
+        <div class="stat-box" onclick="switchTab('reels')">
+          <div class="stat-num" style="color:var(--success);">${state.mastered.length}</div>
+          <div class="stat-lbl">Mastered</div>
+        </div>
+        <div class="stat-box" onclick="bankSubTab='mistakes'; switchTab('bank')">
+          <div class="stat-num" style="color:var(--danger);">${state.mistakes.length}</div>
+          <div class="stat-lbl">Mistakes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Compact Daily 10 Box -->
+    <div class="feed-pad" style="padding-bottom:6px;">
+      <div class="card" style="margin-bottom:0; padding:11px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px;">
+        <div style="display:flex; align-items:center; gap:10px; min-width:0;">
+          <span style="font-size:18px;">🎯</span>
+          <div style="min-width:0;">
+            <div style="font-size:14px; font-weight:800;">Daily 10 Quiz</div>
+            <div class="muted" style="font-size:11.5px;">Quick mixed revision</div>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="startDaily10()">Start</button>
+      </div>
+    </div>
+
+    <!-- Random Topic Spotlight -->
+    ${topic ? `
+      <div class="feed-pad" style="padding-top:6px;">
+        <div class="card" style="background:linear-gradient(155deg, rgba(0,149,246,0.14) 0%, var(--card) 75%); border-color:rgba(0,149,246,0.35); padding:18px 16px;">
+          <div class="row-between" style="margin-bottom:8px;">
+            <span class="badge badge-blue">✨ Today's Topic</span>
+            ${subjects.length > 1 ? `<button style="background:none; border:none; color:var(--muted); font-size:11.5px; font-weight:700; cursor:pointer;" onclick="pickAnotherHomeTopic()">↻ Next Topic</button>` : ""}
+          </div>
+          <div style="font-size:21px; font-weight:800; line-height:1.25; margin-bottom:6px; color:var(--text);">
+            ${escapeHtml(topic.subject)}
+          </div>
+          <div class="muted" style="font-size:12.5px; margin-bottom:14px;">
+            ${topic.qCount} Questions${topic.reelCount ? ` • ${topic.reelCount} Reels` : ""}
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <button class="btn btn-primary" onclick="practiceHomeTopic('${escapeHtml(topic.subject).replace(/'/g, "\\'")}')">Practice</button>
+            <button class="btn btn-secondary" onclick="openSubjectStory('${escapeHtml(topic.subject).replace(/'/g, "\\'")}')">View Story</button>
+          </div>
+        </div>
+      </div>
+    ` : `
+      <div class="feed-pad">
+        <div class="card" style="text-align:center;">
+          <p class="muted" style="margin:0 0 10px 0;">No questions loaded yet. Sync from Profile!</p>
+          <button class="btn btn-primary btn-sm" onclick="switchTab('data')">🔄 Go to Profile & Sync</button>
+        </div>
+      </div>
+    `}
+
+    <div class="copyright-footer">© NIKA JANAKI</div>
+  `;
+}
+
+/* ==================== STORY VIEWER ==================== */
+function openSubjectStory(subject) {
+  const prev = reelsSubjectFilter;
+  reelsSubjectFilter = subject;
+  const deck = getDailyStoryBatch(buildConceptDeck(), 10);
+  reelsSubjectFilter = prev;
+  if (!deck.length) { showToast("No concepts for " + subject); return; }
+  activeStoryKey = "sub:" + subject;
+  launchStory(subject, deck);
+}
+function openRepeatedStory() {
+  const prev = reelsSortRepeated;
+  reelsSortRepeated = true;
+  const deck = getDailyStoryBatch(buildConceptDeck(), 10);
+  reelsSortRepeated = prev;
+  if (!deck.length) { showToast("Sync or import questions first!"); return; }
+  activeStoryKey = "repeated";
+  launchStory("🔥 Most Repeated (Daily 10)", deck);
+}
+function launchStory(title, cards) {
+  storyCards = cards; storyIdx = 0;
+  document.getElementById("storyTitle").textContent = title;
+  document.getElementById("storyViewer").style.display = "flex";
+  renderStorySlide();
+}
+function renderStorySlide() {
+  const row = document.getElementById("storyProgressRow");
+  row.innerHTML = storyCards.map((_, i) => `
+    <div class="story-bar ${i < storyIdx ? 'done' : i === storyIdx ? 'active' : ''}">
+      <div class="story-bar-fill"></div>
+    </div>
+  `).join("");
+  const c = storyCards[storyIdx];
+  document.getElementById("storyContent").innerHTML = `
+    <div style="font-size:12px; color:#A8A8A8; margin-bottom:12px; font-weight:700;">
+      ${escapeHtml(c.subject)} • ${storyIdx + 1}/${storyCards.length} ${c.count > 1 ? `• 🔥 ${c.count}x` : ""}
+    </div>
+    <p class="reel-matter">${escapeHtml(c.matter || c.detail || "")}</p>
+    ${c.subMatter ? `<p class="reel-sub-matter">${escapeHtml(c.subMatter)}</p>` : ""}
+  `;
+  if (storyIdx === storyCards.length - 1 && activeStoryKey) markStorySeen(activeStoryKey);
+}
+function stepStory(delta) {
+  const next = storyIdx + delta;
+  if (next < 0) return;
+  if (next >= storyCards.length) {
+    if (activeStoryKey) markStorySeen(activeStoryKey);
+    closeStory();
+    if (currentTab === "home") render();
+    return;
+  }
+  storyIdx = next;
+  renderStorySlide();
+}
+function closeStory() {
+  document.getElementById("storyViewer").style.display = "none";
+  if (currentTab === "home") render();
+}
+
+async function saveDailyReminder() {
+  const val = document.getElementById("reminderTimeInput").value || "08:00";
+  state.reminderTime = val; saveState();
+  const [hour, minute] = val.split(":").map(Number);
+  try {
+    const LN = window.Capacitor?.Plugins?.LocalNotifications;
+    if (LN) {
+      const perm = await LN.requestPermissions();
+      if (perm.display !== "granted") { showToast("Allow notification permission in Settings"); return; }
+      await LN.cancel({ notifications: [{ id: 1001 }] });
+      await LN.schedule({
+        notifications: [{
+          id: 1001, title: "NiKa PSC TECHNICAL: Daily 10 Ready!",
+          body: "Your 10 daily PSC practice questions are waiting.",
+          schedule: { on: { hour, minute }, allowWhileIdle: true }
+        }]
+      });
+      showToast("Daily alert set for " + val); return;
+    }
+  } catch (e) {}
+  showToast("Reminder saved for " + val);
+}
+function triggerDailyNotificationDemo() { if (confirm("Start your Daily 10 Study Mode session now?")) startDaily10(); }
+function startDaily10() {
+  const shuffled = [...state.questions].sort(() => Math.random() - 0.5).slice(0, 10);
+  if (!shuffled.length) { showToast("Sync or import JSON in Profile first."); switchTab("data"); return; }
+  beginQuiz(shuffled, "study", "Daily 10");
+}
+
+/* ==================== 2. PRACTICE (DYNAMIC SOURCE & SUBJECT COUNTS) ==================== */
+let pFilter = { source: "ALL", subject: "ALL", chapter: "ALL", difficulty: "ALL", count: 20, mode: "study" };
+
+function getBaseFilteredWithoutDiff() {
+  return getSourceQuestions(pFilter.source).filter(q =>
+    (pFilter.subject === "ALL" || q.subject === pFilter.subject) &&
+    (pFilter.chapter === "ALL" || (q.paper_code || q.chapter) === pFilter.chapter)
+  );
+}
+function getFilteredPracticeQuestions() {
+  return getBaseFilteredWithoutDiff().filter(q => pFilter.difficulty === "ALL" || (q.difficulty || "Moderate") === pFilter.difficulty);
+}
+
+function renderPractice(main) {
+  const sourceTotal = getSourceQuestions(pFilter.source).length;
+  const allTotal = state.questions.length;
+  const pyqTotal = getSourceQuestions("PYQ").length;
+  const tbTotal = getSourceQuestions("Textbook").length;
+
+  const subjectsWithCounts = getSubjectsWithCounts(pFilter.source);
+  const chaptersWithCounts = getChaptersWithCounts(pFilter.subject, pFilter.source);
+
+  const baseList = getBaseFilteredWithoutDiff();
+  const diffCounts = {
+    ALL: baseList.length,
+    Easy: baseList.filter(q => (q.difficulty || "Moderate") === "Easy").length,
+    Moderate: baseList.filter(q => (q.difficulty || "Moderate") === "Moderate").length,
+    Hard: baseList.filter(q => (q.difficulty || "Moderate") === "Hard").length
+  };
+  const matching = getFilteredPracticeQuestions();
+
+  const sourceLabel = pFilter.source === "ALL" ? `All Subjects (${allTotal})` : `${pFilter.source} Total (${sourceTotal})`;
+
+  main.innerHTML = `
+    <div class="card">
+      <h3 style="margin:0 0 12px 0; font-size:15px;">Practice Filter</h3>
+      <div class="field">
+        <span class="label">Source</span>
+        <div class="chip-row">
+          <button class="chip ${pFilter.source==='ALL'?'active':''}" onclick="pFilter.source='ALL'; pFilter.subject='ALL'; pFilter.chapter='ALL'; render();">ALL (${allTotal})</button>
+          <button class="chip ${pFilter.source==='PYQ'?'active':''}" onclick="pFilter.source='PYQ'; pFilter.subject='ALL'; pFilter.chapter='ALL'; render();">PYQ (${pyqTotal})</button>
+          <button class="chip ${pFilter.source==='Textbook'?'active':''}" onclick="pFilter.source='Textbook'; pFilter.subject='ALL'; pFilter.chapter='ALL'; render();">Textbook (${tbTotal})</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="label">Subject</span>
+        <select onchange="pFilter.subject=this.value; pFilter.chapter='ALL'; render();">
+          <option value="ALL">${escapeHtml(sourceLabel)}</option>
+          ${subjectsWithCounts.map(([s, n]) => `<option value="${escapeHtml(s)}" ${pFilter.subject===s?'selected':''}>${escapeHtml(s)} (${n})</option>`).join("")}
+        </select>
+      </div>
+      <div class="field">
+        <span class="label">Paper / Chapter</span>
+        <select onchange="pFilter.chapter=this.value; render();">
+          <option value="ALL">All Papers & Chapters (${baseList.length})</option>
+          ${chaptersWithCounts.map(([c, n]) => `<option value="${escapeHtml(c)}" ${pFilter.chapter===c?'selected':''}>${escapeHtml(c)} (${n})</option>`).join("")}
+        </select>
+      </div>
+      <div class="field">
+        <span class="label">Difficulty</span>
+        <div class="chip-row">
+          ${["ALL", "Easy", "Moderate", "Hard"].map(d => `<button class="chip ${pFilter.difficulty===d?'active':''}" onclick="pFilter.difficulty='${d}'; render();">${d} (${diffCounts[d]})</button>`).join("")}
+        </div>
+      </div>
+      <div class="field">
+        <span class="label">Questions (Available: ${matching.length})</span>
+        <div class="chip-row" style="margin-bottom:8px;">
+          ${[10, 20, 50, 100].map(n => `<button class="chip ${pFilter.count===n?'active':''}" onclick="pFilter.count=${n}; render();">${n}</button>`).join("")}
+        </div>
+        <input type="number" min="1" max="500" value="${pFilter.count}" onchange="pFilter.count=Math.max(1, parseInt(this.value)||10); render();" />
+      </div>
+      <div class="field">
+        <span class="label">Mode</span>
+        <div class="chip-row">
+          <button class="chip ${pFilter.mode==='study'?'active':''}" onclick="pFilter.mode='study'; render();">Study Mode</button>
+          <button class="chip ${pFilter.mode==='exam'?'active':''}" onclick="pFilter.mode='exam'; render();">Exam Mode (-0.33)</button>
+        </div>
+      </div>
+      <button class="btn btn-primary" ${matching.length===0?'disabled':''} onclick="launchCustomPractice()">
+        Start Practice (${Math.min(pFilter.count, matching.length)} Qs)
+      </button>
+    </div>
+  `;
+}
+
+function launchCustomPractice() {
+  const list = getFilteredPracticeQuestions();
+  if (!list.length) return;
+  const picked = [...list].sort(() => Math.random() - 0.5).slice(0, pFilter.count);
+  beginQuiz(picked, pFilter.mode, pFilter.subject === "ALL" ? "Practice" : pFilter.subject);
+}
+
+/* ==================== QUIZ ENGINE ==================== */
+function beginQuiz(questions, mode, title) {
+  quiz = { title, mode, questions, idx: 0, answers: {}, finished: false, secondsLeft: questions.length * 45 };
+  if (quizTimerInterval) clearInterval(quizTimerInterval);
+  if (mode === "exam") {
+    quizTimerInterval = setInterval(() => {
+      if (!quiz || quiz.finished) { clearInterval(quizTimerInterval); return; }
+      quiz.secondsLeft--;
+      const el = document.getElementById("examTimer");
+      if (el) el.textContent = formatTime(quiz.secondsLeft);
+      if (quiz.secondsLeft <= 0) finishExam();
+    }, 1000);
+  }
+  render();
+}
+function formatTime(sec) {
+  const m = Math.floor(Math.max(0, sec) / 60), s = Math.max(0, sec) % 60;
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+
+function renderQuiz(main) {
+  if (quiz.finished) { renderExamResult(main); return; }
+  const q = quiz.questions[quiz.idx];
+  const userAns = quiz.answers[quiz.idx];
+  const isStudyRevealed = quiz.mode === "study" && userAns !== undefined;
+  const isBookmarked = state.bookmarks.includes(q.id);
+  const diffClass = q.difficulty === "Easy" ? "badge-easy" : q.difficulty === "Hard" ? "badge-hard" : "badge-mod";
+
+  main.innerHTML = `
+    <div class="quiz-header">
+      <button class="btn btn-secondary btn-sm" onclick="exitQuiz()">← Exit</button>
+      <span style="font-size:13px; font-weight:700;">${quiz.idx + 1} / ${quiz.questions.length}</span>
+      ${quiz.mode === "exam" ? `<span id="examTimer" class="badge badge-hard">${formatTime(quiz.secondsLeft)}</span>` : `<span class="badge badge-blue">Study</span>`}
+    </div>
+
+    <div class="card">
+      <div class="row-between">
+        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+          <span class="badge badge-blue">${escapeHtml(q.subject || "General")}</span>
+          <span class="badge ${diffClass}">${escapeHtml(q.difficulty || "Moderate")}</span>
+          ${(q.repeat_count && q.repeat_count > 1) ? `<span class="badge badge-mod">🔥 Repeated ${q.repeat_count}x</span>` : ""}
+        </div>
+        <button class="btn btn-secondary btn-sm" onclick="toggleBookmark('${q.id}'); render();">${isBookmarked ? "★" : "☆"}</button>
+      </div>
+
+      <div class="q-text">${escapeHtml(q.question)}</div>
+      ${q.svg ? `<div class="q-diagram">${q.svg}</div>` : (q.image ? `<div class="q-diagram"><img src="${q.image}" alt="Circuit Diagram" /></div>` : "")}
+
+      ${["A", "B", "C", "D"].map(key => {
+        let cls = "";
+        if (quiz.mode === "exam") { if (userAns === key) cls = "selected"; }
+        else if (isStudyRevealed) {
+          if (key === q.correct_answer) cls = "correct";
+          else if (userAns === key) cls = "wrong";
+        }
+        return `<button class="opt-btn ${cls}" ${isStudyRevealed ? "disabled" : ""} onclick="selectOption('${key}')">
+          <span class="opt-key">${key}</span><span>${escapeHtml(q.options[key] || "")}</span>
+        </button>`;
+      }).join("")}
+
+      ${!isStudyRevealed ? `<button class="btn btn-warn" style="margin-top:4px;" onclick="selectOption('SKIP')">Skip / Don't Know</button>` : ""}
+
+      ${isStudyRevealed ? `
+        <div class="exp-box">
+          <div style="font-size:11px; font-weight:800; color:var(--primary); margin-bottom:7px;">EXPLANATION</div>
+          ${["A", "B", "C", "D"].map(k => `
+            <div class="exp-item ${k === q.correct_answer ? 'is-correct' : ''}">
+              <strong>${k}${k === q.correct_answer ? ' ✓' : ''}:</strong> ${escapeHtml((q.explanations && q.explanations[k]) || "—")}
+            </div>
+          `).join("")}
+          <div style="margin-top:9px;">
+            <textarea id="quizNoteBox" rows="2" placeholder="Add short note...">${escapeHtml(state.notes[q.id] || "")}</textarea>
+            <button class="btn btn-secondary btn-sm" style="margin-top:6px;" onclick="saveQuizNote('${q.id}')">Save Note</button>
+          </div>
+        </div>
+      ` : ""}
+    </div>
+
+    <div style="display:flex; gap:10px;">
+      <button class="btn btn-secondary" ${quiz.idx===0?'disabled':''} onclick="quiz.idx--; render();">Previous</button>
+      ${quiz.idx < quiz.questions.length - 1
+        ? `<button class="btn btn-primary" onclick="quiz.idx++; render();">Next →</button>`
+        : `<button class="btn btn-primary" onclick="finishExam()">Finish</button>`}
+    </div>
+  `;
+}
+
+function selectOption(choice) {
+  const q = quiz.questions[quiz.idx];
+  quiz.answers[quiz.idx] = choice;
+  if (quiz.mode === "study") recordQuestionOutcome(q, choice);
+  else if (choice === "SKIP") { recordQuestionOutcome(q, "SKIP"); showToast("Saved to Unanswered"); }
+  render();
+}
+function recordQuestionOutcome(q, choice) {
+  if (choice === "SKIP" || !choice) {
+    if (!state.unanswered.includes(q.id)) state.unanswered.push(q.id);
+  } else if (choice === q.correct_answer) {
+    state.unanswered = state.unanswered.filter(id => id !== q.id);
+    state.mistakes = state.mistakes.filter(id => id !== q.id);
+    if (!state.mastered.includes(q.id)) state.mastered.push(q.id);
+  } else {
+    state.unanswered = state.unanswered.filter(id => id !== q.id);
+    if (!state.mistakes.includes(q.id)) state.mistakes.push(q.id);
+  }
+  saveState();
+}
+function saveQuizNote(qId) {
+  const val = document.getElementById("quizNoteBox").value.trim();
+  if (val) state.notes[qId] = val; else delete state.notes[qId];
+  saveState(); showToast("Note saved!");
+}
+function finishExam() {
+  if (quizTimerInterval) { clearInterval(quizTimerInterval); quizTimerInterval = null; }
+  if (quiz.mode === "exam") quiz.questions.forEach((q, i) => recordQuestionOutcome(q, quiz.answers[i] || "SKIP"));
+  quiz.finished = true; render();
+}
+function renderExamResult(main) {
+  let correct = 0, wrong = 0, skipped = 0;
+  quiz.questions.forEach((q, i) => {
+    const a = quiz.answers[i];
+    if (!a || a === "SKIP") skipped++; else if (a === q.correct_answer) correct++; else wrong++;
+  });
+  const score = (correct - wrong * (1 / 3)).toFixed(2);
+  main.innerHTML = `
+    <div class="card">
+      <div style="font-size:17px; font-weight:800; margin-bottom:4px;">${quiz.title} Complete</div>
+      <div style="font-size:14px; margin-bottom:8px;">Net Score (-0.33): <strong style="color:var(--primary); font-size:18px;">${score} / ${quiz.questions.length}</strong></div>
+      <div style="display:flex; gap:12px; font-size:12.5px; font-weight:700;">
+        <span style="color:var(--success);">✓ Right: ${correct}</span>
+        <span style="color:var(--danger);">✕ Wrong: ${wrong}</span>
+        <span style="color:var(--warn);">— Skipped: ${skipped}</span>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="margin-bottom:12px;" onclick="exitQuiz()">Back to App</button>
+    ${quiz.questions.map((q, i) => {
+      const a = quiz.answers[i] || "SKIP";
+      const status = a === q.correct_answer ? "Correct" : a === "SKIP" ? "Unanswered" : "Wrong (" + a + ")";
+      const badgeCls = a === q.correct_answer ? "badge-easy" : a === "SKIP" ? "badge-mod" : "badge-hard";
+      return `<div class="card">
+        <div class="row-between" style="margin-bottom:6px;"><strong>Q${i + 1}</strong><span class="badge ${badgeCls}">${status}</span></div>
+        <div style="font-weight:700; font-size:14px; margin-bottom:8px;">${escapeHtml(q.question)}</div>
+        ${["A", "B", "C", "D"].map(k => `<div class="exp-item ${k === q.correct_answer ? 'is-correct' : ''}"><strong>${k}:</strong> ${escapeHtml(q.options[k])} — <span class="muted">${escapeHtml((q.explanations && q.explanations[k]) || "")}</span></div>`).join("")}
+      </div>`;
+    }).join("")}
+  `;
+}
+function exitQuiz() { if (quizTimerInterval) { clearInterval(quizTimerInterval); quizTimerInterval = null; } quiz = null; render(); }
+function toggleBookmark(qId) {
+  if (state.bookmarks.includes(qId)) state.bookmarks = state.bookmarks.filter(id => id !== qId);
+  else state.bookmarks.push(qId);
+  saveState();
+}
+function toggleMastered(qId) {
+  if (state.mastered.includes(qId)) state.mastered = state.mastered.filter(id => id !== qId);
+  else state.mastered.push(qId);
+  saveState();
+}
+
+/* ==================== 3. TRUE INSTAGRAM REELS ==================== */
+function buildConceptDeck() {
+  if (Array.isArray(state.reels) && state.reels.length > 0 && !reelsCustomQuestions) {
+    const dedicated = [];
+    state.reels.forEach((r, idx) => {
+      if (reelsSubjectFilter !== "ALL" && r.subject !== reelsSubjectFilter) return;
+      dedicated.push({
+        qId: r.id || ("reel_" + idx),
+        subject: r.subject || "General",
+        matter: r.matter || r.meaning || r.content || r.detail || "",
+        subMatter: r.exam_link || "",
+        count: r.count || 1,
+        sourceQuestion: r.sourceQuestion || ""
+      });
+    });
+    if (dedicated.length > 0) {
+      if (reelsSortRepeated) dedicated.sort((a, b) => (b.count || 1) - (a.count || 1));
+      return dedicated;
+    }
+  }
+  const sourceQuestions = reelsCustomQuestions || state.questions.filter(q => reelsSubjectFilter === "ALL" || q.subject === reelsSubjectFilter);
+  const deck = [];
+  sourceQuestions.forEach(q => {
+    const ansKey = q.correct_answer || "A";
+    const exp = (q.explanations && q.explanations[ansKey]) ? String(q.explanations[ansKey]).replace(/^Correct!\s*/i, "").trim() : "";
+    if (exp) {
+      deck.push({
+        qId: q.id, subject: q.subject || "General", matter: exp, subMatter: "",
+        count: q.repeat_count || 1, sourceQuestion: q.question
+      });
+    }
+  });
+  if (reelsSortRepeated) deck.sort((a, b) => (b.count || 1) - (a.count || 1));
+  return deck;
+}
+
+function getActiveDeck() {
+  if (!reelsDeckCache || reelsDeckCache.length === 0) reelsDeckCache = buildConceptDeck();
+  return reelsDeckCache;
+}
+
+function toggleRepeatedSort() {
+  reelsSortRepeated = !reelsSortRepeated; reelsDeckCache = []; reelIdx = 0; showSourceQ = false;
+  render(); showToast(reelsSortRepeated ? "🔥 Most Repeated First" : "Normal Order");
+}
+
+function renderReels(main) {
+  const subjects = getSubjects();
+  const list = getActiveDeck();
+  if (reelIdx >= list.length) reelIdx = 0;
+  if (reelIdx < 0) reelIdx = 0;
+
+  main.innerHTML = `
+    <div class="reels-stage" id="reelsStage">
+      <div class="ig-reels-top">
+        <select style="flex:1;" onchange="reelsCustomQuestions=null; reelsSubjectFilter=this.value; reelsDeckCache=[]; reelIdx=0; showSourceQ=false; render();">
+          <option value="ALL">Reels • All (${list.length})</option>
+          ${subjects.map(s => `<option value="${escapeHtml(s)}" ${reelsSubjectFilter===s && !reelsCustomQuestions?'selected':''}>${escapeHtml(s)}</option>`).join("")}
+        </select>
+        <button class="ig-pill-btn ${reelsSortRepeated ? 'active' : ''}" onclick="toggleRepeatedSort()">🔥 Top</button>
+      </div>
+      <div id="heartPop" class="heart-pop">❤️</div>
+      ${list.length === 0 ? `<div class="muted" style="text-align:center; margin:auto; padding:20px;">No Reels yet. Tap Sync in Profile!</div>` : buildInstagramReelHtml(list[reelIdx], reelIdx, list.length)}
+    </div>
+  `;
+  if (list.length > 0) attachReelGestures();
+}
+
+function buildInstagramReelHtml(card, idx, total) {
+  const isLiked = state.mastered.includes(card.qId);
+  const isSaved = state.bookmarks.includes(card.qId);
+  const note = state.notes[card.qId] || "";
+
+  return `
+    <div class="reel-slide" id="reelSlide">
+      <div class="reel-meta-line">
+        <span class="reel-subj-tag">${escapeHtml(card.subject)} • ${idx + 1}/${total}</span>
+        ${card.count > 1 ? `<span class="badge badge-mod">🔥 Repeated ${card.count}x</span>` : ""}
+      </div>
+      <p class="reel-matter">${escapeHtml(card.matter || "")}</p>
+      ${card.subMatter ? `<p class="reel-sub-matter">${escapeHtml(card.subMatter)}</p>` : ""}
+      ${showSourceQ && card.sourceQuestion ? `<div class="reel-q-pop">${escapeHtml(card.sourceQuestion)}</div>` : ""}
+      ${note ? `<div class="reel-note-pop"><strong>Note:</strong> ${escapeHtml(note)}</div>` : ""}
+    </div>
+
+    <div class="ig-reel-rail">
+      <button class="rail-btn ${isLiked ? 'liked' : ''}" onclick="toggleMastered('${card.qId}'); render();">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        <span>${isLiked ? "Done" : "Master"}</span>
+      </button>
+      <button class="rail-btn" onclick="openNoteModal('${card.qId}')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        <span>Note</span>
+      </button>
+      <button class="rail-btn ${isSaved ? 'saved' : ''}" onclick="toggleBookmark('${card.qId}'); render();">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+        <span>${isSaved ? "Saved" : "Save"}</span>
+      </button>
+      ${card.sourceQuestion ? `
+        <button class="rail-btn" onclick="showSourceQ=!showSourceQ; render();">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          <span>${showSourceQ ? "Hide Q" : "Show Q"}</span>
+        </button>
+      ` : ""}
+      <button class="rail-btn" onclick="shuffleReels()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+        <span>Shuffle</span>
+      </button>
+    </div>
+  `;
+}
+
+let lastTapTime = 0;
+function attachReelGestures() {
+  const stage = document.getElementById("reelsStage");
+  const slide = document.getElementById("reelSlide");
+  if (!stage || !slide) return;
+  let startX = 0, startY = 0, dx = 0, dy = 0, dragging = false;
+
+  stage.ontouchstart = (e) => {
+    if (e.target.closest("button") || e.target.closest("select")) return;
+    const now = Date.now();
+    if (now - lastTapTime < 280) {
+      const list = getActiveDeck();
+      if (list[reelIdx]) {
+        if (!state.mastered.includes(list[reelIdx].qId)) { state.mastered.push(list[reelIdx].qId); saveState(); }
+        const hp = document.getElementById("heartPop");
+        if (hp) { hp.classList.add("show"); setTimeout(() => { hp.classList.remove("show"); render(); }, 450); }
+      }
+      lastTapTime = 0; return;
+    }
+    lastTapTime = now;
+    const t = e.touches[0];
+    startX = t.clientX; startY = t.clientY; dx = 0; dy = 0; dragging = true;
+    slide.style.transition = "none";
+  };
+
+  stage.ontouchmove = (e) => {
+    if (!dragging) return;
+    const t = e.touches[0];
+    dx = t.clientX - startX; dy = t.clientY - startY;
+    if (Math.abs(dy) >= Math.abs(dx)) {
+      slide.style.transform = `translateY(${dy}px)`;
+      slide.style.opacity = String(Math.max(0.35, 1 - Math.abs(dy) / 360));
+    } else {
+      slide.style.transform = `translateX(${dx}px)`;
+      slide.style.opacity = String(Math.max(0.35, 1 - Math.abs(dx) / 360));
+    }
+  };
+
+  stage.ontouchend = () => {
+    if (!dragging) return;
+    dragging = false;
+    slide.style.transition = "transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease";
+    const threshold = 48;
+    if (Math.abs(dy) >= Math.abs(dx) && Math.abs(dy) > threshold) animateReelStep(dy < 0 ? 1 : -1, dy < 0 ? "up" : "down");
+    else if (Math.abs(dx) > threshold) animateReelStep(dx < 0 ? 1 : -1, dx < 0 ? "left" : "right");
+    else { slide.style.transform = "translate(0,0)"; slide.style.opacity = "1"; }
+  };
+}
+
+function animateReelStep(delta, dir) {
+  const list = getActiveDeck();
+  if (!list.length) return;
+  const slide = document.getElementById("reelSlide");
+  if (!slide) return;
+  slide.style.transition = "transform 0.18s ease-in, opacity 0.16s ease-in";
+  if (dir === "up") slide.style.transform = "translateY(-100%)";
+  else if (dir === "down") slide.style.transform = "translateY(100%)";
+  else if (dir === "left") slide.style.transform = "translateX(-100%)";
+  else slide.style.transform = "translateX(100%)";
+  slide.style.opacity = "0";
+  setTimeout(() => { reelIdx = (reelIdx + delta + list.length) % list.length; showSourceQ = false; render(); }, 165);
+}
+
+function shuffleReels() {
+  reelsDeckCache = [...getActiveDeck()].sort(() => Math.random() - 0.5);
+  reelIdx = 0; showSourceQ = false; render(); showToast("Reels shuffled!");
+}
+
+function openNoteModal(qId) {
+  activeNoteQuestionId = qId;
+  document.getElementById("modalNoteInput").value = state.notes[qId] || "";
+  document.getElementById("noteModal").style.display = "flex";
+}
+function closeNoteModal() { document.getElementById("noteModal").style.display = "none"; }
+function saveModalNote() {
+  if (!activeNoteQuestionId) return;
+  const val = document.getElementById("modalNoteInput").value.trim();
+  if (val) state.notes[activeNoteQuestionId] = val; else delete state.notes[activeNoteQuestionId];
+  saveState(); closeNoteModal(); render(); showToast("Note saved!");
+}
+
+/* ==================== 4. BANK / SAVED ==================== */
+function renderBank(main) {
+  const idList = bankSubTab === "unanswered" ? state.unanswered : bankSubTab === "mistakes" ? state.mistakes : state.bookmarks;
+  const allInTab = state.questions.filter(q => idList.includes(q.id));
+  const subjectsInTab = getSubjects(allInTab);
+  const filtered = allInTab.filter(q => bankSubjectFilter === "ALL" || q.subject === bankSubjectFilter);
+
+  main.innerHTML = `
+    <div class="seg-tabs">
+      <button class="seg-btn ${bankSubTab==='unanswered'?'active':''}" onclick="bankSubTab='unanswered'; bankSubjectFilter='ALL'; render();">Unanswered (${state.unanswered.length})</button>
+      <button class="seg-btn ${bankSubTab==='mistakes'?'active':''}" onclick="bankSubTab='mistakes'; bankSubjectFilter='ALL'; render();">Mistakes (${state.mistakes.length})</button>
+      <button class="seg-btn ${bankSubTab==='bookmarks'?'active':''}" onclick="bankSubTab='bookmarks'; bankSubjectFilter='ALL'; render();">Saved (${state.bookmarks.length})</button>
+    </div>
+
+    <div class="card">
+      <div class="field" style="margin-bottom:10px;">
+        <select onchange="bankSubjectFilter=this.value; render();">
+          <option value="ALL">All Subjects (${allInTab.length})</option>
+          ${subjectsInTab.map(s => `<option value="${escapeHtml(s)}" ${bankSubjectFilter===s?'selected':''}>${escapeHtml(s)}</option>`).join("")}
+        </select>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn btn-primary" ${filtered.length===0?'disabled':''} onclick="practiceBankFiltered()">Practice (${filtered.length})</button>
+        <button class="btn btn-secondary" ${filtered.length===0?'disabled':''} onclick="reelsBankFiltered()">Reels</button>
+      </div>
+    </div>
+
+    ${filtered.length === 0 ? `<div class="muted" style="text-align:center; padding:30px 10px;">No items here yet.</div>` : filtered.map(q => `
+      <div class="card" style="padding:12px;">
+        <div class="row-between" style="margin-bottom:4px;">
+          <span class="badge badge-blue">${escapeHtml(q.subject)}</span>
+          <span class="muted" style="font-size:11px;">${escapeHtml(q.paper_code || "")}</span>
+        </div>
+        <div style="font-size:13.5px; font-weight:600; line-height:1.4;">${escapeHtml(q.question)}</div>
+      </div>
+    `).join("")}
+  `;
+}
+function getBankFiltered() {
+  const idList = bankSubTab === "unanswered" ? state.unanswered : bankSubTab === "mistakes" ? state.mistakes : state.bookmarks;
+  return state.questions.filter(q => idList.includes(q.id) && (bankSubjectFilter === "ALL" || q.subject === bankSubjectFilter));
+}
+function practiceBankFiltered() { const l = getBankFiltered(); if (l.length) beginQuiz(l, "study", "Revision"); }
+function reelsBankFiltered() {
+  const l = getBankFiltered(); if (!l.length) return;
+  reelsCustomQuestions = l; reelsDeckCache = []; reelIdx = 0; showSourceQ = false;
+  currentTab = "reels";
+  document.querySelectorAll(".nav-item").forEach(el => el.classList.remove("active"));
+  document.getElementById("nav-reels").classList.add("active");
+  render();
+}
+
+/* ==================== 5. INSTAGRAM PROFILE + AUTO-SYNC + OTA CHECK ==================== */
+function renderProfile(main) {
+  const displayName = state.userName || "Guest Learner";
+  const initial = displayName.trim().charAt(0).toUpperCase() || "N";
+  const info = state.latestUpdate;
+  const hasUpdate = info && info.version && info.version !== APP_VERSION;
+
+  main.innerHTML = `
+    <div class="ig-prof-top">
+      <div class="ig-prof-av"><div class="ig-prof-av-inner">${escapeHtml(initial)}</div></div>
+      <div class="ig-prof-stats">
+        <div onclick="switchTab('practice')"><div class="ig-prof-num">${state.questions.length}</div><div class="ig-prof-lbl">Questions</div></div>
+        <div onclick="switchTab('reels')"><div class="ig-prof-num">${state.mastered.length}</div><div class="ig-prof-lbl">Mastered</div></div>
+        <div onclick="bankSubTab='mistakes'; switchTab('bank')"><div class="ig-prof-num">${state.mistakes.length}</div><div class="ig-prof-lbl">Mistakes</div></div>
+      </div>
+    </div>
+
+    <div class="ig-prof-bio">
+      <div style="font-weight:800; font-size:15px;">${escapeHtml(displayName)}</div>
+      <div class="muted" style="font-size:12.5px;">NiKa PSC TECHNICAL • v${APP_VERSION}</div>
+      ${state.lastSync ? `<div class="muted" style="font-size:11px; margin-top:2px;">Last synced: ${escapeHtml(state.lastSync)}</div>` : ""}
+    </div>
+
+    ${(!state.userName || editingProfile) ? `
+      <div class="feed-pad" style="padding-top:0;">
+        <div class="card">
+          <span class="label">Enter Your Name</span>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="profileNameInput" value="${escapeHtml(state.userName)}" placeholder="Your Name" style="flex:1;" />
+            <button class="btn btn-primary btn-sm" onclick="saveProfileName()">Save</button>
+          </div>
+        </div>
+      </div>
+    ` : `
+      <div class="ig-prof-btns">
+        <button class="btn btn-secondary btn-sm" style="width:100%;" onclick="editingProfile=true; render();">Edit Profile</button>
+        <button class="btn btn-primary btn-sm" style="width:100%;" ${isSyncing ? "disabled" : ""} onclick="syncFromGitHub()">
+          ${isSyncing ? "⏳ Syncing..." : "🔄 Sync Questions"}
+        </button>
+      </div>
+    `}
+
+    <div class="feed-pad" style="border-top:1px solid var(--border); padding-top:14px;">
+      <div class="card">
+        <div class="row-between" style="margin-bottom:10px;">
+          <strong style="font-size:14px;">Preferences</strong>
+          <span class="badge badge-blue">v${APP_VERSION}</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+          <button class="btn btn-secondary btn-sm" id="themeBtn" style="width:100%;" onclick="toggleTheme()">
+            ${(state.theme || "dark") === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode"}
+          </button>
+          <button class="btn btn-secondary btn-sm" style="width:100%;" onclick="triggerDailyNotificationDemo()">
+            🔔 Daily 10 Quiz
+          </button>
+        </div>
+        <span class="label" style="margin-bottom:5px;">Daily Study Reminder</span>
+        <div style="display:flex; gap:8px;">
+          <input type="time" id="reminderTimeInput" value="${state.reminderTime}" style="flex:1; padding:8px 10px;" />
+          <button class="btn btn-secondary btn-sm" onclick="saveDailyReminder()">Set Time</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-between" style="margin-bottom:8px;">
+          <strong style="font-size:14px;">App Update (version.json)</strong>
+          <span class="badge badge-blue">v${APP_VERSION}</span>
+        </div>
+        ${hasUpdate ? `
+          <p class="muted" style="margin:0 0 10px 0;">New version <strong>v${escapeHtml(info.version)}</strong> available: ${escapeHtml(info.notes || "")}</p>
+          <button class="btn btn-primary" style="margin-bottom:8px;" onclick="openUpdateLink()">Download Update (v${escapeHtml(info.version)})</button>
+        ` : ""}
+        <button class="btn btn-secondary" ${isCheckingUpdate ? "disabled" : ""} onclick="checkForAppUpdate(false)">
+          ${isCheckingUpdate ? "Checking..." : "Check for App Update"}
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="row-between" style="margin-bottom:10px;">
+          <strong style="font-size:14px;">Import & Backup</strong>
+          <button style="background:none; border:none; color:var(--primary); font-size:11.5px; cursor:pointer;" onclick="changeSyncRepo()">Sync Repo</button>
+        </div>
+        <input type="file" id="jsonFileInput" accept=".json,application/json" multiple style="display:none;" onchange="handleJsonImport(event)" />
+        <button class="btn btn-secondary" style="margin-bottom:8px;" onclick="document.getElementById('jsonFileInput').click()">+ Import JSON from Phone</button>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+          <button class="btn btn-outline btn-sm" style="width:100%;" onclick="exportFullBackup()">↓ Save Backup</button>
+          <input type="file" id="restoreInput" accept=".json,application/json" style="display:none;" onchange="handleRestoreBackup(event)" />
+          <button class="btn btn-outline btn-sm" style="width:100%;" onclick="document.getElementById('restoreInput').click()">↑ Restore Backup</button>
+        </div>
+        <button class="btn btn-danger btn-sm" style="width:100%; margin-top:10px;" onclick="clearAllData()">Clear All Data</button>
+      </div>
+    </div>
+
+    <div class="copyright-footer">© NIKA JANAKI</div>
+  `;
+}
+
+function openUpdateLink() {
+  const url = state.latestUpdate && state.latestUpdate.apk_url;
+  if (url) window.open(url, "_blank");
+  else showToast("No apk_url set in version.json");
+}
+
+async function checkForAppUpdate(silent = true) {
+  if (isCheckingUpdate) return;
+  const repo = (state.syncRepo || "priyankaeslap-ai/nika-psc-data").trim();
+  isCheckingUpdate = true;
+  if (!silent) render();
+  try {
+    const res = await fetch(`https://raw.githubusercontent.com/${repo}/main/version.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error("No version.json");
+    const info = await res.json();
+    state.latestUpdate = info;
+    saveState();
+    if (info.version && info.version !== APP_VERSION) {
+      showToast(`Update v${info.version} available in Profile!`);
+    } else if (!silent) {
+      showToast(`App is up to date (v${APP_VERSION})`);
+    }
+  } catch (e) {
+    if (!silent) showToast("Could not check version.json");
+  } finally {
+    isCheckingUpdate = false;
+    render();
+  }
+}
+
+function saveProfileName() {
+  const val = (document.getElementById("profileNameInput").value || "").trim();
+  if (!val) { showToast("Please enter your name"); return; }
+  state.userName = val; editingProfile = false; saveState();
+  showToast("Welcome, " + val + "!"); render();
+}
+
+function changeSyncRepo() {
+  const next = prompt("GitHub Public Repo (username/reponame):", state.syncRepo || "priyankaeslap-ai/nika-psc-data");
+  if (next && next.includes("/")) { state.syncRepo = next.trim(); saveState(); showToast("Sync source updated!"); }
+}
+
+function mergeJsonDataIntoState(data, fallbackName) {
+  let addedQ = 0, addedR = 0;
+  const list = Array.isArray(data) ? data : (data.questions || []);
+  const defaultPaper = data.paper_code || fallbackName.replace(/\.json$/i, "");
+  const defaultSource = data.source_type || "PYQ";
+  const existingIds = new Set(state.questions.map(q => q.id));
+  const normQMap = new Map();
+  state.questions.forEach(eq => {
+    const nq = String(eq.question || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (nq) normQMap.set(nq, eq);
+  });
+
+  list.forEach((q, idx) => {
+    if (!q.question || !q.options) return;
+    const id = q.id || (defaultPaper + "_Q" + (idx + 1) + "_" + Date.now());
+    const nq = String(q.question || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (existingIds.has(id)) return;
+    if (nq && normQMap.has(nq)) {
+      const existing = normQMap.get(nq);
+      existing.repeat_count = (existing.repeat_count || 1) + (q.repeat_count || 1);
+      if (!existing.svg && q.svg) existing.svg = q.svg;
+      if (!existing.image && q.image) existing.image = q.image;
+    } else {
+      const newObj = {
+        id, source_type: q.source_type || defaultSource, paper_code: q.paper_code || defaultPaper,
+        subject: q.subject || "General", chapter: q.chapter || defaultPaper, difficulty: q.difficulty || "Moderate",
+        question: q.question, options: q.options, correct_answer: q.correct_answer || "A",
+        explanations: q.explanations || {}, repeat_count: q.repeat_count || 1, svg: q.svg || "", image: q.image || ""
+      };
+      state.questions.push(newObj); existingIds.add(id);
+      if (nq) normQMap.set(nq, newObj);
+      addedQ++;
+    }
+  });
+
+  if (Array.isArray(data.reels)) {
+    if (!Array.isArray(state.reels)) state.reels = [];
+    data.reels.forEach((r, idx) => {
+      if (!r.title && !r.term && !r.matter) return;
+      const norm = String(r.title || r.term || r.matter).toLowerCase().slice(0, 50).trim();
+      const existing = state.reels.find(x => String(x.title || x.term || x.matter).toLowerCase().slice(0, 50).trim() === norm);
+      if (existing) { existing.count = (existing.count || 1) + (r.count || 1); }
+      else {
+        state.reels.push({
+          id: r.id || (defaultPaper + "_R" + (idx + 1)), subject: r.subject || "General",
+          title: r.title || r.term || (r.matter || "").slice(0, 40),
+          matter: r.matter || r.meaning || r.content || r.detail || "",
+          exam_link: r.exam_link || "", count: r.count || 1, sourceQuestion: r.sourceQuestion || ""
+        });
+        addedR++;
+      }
+    });
+  }
+  return { addedQ, addedR };
+}
+
+async function syncFromGitHub() {
+  if (isSyncing) return;
+  const repo = (state.syncRepo || "priyankaeslap-ai/nika-psc-data").trim();
+  isSyncing = true; render();
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}/contents`);
+    if (!res.ok) throw new Error("Repo not found");
+    const items = await res.json();
+    const jsonFiles = (Array.isArray(items) ? items : []).filter(f => f.type === "file" && f.name.toLowerCase().endsWith(".json") && f.name.toLowerCase() !== "version.json" && f.download_url);
+    if (!jsonFiles.length) { showToast("No question JSON files found in " + repo); isSyncing = false; render(); return; }
+
+    let totalQ = 0, totalR = 0;
+    for (const f of jsonFiles) {
+      try {
+        const fRes = await fetch(f.download_url + "?t=" + Date.now());
+        if (!fRes.ok) continue;
+        const { addedQ, addedR } = mergeJsonDataIntoState(await fRes.json(), f.name);
+        totalQ += addedQ; totalR += addedR;
+      } catch (e) {}
+    }
+    reelsDeckCache = [];
+    state.lastSync = new Date().toLocaleString();
+    saveState();
+    showToast(totalQ > 0 || totalR > 0 ? `Synced! +${totalQ} Qs & +${totalR} Reels` : "Already up to date!");
+  } catch (e) {
+    showToast("Sync failed. Check internet & Public repo.");
+  } finally {
+    isSyncing = false; render();
+  }
+}
+
+function handleJsonImport(event) {
+  const files = Array.from(event.target.files || []);
+  if (!files.length) return;
+  let totalQ = 0, processed = 0;
+  files.forEach(file => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const { addedQ } = mergeJsonDataIntoState(JSON.parse(reader.result), file.name);
+        totalQ += addedQ;
+      } catch (e) { showToast("Invalid JSON in " + file.name); }
+      processed++;
+      if (processed === files.length) {
+        reelsDeckCache = []; saveState();
+        showToast("Imported " + totalQ + " new question(s)!"); render();
+      }
+    };
+    reader.readAsText(file);
+  });
+  event.target.value = "";
+}
+
+function triggerFileDownload(filename, contentStr) {
+  const blob = new Blob([contentStr], { type: "application/json" });
+  const file = new File([blob], filename, { type: "application/json" });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    navigator.share({ files: [file], title: filename }).catch(() => fallbackDownload(filename, blob));
+  } else fallbackDownload(filename, blob);
+}
+function fallbackDownload(filename, blob) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+function exportFullBackup() {
+  triggerFileDownload("nika_psc_technical_backup_" + new Date().toISOString().slice(0, 10) + ".json", JSON.stringify(state, null, 2));
+  showToast("Backup saved!");
+}
+function handleRestoreBackup(event) {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      if (parsed && Array.isArray(parsed.questions)) {
+        state = parsed;
+        if (!state.theme) state.theme = "dark";
+        if (!Array.isArray(state.seenStories)) state.seenStories = [];
+        reelsDeckCache = []; saveState(); applyTheme();
+        showToast("Backup restored (" + state.questions.length + " Qs)!"); render();
+      } else showToast("Invalid backup file!");
+    } catch (e) { showToast("Error reading backup file!"); }
+  };
+  reader.readAsText(file); event.target.value = "";
+}
+function clearAllData() {
+  if (!confirm("Delete all imported questions and progress?")) return;
+  state = {
+    questions: [], reels: [], mistakes: [], unanswered: [], bookmarks: [], mastered: [],
+    seenStories: [], notes: {}, reminderTime: state.reminderTime, theme: state.theme,
+    userName: state.userName, syncRepo: state.syncRepo, lastSync: "", latestUpdate: null
+  };
+  reelsDeckCache = []; saveState(); showToast("All data cleared!"); render();
+}
+function escapeHtml(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+applyTheme();
+render();
+checkForAppUpdate(true);
+</script>
+</body>
+</html>
