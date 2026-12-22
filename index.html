@@ -314,7 +314,7 @@
     background: var(--card-elevated); border-top: 1px solid var(--border); width: 100%; max-width: 760px;
     border-radius: 20px 20px 0 0; padding: 16px; max-height: 80vh; overflow-y: auto;
   }
-    .added-feed-card {
+  .added-feed-card {
     border: 1px solid var(--border);
     background: var(--card);
     border-radius: var(--radius);
@@ -1721,6 +1721,7 @@ function handleRestoreBackup(event) {
         state = parsed;
         if (!state.theme) state.theme = "dark";
         if (!Array.isArray(state.seenStories)) state.seenStories = [];
+        if (!Array.isArray(state.addedLogs)) state.addedLogs = [];
         reelsDeckCache = []; saveState(); applyTheme();
         showToast("Backup restored (" + state.questions.length + " Qs)!"); render();
       } else showToast("Invalid backup file!");
@@ -1733,7 +1734,7 @@ function clearAllData() {
   state = {
     questions: [], reels: [], mistakes: [], unanswered: [], bookmarks: [], mastered: [],
     seenStories: [], notes: {}, reminderTime: state.reminderTime, theme: state.theme,
-    userName: state.userName, syncRepo: state.syncRepo, lastSync: "", latestUpdate: null
+    userName: state.userName, syncRepo: state.syncRepo, lastSync: "", latestUpdate: null, addedLogs: []
   };
   reelsDeckCache = []; saveState(); showToast("All data cleared!"); render();
 }
